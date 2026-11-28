@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写作 | 戈壁滩</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#d5d4d0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/vendor/toastui-editor.min.css">
+<link rel="stylesheet" href="assets/css/write.css">
+</head>
+<body class="writer">
+
+<div class="writer-app">
+  <header class="app-bar">
+    <div class="app-brand">
+      <a href="./">戈壁滩</a>
+      <span>/ 写作</span>
+    </div>
+    <div class="app-status" id="save-state">未保存</div>
+    <div class="app-actions">
+      <button type="button" class="btn only-mobile" id="btn-drafts">草稿</button>
+      <button type="button" class="btn" id="btn-save">存稿</button>
+      <details class="menu" id="export-menu">
+        <summary class="btn">导出</summary>
+        <div class="menu-pop">
+          <button type="button" data-export="md">Markdown (.md)</button>
+          <button type="button" data-export="html">HTML 文件</button>
+          <button type="button" data-export="pdf">打印 / 存为 PDF</button>
+          <button type="button" data-export="copy">复制 Markdown</button>
+        </div>
+      </details>
+      <button type="button" class="btn" id="btn-preview">预览</button>
+      <button type="button" class="btn primary" id="btn-publish">发布</button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <aside class="drafts" id="drafts" aria-label="草稿列表">
+      <div class="drafts-head">
+        <span>草稿</span>
+        <button type="button" id="btn-new">+ 新稿</button>
+      </div>
+      <ul id="draft-list"></ul>
+      <p class="drafts-note">只存在本机浏览器。<br>换电脑不会同步。</p>
+    </aside>
+
+    <main class="doc">
+      <div class="doc-head">
+        <input id="doc-title" class="doc-title" placeholder="无标题" autocomplete="off" aria-label="文章标题">
+        <div class="doc-meta">
+          <label class="field">日期<input id="doc-date" type="date"></label>
+          <label class="field grow">标签<input id="doc-tags" placeholder="用逗号分隔" autocomplete="off"></label>
+          <button type="button" class="btn tiny" id="btn-mode">源码</button>
+        </div>
+        <details class="doc-more">
+          <summary>摘要与链接</summary>
+          <div class="doc-more-grid">
+            <label class="field block">摘要<textarea id="doc-summary" rows="2" placeholder="列表里显示的一两句话"></textarea></label>
+            <label class="field block">链接 slug<input id="doc-slug" placeholder="test" autocomplete="off"></label>
+          </div>
+        </details>
+      </div>
+
+      <div class="editor-shell">
+        <div id="editor"></div>
+      </div>
+
+      <div class="doc-foot">
+        <span id="word-count">0 字</span>
+        <span id="mode-label">所见即所得</span>
+        <span>Markdown</span>
+      </div>
+    </main>
+  </div>
+</div>
+
+<dialog id="preview-dialog" class="dialog preview-dialog">
+  <div class="dialog-card">
+    <header class="dialog-head">
+      <span>预览</span>
+      <button type="button" class="icon-btn" data-close="preview-dialog" aria-label="关闭">×</button>
+    </header>
+    <div class="preview-scroll">
+      <article class="article preview-article">
+        <header class="article-head">
+          <p class="article-kicker">文章</p>
+          <h1 class="article-title" id="preview-title"></h1>
+          <div class="article-meta">
+            <time id="preview-date"></time>
+            <span class="dot" id="preview-tag-sep" aria-hidden="true">/</span>
+            <span class="article-tags" id="preview-tags"></span>
+          </div>
+        </header>
+        <div class="article-body" id="preview-body"></div>
+      </article>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="publish-dialog" class="dialog">
+  <div class="dialog-card">
+    <header class="dialog-head">
+      <span>发布到 GitHub Pages</span>
+      <button type="button" class="icon-btn" data-close="publish-dialog" aria-label="关闭">×</button>
+    </header>
+    <div class="dialog-body">
+      <p class="pub-lead">提交到 <code>BAEprial/baeprial.github.io</code> 的 <code>main</code> 分支。Pages 约 30–60 秒后生效。</p>
+      <div class="pub-grid">
+        <label class="field block">文章地址 slug<input id="pub-slug" placeholder="test" autocomplete="off"></label>
+        <label class="field block">GitHub Token<input id="pub-token" type="password" placeholder="github_pat_..." autocomplete="off"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="pub-remember" checked> 在这台电脑记住令牌（localStorage）</label>
+      <p class="hint">Fine-grained token：仓库只选 <code>BAEprial/baeprial.github.io</code>，权限给 <code>Contents: Read and write</code>。令牌只存本机，不会写进文章。</p>
+      <p class="dialog-error" id="pub-error" hidden></p>
+      <p class="dialog-progress" id="pub-progress" hidden></p>
+      <div class="pub-result" id="pub-result" hidden></div>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" class="link-btn" id="pub-clear">清除已存令牌</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn" data-close="publish-dialog">关闭</button>
+      <button type="button" class="btn primary" id="pub-submit">发布</button>
+    </footer>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/vendor/toastui-editor-all.min.js"></script>
+<script src="assets/vendor/toastui-editor-zh-cn.js"></script>
+<script src="assets/vendor/marked.umd.js"></script>
+<script src="assets/vendor/purify.min.js"></script>
+<script src="assets/js/write.js"></script>
+</body>
+</html>

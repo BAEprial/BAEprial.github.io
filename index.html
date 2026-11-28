@@ -4,54 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>戈壁滩</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="憬刀的个人博客：写点东西，学点 Python。">
+<meta name="theme-color" content="#d5d4d0">
+<link rel="canonical" href="https://baeprial.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="戈壁滩">
+<meta property="og:description" content="憬刀的个人博客：写点东西，学点 Python。">
+<meta property="og:url" content="https://baeprial.github.io/">
+<meta property="og:image" content="https://baeprial.github.io/assets/img/avatar.jpg">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body class="home">
+<body class="home-page">
 
-<div class="top">
-  <div class="me">
-    <a class="me-face" href="about.html" aria-label="关于我"><img src="avatar.jpg" alt="头像" width="56" height="56"></a>
-    <div class="bubble">
-      <ul>
-        <li>预备毕业生</li>
-        <li>淡淡绝望的entp</li>
-        <li>艺术爱好者</li>
-        <li>Z世代</li>
-        <li>一个蹩脚的诗人</li>
-        <li>正在学python和ai</li>
-      </ul>
-    </div>
+<header class="masthead home">
+  <div class="brand-block">
+    <p class="kicker">PERSONAL BLOG / 2026</p>
+    <a class="brand" href="./">戈壁滩</a>
+    <p class="brand-note">写点东西，学点 Python。</p>
   </div>
-</div>
-
-<section class="banner">
-  <div class="banner-media">
-    <img src="banner.jpg" alt="X 形板式住宅的混凝土立面，阳台层层错开，在阳光下拉出硬边阴影" width="1080" height="480">
-  </div>
-</section>
-
-<header class="masthead">
-  <h1 class="site-name"><a href="index.html">戈壁滩</a></h1>
+  <a class="me" href="about.html" aria-label="打开憬刀的个人页面">
+    <img class="me-avatar" src="assets/img/avatar.jpg" alt="憬刀的头像" width="46" height="46">
+    <span class="me-text">
+      <span class="me-name">憬刀</span>
+      <span class="me-role">Personal Card</span>
+    </span>
+  </a>
 </header>
 
-<main>
-  <ol class="post-list">
-    <li>
-      <time datetime="2026-09-15">2026-09-15</time>
-      <a class="post-title" href="posts/2026-09-15-slow-social-mail.html">慢社交与邮件社区清单</a>
-      <p class="post-blurb">不想再用 QQ / 微信维持网友关系之后，实测还能用的慢通信入口：笔友、邮件列表、通信棋。</p>
-    </li>
-    <li>
-      <time datetime="2026-08-28">2026-08-28</time>
-      <a class="post-title" href="posts/2026-08-28-uber-licensing.html">网约车执照管制：并未带来更安全与更优质的服务</a>
-      <p class="post-blurb">NBER 的实证研究，执照并没有让网约车变得更安全、服务更好。</p>
-    </li>
-  </ol>
-</main>
+<div class="layout">
+  <main>
+    <div class="list-head">
+      <h2>文章</h2>
+      <span class="list-count" id="list-count">—</span>
+    </div>
+    <ol class="post-list" id="post-list"></ol>
+    <p class="empty" id="empty" hidden>没有匹配的文章。</p>
+  </main>
+
+  <aside class="index" aria-label="文章检索">
+    <div class="index-head">
+      <span>检索</span>
+      <span id="index-total">—</span>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.5"></circle>
+        <path d="M10.5 10.5 14 14"></path>
+      </svg>
+      <input id="search" type="search" placeholder="标题、摘要、标签" autocomplete="off" aria-label="搜索文章">
+    </div>
+    <section class="index-section">
+      <h3>年份</h3>
+      <ul class="index-list" id="year-list"></ul>
+    </section>
+    <section class="index-section">
+      <h3>标签</h3>
+      <div class="tag-cloud" id="tag-list"></div>
+    </section>
+    <p class="index-note">按标题、摘要和标签筛选。<br>再点一次可取消。</p>
+  </aside>
+</div>
 
 <footer class="site-foot">
-  <p><a href="https://github.com/BAEprial/baeprial.github.io">GitHub地址→</a></p>
+  <span>© 2026 戈壁滩</span>
+  <span class="foot-links">
+    <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
+    <a class="foot-write" href="write.html">写作</a>
+  </span>
 </footer>
 
+<script src="assets/js/home.js"></script>
 </body>
 </html>
