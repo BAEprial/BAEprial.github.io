@@ -25,24 +25,32 @@
 </header>
 
 <main class="article-main">
-  <article class="article" id="article" hidden>
-    <header class="article-head">
-      <p class="article-kicker" id="article-kicker">文章</p>
-      <h1 class="article-title" id="article-title"></h1>
-      <div class="article-meta">
-        <time id="article-date"></time>
-        <span class="dot" aria-hidden="true">/</span>
-        <span id="article-reading"></span>
-        <span class="dot" aria-hidden="true">/</span>
-        <span class="article-tags" id="article-tags"></span>
-      </div>
-    </header>
-    <div class="article-body" id="article-body"></div>
-    <footer class="article-foot">
-      <a href="./">← 全部文章</a>
-      <a href="write.html">写作</a>
-    </footer>
-  </article>
+  <div class="article-layout" id="article-layout">
+    <article class="article" id="article" hidden>
+      <header class="article-head">
+        <p class="article-kicker" id="article-kicker">文章</p>
+        <h1 class="article-title" id="article-title"></h1>
+        <div class="article-meta">
+          <time id="article-date"></time>
+          <span class="dot" aria-hidden="true">/</span>
+          <span id="article-reading"></span>
+          <span class="dot" id="article-series-dot" aria-hidden="true" hidden>/</span>
+          <span class="article-series" id="article-series" hidden></span>
+          <span class="dot" id="article-tags-dot" aria-hidden="true">/</span>
+          <span class="article-tags" id="article-tags"></span>
+        </div>
+      </header>
+      <div class="article-body" id="article-body"></div>
+      <footer class="article-foot">
+        <a href="./">← 全部文章</a>
+        <a href="write.html">写作</a>
+      </footer>
+    </article>
+
+    <aside class="toc" id="toc" hidden aria-label="文章目录">
+      <nav class="toc-lines" id="toc-lines"></nav>
+    </aside>
+  </div>
 
   <div class="loading" id="loading">正在读取文章…</div>
   <div class="load-error" id="error" hidden>

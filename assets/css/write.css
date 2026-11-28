@@ -419,6 +419,10 @@ body.writer summary {
   width: 100%;
 }
 
+.series-field input {
+  width: 7rem;
+}
+
 .field input:focus {
   outline: none;
   border-bottom-color: var(--ink);

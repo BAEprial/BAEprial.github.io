@@ -8,8 +8,14 @@
     title: document.getElementById('article-title'),
     date: document.getElementById('article-date'),
     reading: document.getElementById('article-reading'),
+    series: document.getElementById('article-series'),
+    seriesDot: document.getElementById('article-series-dot'),
     tags: document.getElementById('article-tags'),
+    tagsDot: document.getElementById('article-tags-dot'),
     body: document.getElementById('article-body'),
+    layout: document.getElementById('article-layout'),
+    toc: document.getElementById('toc'),
+    tocLines: document.getElementById('toc-lines'),
     loading: document.getElementById('loading'),
     error: document.getElementById('error')
   };
@@ -87,7 +93,63 @@
     });
   }
 
-  function render(title, date, tags, summary, markdown) {
+  function buildToc() {
+    var headings = Array.prototype.slice.call(els.body.querySelectorAll('h2, h3'));
+    els.tocLines.innerHTML = '';
+    if (!headings.length) {
+      els.layout.classList.add('no-toc');
+      els.toc.hidden = true;
+      return;
+    }
+    els.layout.classList.remove('no-toc');
+    els.toc.hidden = false;
+    var items = [];
+    headings.forEach(function (heading, index) {
+      if (!heading.id) heading.id = 'section-' + (index + 1);
+      var label = heading.textContent.replace(/\s+/g, ' ').trim();
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'toc-line toc-' + heading.tagName.toLowerCase();
+      button.title = label;
+      button.setAttribute('aria-label', '跳到：' + label);
+      var mark = document.createElement('span');
+      mark.className = 'toc-mark';
+      button.appendChild(mark);
+      button.addEventListener('click', function () {
+        heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', '#' + heading.id);
+        }
+      });
+      els.tocLines.appendChild(button);
+      items.push({ heading: heading, button: button });
+    });
+    var ticking = false;
+    function updateActive() {
+      var threshold = window.scrollY + 140;
+      var active = -1;
+      items.forEach(function (item, index) {
+        var top = item.heading.getBoundingClientRect().top + window.scrollY;
+        if (top <= threshold) active = index;
+      });
+      items.forEach(function (item, index) {
+        item.button.classList.toggle('is-active', index === active);
+      });
+    }
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () {
+        ticking = false;
+        updateActive();
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', updateActive);
+    updateActive();
+  }
+
+  function render(title, date, tags, summary, markdown, series) {
     var html;
     if (window.marked) {
       html = window.marked.parse(markdown, { gfm: true, breaks: false });
@@ -126,6 +188,10 @@
       els.date.textContent = '未标日期';
     }
     els.reading.textContent = readingTime(markdown);
+    var seriesText = String(series || '').trim();
+    els.series.textContent = seriesText ? '系列 · ' + seriesText : '';
+    els.series.hidden = !seriesText;
+    els.seriesDot.hidden = !seriesText;
     els.tags.innerHTML = '';
     tags.forEach(function (tag) {
       var span = document.createElement('span');
@@ -133,6 +199,7 @@
       span.textContent = tag;
       els.tags.appendChild(span);
     });
+    els.tagsDot.hidden = tags.length === 0;
 
     document.title = title + ' | 戈壁滩';
     var description = summary || markdown.replace(/[#>*_\-\[\]()]/g, '').replace(/\s+/g, ' ').trim().slice(0, 120);
@@ -147,6 +214,7 @@
 
     els.loading.hidden = true;
     els.article.hidden = false;
+    buildToc();
   }
 
   var slug = new URLSearchParams(window.location.search).get('p');
@@ -179,8 +247,9 @@
       var title = String(data.title || entry.title || slug);
       var date = String(data.date || entry.date || '');
       var tags = asTags(data.tags || entry.tags);
+      var series = String(data.series || entry.series || '');
       var summary = String(data.summary || entry.summary || '');
-      render(title, date, tags, summary, parsed.body);
+      render(title, date, tags, summary, parsed.body, series);
     })
     .catch(function (error) {
       fail(error);

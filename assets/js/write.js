@@ -22,6 +22,7 @@
     docTitle: document.getElementById('doc-title'),
     docDate: document.getElementById('doc-date'),
     docTags: document.getElementById('doc-tags'),
+    docSeries: document.getElementById('doc-series'),
     docSummary: document.getElementById('doc-summary'),
     docSlug: document.getElementById('doc-slug'),
     wordCount: document.getElementById('word-count'),
@@ -254,6 +255,7 @@
       title: '',
       date: todayISO(),
       tags: '',
+      series: '',
       summary: '',
       slug: '',
       markdown: '',
@@ -419,6 +421,7 @@
     els.docTitle.value = current.title || '';
     els.docDate.value = current.date || todayISO();
     els.docTags.value = current.tags || '';
+    els.docSeries.value = current.series || '';
     els.docSummary.value = current.summary || '';
     els.docSlug.value = current.slug || '';
     if (editor) {
@@ -439,6 +442,7 @@
       title: els.docTitle.value.trim(),
       date: els.docDate.value || todayISO(),
       tags: els.docTags.value.trim(),
+      series: els.docSeries.value.trim(),
       summary: els.docSummary.value.trim(),
       slug: normalizeSlug(els.docSlug.value),
       markdown: editor ? editor.getMarkdown() : (current.markdown || ''),
@@ -451,6 +455,7 @@
     current.title = els.docTitle.value;
     current.date = els.docDate.value;
     current.tags = els.docTags.value;
+    current.series = els.docSeries.value;
     current.summary = els.docSummary.value;
     current.slug = els.docSlug.value.trim();
   }
@@ -699,6 +704,10 @@
 
   function composeMarkdown(draft) {
     var lines = ['---', 'title: ' + yamlScalar(draft.title), 'date: ' + yamlScalar(draft.date)];
+    var series = String(draft.series || '').trim();
+    if (series) {
+      lines.push('series: ' + yamlScalar(series));
+    }
     var tags = splitTags(draft.tags);
     if (tags.length) {
       lines.push('tags: [' + tags.map(yamlScalar).join(', ') + ']');
@@ -929,6 +938,7 @@
         title: draft.title,
         date: draft.date,
         summary: draft.summary,
+        series: String(draft.series || '').trim(),
         tags: splitTags(draft.tags)
       };
       var found = -1;
@@ -1107,7 +1117,7 @@
       document.body.classList.toggle('drafts-open');
     });
 
-    [els.docTitle, els.docDate, els.docTags, els.docSummary, els.docSlug].forEach(function (input) {
+    [els.docTitle, els.docDate, els.docTags, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
       input.addEventListener('input', markDirty);
       input.addEventListener('change', markDirty);
     });
