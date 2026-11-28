@@ -2,24 +2,61 @@
    左：草稿；中：一张像纸的编辑区 */
 
 body.writer {
+  --writer-bg: #e9e6dc;
+  --writer-bar: #f7f5ef;
+  --writer-panel: #efebe0;
+  --writer-doc: #f1ede3;
+  --writer-head: #fbfaf6;
+  --writer-paper: #fffdf8;
+  --writer-border: rgba(17, 17, 17, .12);
+  --writer-border-soft: rgba(17, 17, 17, .09);
+  --writer-border-strong: rgba(17, 17, 17, .24);
+  --writer-hover: #eae7df;
+  --writer-toolbar: #f7f5ef;
+  --writer-muted: rgba(17, 17, 17, .48);
+  --writer-muted-strong: rgba(17, 17, 17, .62);
+  --writer-placeholder: rgba(17, 17, 17, .22);
+  --writer-icon: #5e5b54;
+  --writer-code-bg: #161615;
+  --writer-code-ink: #e9e6dd;
+  --writer-primary-hover: #000;
   height: 100dvh;
   max-width: none;
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: #e9e6dc;
+  background: var(--writer-bg);
   font-family: var(--font-body);
+}
+
+:root[data-theme="dark"] body.writer {
+  --writer-bg: #12110f;
+  --writer-bar: #1b1916;
+  --writer-panel: #171512;
+  --writer-doc: #121110;
+  --writer-head: #1b1916;
+  --writer-paper: #1e1b17;
+  --writer-border: rgba(236, 231, 220, .16);
+  --writer-border-soft: rgba(236, 231, 220, .09);
+  --writer-border-strong: rgba(236, 231, 220, .24);
+  --writer-hover: #25211c;
+  --writer-toolbar: #1b1916;
+  --writer-muted: rgba(236, 231, 220, .52);
+  --writer-muted-strong: rgba(236, 231, 220, .66);
+  --writer-placeholder: rgba(236, 231, 220, .24);
+  --writer-icon: #b8b0a3;
+  --writer-code-bg: #0c0b0a;
+  --writer-code-ink: #efe9dd;
+  --writer-primary-hover: #d9d2c6;
 }
 
 body.writer::after {
   opacity: .10;
 }
 
-body.writer button,
-body.writer input,
-body.writer textarea,
-body.writer summary {
-  font: inherit;
+:root[data-theme="dark"] body.writer::after {
+  opacity: .04;
+  mix-blend-mode: screen;
 }
 
 .writer-app {
@@ -40,7 +77,7 @@ body.writer summary {
   height: 56px;
   padding: 0 1rem;
   border-bottom: 1px solid var(--line);
-  background: #f7f5ef;
+  background: var(--writer-bar);
 }
 
 .app-brand {
@@ -68,9 +105,9 @@ body.writer summary {
 
 .app-status {
   font-family: var(--font-mono);
-  font-size: .56rem;
+  font-size: .6rem;
   letter-spacing: .08em;
-  color: rgba(17, 17, 17, .52);
+  color: var(--writer-muted-strong);
   white-space: nowrap;
 }
 
@@ -86,14 +123,14 @@ body.writer summary {
   align-items: center;
   justify-content: center;
   gap: .3rem;
-  min-height: 30px;
-  padding: .4rem .72rem;
+  min-height: 34px;
+  padding: .45rem .82rem;
   border: 1px solid var(--line);
   border-radius: 0;
   background: transparent;
   color: var(--ink);
   font-family: var(--font-mono);
-  font-size: .62rem;
+  font-size: .72rem;
   line-height: 1;
   letter-spacing: .06em;
   cursor: pointer;
@@ -114,7 +151,7 @@ body.writer summary {
 }
 
 .btn.primary:hover {
-  background: #000;
+  background: var(--writer-primary-hover);
 }
 
 .btn:disabled {
@@ -123,9 +160,9 @@ body.writer summary {
 }
 
 .btn.tiny {
-  min-height: 24px;
-  padding: .28rem .52rem;
-  font-size: .56rem;
+  min-height: 26px;
+  padding: .3rem .55rem;
+  font-size: .6rem;
 }
 
 .only-mobile {
@@ -159,7 +196,7 @@ body.writer summary {
   padding: 4px;
   border: 1px solid var(--ink);
   background: var(--paper);
-  box-shadow: 6px 6px 0 rgba(17, 17, 17, .12);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, .18);
 }
 
 .menu-pop button {
@@ -199,7 +236,7 @@ body.writer summary {
   width: 226px;
   min-height: 0;
   border-right: 1px solid var(--line);
-  background: #efebe0;
+  background: var(--writer-panel);
 }
 
 .drafts-head {
@@ -208,7 +245,7 @@ body.writer summary {
   align-items: center;
   justify-content: space-between;
   padding: .85rem .8rem .65rem;
-  border-bottom: 1px solid rgba(17, 17, 17, .12);
+  border-bottom: 1px solid var(--writer-border);
   font-family: var(--font-mono);
   font-size: .56rem;
   letter-spacing: .14em;
@@ -244,7 +281,7 @@ body.writer summary {
 .draft-item {
   position: relative;
   padding: .68rem .8rem .62rem .95rem;
-  border-bottom: 1px solid rgba(17, 17, 17, .09);
+  border-bottom: 1px solid var(--writer-border-soft);
   cursor: pointer;
 }
 
@@ -259,11 +296,11 @@ body.writer summary {
 }
 
 .draft-item:hover {
-  background: rgba(255, 253, 248, .6);
+  background: var(--writer-hover);
 }
 
 .draft-item.active {
-  background: #fffdf8;
+  background: var(--writer-paper);
 }
 
 .draft-item.active::before {
@@ -288,7 +325,7 @@ body.writer summary {
   font-family: var(--font-mono);
   font-size: .52rem;
   letter-spacing: .05em;
-  color: rgba(17, 17, 17, .44);
+  color: var(--writer-muted);
 }
 
 .draft-del {
@@ -321,12 +358,12 @@ body.writer summary {
   flex: 0 0 auto;
   margin: 0;
   padding: .8rem .8rem .9rem;
-  border-top: 1px solid rgba(17, 17, 17, .12);
+  border-top: 1px solid var(--writer-border);
   font-family: var(--font-mono);
   font-size: .5rem;
   line-height: 1.7;
   letter-spacing: .04em;
-  color: rgba(17, 17, 17, .42);
+  color: var(--writer-muted);
 }
 
 .drafts-empty {
@@ -334,7 +371,7 @@ body.writer summary {
   font-family: var(--font-mono);
   font-size: .55rem;
   letter-spacing: .06em;
-  color: rgba(17, 17, 17, .4);
+  color: var(--writer-muted);
 }
 
 /* ---------- 文档区 ---------- */
@@ -345,14 +382,14 @@ body.writer summary {
   flex-direction: column;
   min-width: 0;
   min-height: 0;
-  background: #f1ede3;
+  background: var(--writer-doc);
 }
 
 .doc-head {
   flex: 0 0 auto;
   padding: 1rem 2rem .7rem;
   border-bottom: 1px solid var(--line);
-  background: #fbfaf6;
+  background: var(--writer-head);
 }
 
 .doc-title {
@@ -371,7 +408,7 @@ body.writer summary {
 }
 
 .doc-title::placeholder {
-  color: rgba(17, 17, 17, .22);
+  color: var(--writer-placeholder);
 }
 
 .doc-title:focus {
@@ -391,10 +428,10 @@ body.writer summary {
   align-items: center;
   gap: .4rem;
   font-family: var(--font-mono);
-  font-size: .54rem;
+  font-size: .58rem;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: rgba(17, 17, 17, .48);
+  color: var(--writer-muted);
 }
 
 .field.grow {
@@ -410,7 +447,7 @@ body.writer summary {
   background: transparent;
   color: var(--ink);
   font-family: var(--font-mono);
-  font-size: .67rem;
+  font-size: .7rem;
   letter-spacing: .02em;
 }
 
@@ -430,7 +467,7 @@ body.writer summary {
 
 .field input[type="date"] {
   width: 118px;
-  color-scheme: light;
+  color-scheme: inherit;
 }
 
 .field.block {
@@ -447,7 +484,7 @@ body.writer summary {
   padding: .38rem .45rem;
   border: 1px solid var(--line);
   border-radius: 0;
-  background: #fffdf8;
+  background: var(--writer-paper);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: .78rem;
@@ -471,7 +508,7 @@ body.writer summary {
 
 .doc-more > summary {
   display: inline-block;
-  color: rgba(17, 17, 17, .42);
+  color: var(--writer-muted);
   cursor: pointer;
 }
 
@@ -492,7 +529,7 @@ body.writer summary {
   flex: 1 1 auto;
   min-height: 0;
   padding: .8rem 1.2rem .7rem;
-  background: #f1ede3;
+  background: var(--writer-doc);
 }
 
 #editor {
@@ -508,17 +545,17 @@ body.writer summary {
 }
 
 .toastui-editor-defaultUI {
-  box-shadow: 0 1px 0 rgba(17, 17, 17, .06), 0 14px 34px rgba(17, 17, 17, .07);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 14px 34px rgba(0, 0, 0, .12);
 }
 
 .editor-loading {
   padding: 2rem;
   border: 1px solid var(--line);
-  background: #fffdf8;
+  background: var(--writer-paper);
   font-family: var(--font-mono);
   font-size: .6rem;
   letter-spacing: .08em;
-  color: rgba(17, 17, 17, .5);
+  color: var(--writer-muted);
 }
 
 .history-btn {
@@ -531,7 +568,7 @@ body.writer summary {
   border: 0;
   border-radius: 2px;
   background: transparent;
-  color: #5e5b54;
+  color: var(--writer-icon);
   font-family: var(--font-display);
   font-size: 19px;
   line-height: 1;
@@ -539,8 +576,8 @@ body.writer summary {
 }
 
 .history-btn:hover {
-  background: #eae7df;
-  color: #111;
+  background: var(--writer-hover);
+  color: var(--ink);
 }
 
 .history-btn:disabled {
@@ -552,7 +589,7 @@ body.writer summary {
 .editor-fail {
   padding: 2rem;
   border: 1px solid var(--ink);
-  background: #fffdf8;
+  background: var(--writer-paper);
   font-family: var(--font-mono);
   font-size: .64rem;
   line-height: 1.8;
@@ -560,9 +597,9 @@ body.writer summary {
 
 .toastui-editor-defaultUI {
   height: 100%;
-  border: 1px solid rgba(17, 17, 17, .24);
+  border: 1px solid var(--writer-border-strong);
   border-radius: 0;
-  background: #fffdf8;
+  background: var(--writer-paper);
   box-shadow: 0 1px 0 rgba(17, 17, 17, .06);
 }
 
@@ -570,7 +607,7 @@ body.writer summary {
   padding: 4px 8px;
   border-bottom: 1px solid var(--line);
   border-radius: 0;
-  background: #f7f5ef;
+  background: var(--writer-toolbar);
 }
 
 .toastui-editor-toolbar-group {
@@ -583,16 +620,16 @@ body.writer summary {
 }
 
 .toastui-editor-toolbar-icons:hover {
-  background: #e6e1d5;
+  background: var(--writer-hover);
 }
 
 .toastui-editor-main {
-  background: #f1ede3;
+  background: var(--writer-doc);
 }
 
 .toastui-editor-ww-container .toastui-editor-contents,
 .toastui-editor-md-container .toastui-editor-md-preview {
-  background: #fffdf8;
+  background: var(--writer-paper);
 }
 
 .toastui-editor-ww-container .toastui-editor-contents {
@@ -613,7 +650,7 @@ body.writer summary {
 
 .toastui-editor-md-container .toastui-editor-md-editor {
   border-right: 1px solid var(--line);
-  background: #f7f5ef;
+  background: var(--writer-toolbar);
 }
 
 .toastui-editor-contents h1,
@@ -652,7 +689,7 @@ body.writer summary {
 }
 
 .toastui-editor-contents code {
-  border: 1px solid rgba(17, 17, 17, .2);
+  border: 1px solid var(--line);
   border-radius: 0;
   background: var(--wash);
   font-family: var(--font-mono);
@@ -661,8 +698,8 @@ body.writer summary {
 .toastui-editor-contents pre {
   border-left: 5px solid var(--ink);
   border-radius: 0;
-  background: #161615;
-  color: #e9e6dd;
+  background: var(--writer-code-bg);
+  color: var(--writer-code-ink);
   font-family: var(--font-mono);
 }
 
@@ -680,12 +717,12 @@ body.writer summary {
   height: 30px;
   padding: 0 1.4rem;
   border-top: 1px solid var(--line);
-  background: #fbfaf6;
+  background: var(--writer-head);
   font-family: var(--font-mono);
   font-size: .52rem;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: rgba(17, 17, 17, .45);
+  color: var(--writer-muted);
 }
 
 #word-count {
@@ -772,7 +809,7 @@ body.writer summary {
   background: transparent;
   color: var(--ink);
   font-family: var(--font-mono);
-  font-size: .54rem;
+  font-size: .6rem;
   letter-spacing: .05em;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -787,16 +824,16 @@ body.writer summary {
 .pub-lead {
   margin: 0 0 .9rem;
   font-family: var(--font-mono);
-  font-size: .56rem;
+  font-size: .6rem;
   line-height: 1.75;
   letter-spacing: .03em;
-  color: rgba(17, 17, 17, .62);
+  color: var(--writer-muted-strong);
 }
 
 .pub-lead code,
 .hint code {
   padding: .02rem .22rem;
-  border: 1px solid rgba(17, 17, 17, .18);
+  border: 1px solid var(--line);
   background: var(--wash);
   font-family: var(--font-mono);
   font-size: .92em;
@@ -814,9 +851,9 @@ body.writer summary {
   gap: .4rem;
   margin-top: .75rem;
   font-family: var(--font-mono);
-  font-size: .54rem;
+  font-size: .58rem;
   letter-spacing: .03em;
-  color: rgba(17, 17, 17, .62);
+  color: var(--writer-muted-strong);
   cursor: pointer;
 }
 
@@ -828,10 +865,10 @@ body.writer summary {
 .hint {
   margin: .7rem 0 1rem;
   font-family: var(--font-mono);
-  font-size: .51rem;
+  font-size: .56rem;
   line-height: 1.75;
   letter-spacing: .02em;
-  color: rgba(17, 17, 17, .45);
+  color: var(--writer-muted);
 }
 
 .dialog-error {
@@ -851,14 +888,14 @@ body.writer summary {
   font-family: var(--font-mono);
   font-size: .55rem;
   letter-spacing: .04em;
-  color: rgba(17, 17, 17, .55);
+  color: var(--writer-muted-strong);
 }
 
 .pub-result {
   margin-top: .7rem;
   padding: .65rem .7rem;
   border: 1px solid var(--line);
-  background: #fffdf8;
+  background: var(--writer-paper);
   font-family: var(--font-mono);
   font-size: .56rem;
   line-height: 1.8;
@@ -922,6 +959,127 @@ body.writer summary {
 
 .toast.error {
   background: #6e1912;
+}
+
+
+/* ---------- 暗色下的编辑器细节 ---------- */
+
+:root[data-theme="dark"] .toastui-editor-defaultUI,
+:root[data-theme="dark"] .toastui-editor-main,
+:root[data-theme="dark"] .toastui-editor-ww-container,
+:root[data-theme="dark"] .toastui-editor-md-container,
+:root[data-theme="dark"] .toastui-editor-md-preview {
+  background: var(--writer-paper);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-toolbar-icons {
+  filter: invert(1) brightness(1.35);
+  border-color: transparent;
+}
+
+/* 自定义的撤销/重做不吃 Toast UI 的白色按钮边框 */
+.toastui-editor-defaultUI .history-btn {
+  border: 0;
+  background: transparent;
+  color: var(--writer-icon);
+  font-family: var(--font-display);
+}
+
+.toastui-editor-defaultUI .history-btn:hover {
+  background: var(--writer-hover);
+  color: var(--ink);
+}
+
+.toastui-editor-defaultUI .history-btn:disabled {
+  opacity: .32;
+  background: transparent;
+}
+
+:root[data-theme="dark"] .toastui-editor-toolbar-group::after,
+:root[data-theme="dark"] .toastui-editor-toolbar-group::before {
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents,
+:root[data-theme="dark"] .toastui-editor-contents p,
+:root[data-theme="dark"] .toastui-editor-contents li,
+:root[data-theme="dark"] .toastui-editor-contents h1,
+:root[data-theme="dark"] .toastui-editor-contents h2,
+:root[data-theme="dark"] .toastui-editor-contents h3,
+:root[data-theme="dark"] .toastui-editor-contents h4,
+:root[data-theme="dark"] .toastui-editor-contents strong,
+:root[data-theme="dark"] .toastui-editor-contents em {
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents a {
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents hr {
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents table th,
+:root[data-theme="dark"] .toastui-editor-contents table td {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents table th {
+  background: var(--writer-hover);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents code {
+  border-color: var(--line);
+  background: var(--writer-hover);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents pre {
+  border-left-color: var(--ink);
+  background: var(--writer-code-bg);
+  color: var(--writer-code-ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-contents pre code {
+  background: transparent;
+  color: inherit;
+}
+
+:root[data-theme="dark"] .toastui-editor-md-container .toastui-editor.md-mode,
+:root[data-theme="dark"] .toastui-editor-md-container .toastui-editor.md-mode .ProseMirror {
+  background: var(--writer-paper);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-md-textarea {
+  background: var(--writer-toolbar);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-popup {
+  border-color: var(--line);
+  background: var(--writer-paper);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .toastui-editor-popup-body input,
+:root[data-theme="dark"] .toastui-editor-popup-body select {
+  border-color: var(--line);
+  background: var(--writer-head);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .dialog-error {
+  border-left-color: #b6493b;
+  background: rgba(182, 73, 59, .16);
+  color: #f0b4aa;
+}
+
+:root[data-theme="dark"] .toast.error {
+  background: #7d2a21;
 }
 
 /* ---------- 窄屏 ---------- */
@@ -1010,7 +1168,7 @@ body.writer summary {
 
   .app-actions .btn {
     padding: .4rem .45rem;
-    font-size: .56rem;
+    font-size: .6rem;
   }
 
   .doc-title {

@@ -6,6 +6,20 @@
 <title>憬刀 | 戈壁滩</title>
 <meta name="description" content="憬刀的个人页面。">
 <meta name="theme-color" content="#d5d4d0">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (t !== 'light' && t !== 'dark') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.style.colorScheme = t;
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#151412' : '#d5d4d0');
+  } catch (error) {}
+})();
+</script>
 <link rel="canonical" href="https://baeprial.github.io/about.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
@@ -19,7 +33,10 @@
 
 <header class="about-top">
   <a class="about-brand" href="./">戈壁滩</a>
-  <a class="about-back" href="./">← 回首页</a>
+  <div class="about-actions">
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
+    <a class="about-back" href="./">← 回首页</a>
+  </div>
 </header>
 
 <main class="about-main">
@@ -51,5 +68,6 @@
   </div>
 </main>
 
+<script src="assets/js/theme.js"></script>
 </body>
 </html>

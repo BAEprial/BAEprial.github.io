@@ -3,6 +3,7 @@
    底色：混凝土灰 + 扫描噪点 */
 
 :root {
+  color-scheme: light;
   --ink: #111;
   --ink-soft: #3b3b38;
   --concrete: #d5d4d0;
@@ -11,18 +12,50 @@
   --line: rgba(17, 17, 17, .20);
   --line-strong: #111;
   --wash: rgba(17, 17, 17, .06);
+  --index-line: rgba(17, 17, 17, .34);
+  --index-bg: rgba(247, 245, 239, .58);
+  --panel-bg: rgba(247, 245, 239, .72);
+  --chip-bg: rgba(247, 245, 239, .80);
+  --placeholder: rgba(17, 17, 17, .38);
+  --on-ink-soft: rgba(255, 255, 255, .72);
+  --on-ink-line: rgba(255, 255, 255, .35);
+  --card-back: #c2c0b7;
+  --card-edge: rgba(17, 17, 17, .30);
+  --card-shadow: rgba(17, 17, 17, .55);
+  --card-shadow-hover: rgba(17, 17, 17, .62);
+  --card-highlight: rgba(255, 255, 255, .65);
+  --card-highlight-hover: rgba(255, 255, 255, .70);
+  --table-line: #111;
   --font-display: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", SimHei, sans-serif;
   --font-body: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
   --font-mono: "Cascadia Mono", Consolas, "Sarasa Mono SC", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-hand: "GeiGouQian", "Noto Serif SC", "Songti SC", serif;
+  --font-hand: "KaiTi", "楷体", "STKaiti", "Kaiti SC", "Noto Serif SC", "Songti SC", serif;
 }
 
-@font-face {
-  font-family: "GeiGouQian";
-  src: url("../../fonts/geigouqian.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #ece7dc;
+  --ink-soft: #c7c0b4;
+  --concrete: #151412;
+  --concrete-deep: #100f0e;
+  --paper: #1c1a17;
+  --line: rgba(236, 231, 220, .22);
+  --line-strong: #ece7dc;
+  --wash: rgba(236, 231, 220, .08);
+  --index-line: rgba(236, 231, 220, .34);
+  --index-bg: rgba(28, 26, 23, .72);
+  --panel-bg: rgba(28, 26, 23, .88);
+  --chip-bg: rgba(28, 26, 23, .90);
+  --placeholder: rgba(236, 231, 220, .38);
+  --on-ink-soft: rgba(21, 20, 18, .68);
+  --on-ink-line: rgba(21, 20, 18, .38);
+  --card-back: #0d0c0b;
+  --card-edge: rgba(236, 231, 220, .28);
+  --card-shadow: rgba(0, 0, 0, .62);
+  --card-shadow-hover: rgba(0, 0, 0, .72);
+  --card-highlight: rgba(255, 255, 255, .06);
+  --card-highlight-hover: rgba(255, 255, 255, .08);
+  --table-line: rgba(236, 231, 220, .60);
 }
 
 *,
@@ -45,6 +78,7 @@ body {
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.9;
+  text-wrap: pretty;
 }
 
 /* 颗粒：压在整页之上，不接鼠标事件 */
@@ -58,6 +92,11 @@ body::after {
   mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23g)'/></svg>");
   background-size: 180px 180px;
+}
+
+:root[data-theme="dark"] body::after {
+  opacity: .055;
+  mix-blend-mode: screen;
 }
 
 ::selection {
@@ -98,6 +137,46 @@ img {
   border-bottom: 1px solid var(--line);
 }
 
+/* 主题切换：日/夜只换字，不换结构 */
+.theme-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: .74rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--ink);
+}
+
+.theme-toggle .theme-night {
+  display: inline;
+}
+
+.theme-toggle .theme-day {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-night {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-day {
+  display: inline;
+}
+
 .brand-block {
   display: flex;
   flex-direction: column;
@@ -122,6 +201,7 @@ img {
   line-height: .86;
   letter-spacing: -.055em;
   text-decoration: none;
+  text-wrap: balance;
 }
 
 .brand::after {
@@ -306,6 +386,7 @@ img {
   padding-top: .5rem;
   font-family: var(--font-mono);
   font-size: .64rem;
+  font-variant-numeric: tabular-nums;
   letter-spacing: .06em;
   opacity: .58;
 }
@@ -321,6 +402,7 @@ img {
   font-size: clamp(1.4rem, 2.7vw, 2rem);
   line-height: 1.14;
   letter-spacing: -.03em;
+  text-wrap: balance;
 }
 
 .post-summary {
@@ -329,6 +411,7 @@ img {
   color: var(--ink-soft);
   font-size: .9rem;
   line-height: 1.7;
+  text-wrap: pretty;
 }
 
 .post-series {
@@ -379,7 +462,7 @@ img {
 
 .post-link:hover .post-summary,
 .post-link:hover .post-series {
-  color: rgba(255, 255, 255, .72);
+  color: var(--on-ink-soft);
 }
 
 .post-link:hover .post-series {
@@ -392,7 +475,7 @@ img {
 }
 
 .post-link:hover .tag {
-  border-color: rgba(255, 255, 255, .35);
+  border-color: var(--on-ink-line);
 }
 
 .post-link:hover .post-arrow {
@@ -417,8 +500,8 @@ img {
   top: 1.8rem;
   align-self: start;
   padding-left: 1.5rem;
-  border-left: 1px solid rgba(17, 17, 17, .34);
-  background: rgba(247, 245, 239, .58);
+  border-left: 1px solid var(--index-line);
+  background: var(--index-bg);
   font-size: .8rem;
 }
 
@@ -475,12 +558,17 @@ img {
 }
 
 .search input::placeholder {
-  color: rgba(17, 17, 17, .38);
+  color: var(--placeholder);
 }
 
 .search input:focus {
   outline: none;
   border-bottom-color: var(--ink);
+}
+
+.search input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
 }
 
 .filter-toggle {
@@ -535,7 +623,7 @@ img {
 .active-filter {
   padding: .12rem .4rem;
   border: 1px solid var(--line);
-  background: rgba(247, 245, 239, .8);
+  background: var(--chip-bg);
   color: inherit;
   font-family: var(--font-mono);
   font-size: .54rem;
@@ -552,7 +640,7 @@ img {
   margin: 0 0 1.1rem;
   padding: .75rem .8rem .7rem;
   border: 1px solid var(--line);
-  background: rgba(247, 245, 239, .72);
+  background: var(--panel-bg);
 }
 
 .filter-panel[hidden],
@@ -808,6 +896,7 @@ body.home-page .site-foot {
   margin-top: 1.5rem;
   font-family: var(--font-mono);
   font-size: .62rem;
+  font-variant-numeric: tabular-nums;
   letter-spacing: .1em;
   text-transform: uppercase;
 }
@@ -837,6 +926,7 @@ body.home-page .site-foot {
 
 .article-body p {
   margin: 1.1rem 0;
+  text-wrap: pretty;
 }
 
 .article-body h2,
@@ -879,6 +969,7 @@ body.home-page .site-foot {
 
 .article-body li {
   margin: .4rem 0;
+  text-wrap: pretty;
 }
 
 .article-body li::marker {
@@ -914,7 +1005,7 @@ body.home-page .site-foot {
 
 .article-body code {
   padding: .06rem .32rem;
-  border: 1px solid rgba(17, 17, 17, .22);
+  border: 1px solid var(--line);
   background: var(--wash);
   font-family: var(--font-mono);
   font-size: .88em;
@@ -967,7 +1058,7 @@ body.home-page .site-foot {
 .article-body th,
 .article-body td {
   padding: .5rem .65rem;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--table-line);
   text-align: left;
   vertical-align: top;
 }
@@ -1065,6 +1156,12 @@ body.about-page {
   text-underline-offset: 4px;
 }
 
+.about-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
 .about-back {
   font-family: var(--font-mono);
   font-size: .6rem;
@@ -1095,9 +1192,9 @@ body.about-page {
   content: "";
   position: absolute;
   inset: 10px -14px -13px 14px;
-  border: 1px solid rgba(17, 17, 17, .16);
-  background: #c2c0b7;
-  box-shadow: 0 16px 36px rgba(17, 17, 17, .12);
+  border: 1px solid var(--line);
+  background: var(--card-back);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, .16);
   transform: rotate(1.6deg);
 }
 
@@ -1106,11 +1203,11 @@ body.about-page {
   display: grid;
   grid-template-columns: 36% 1fr;
   height: 100%;
-  border: 1px solid rgba(17, 17, 17, .3);
+  border: 1px solid var(--card-edge);
   background: var(--paper);
   box-shadow:
-    0 30px 60px -24px rgba(17, 17, 17, .55),
-    inset 0 1px 0 rgba(255, 255, 255, .65);
+    0 30px 60px -24px var(--card-shadow),
+    inset 0 1px 0 var(--card-highlight);
   transform: rotate(-.7deg);
   transition: transform .5s cubic-bezier(.2, .8, .2, 1), box-shadow .5s ease;
   overflow: hidden;
@@ -1119,14 +1216,14 @@ body.about-page {
 .card:hover {
   transform: rotate(0);
   box-shadow:
-    0 38px 70px -26px rgba(17, 17, 17, .62),
-    inset 0 1px 0 rgba(255, 255, 255, .7);
+    0 38px 70px -26px var(--card-shadow-hover),
+    inset 0 1px 0 var(--card-highlight-hover);
 }
 
 .card-photo {
   position: relative;
   overflow: hidden;
-  background: #222;
+  background: #0d0c0b;
 }
 
 .card-photo img {
@@ -1187,6 +1284,7 @@ body.about-page {
   font-size: clamp(3rem, 6vw, 5rem);
   line-height: .9;
   letter-spacing: -.06em;
+  text-wrap: balance;
 }
 
 .card-en {

@@ -408,9 +408,9 @@
       scheduleHistory();
     });
     editor.on('changeMode', function () {
-      var mode = editor.getCurrentMode();
-      els.modeLabel.textContent = mode === 'wysiwyg' ? '所见即所得' : 'Markdown';
-      els.btnMode.textContent = mode === 'wysiwyg' ? '源码' : '所见即所得';
+      var isMd = editor.isMarkdownMode();
+      els.modeLabel.textContent = isMd ? 'Markdown' : '所见即所得';
+      els.btnMode.textContent = isMd ? '所见即所得' : '源码';
     });
     return true;
   }
@@ -1098,11 +1098,8 @@
 
   function toggleMode() {
     if (!editor) return;
-    var mode = editor.getCurrentMode();
-    var next = mode === 'wysiwyg' ? 'markdown' : 'wysiwyg';
+    var next = editor.isMarkdownMode() ? 'wysiwyg' : 'markdown';
     editor.changeMode(next);
-    els.btnMode.textContent = next === 'wysiwyg' ? '源码' : '所见即所得';
-    els.modeLabel.textContent = next === 'wysiwyg' ? '所见即所得' : 'Markdown';
   }
 
   function bindEvents() {
