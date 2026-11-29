@@ -44,14 +44,14 @@
 :root[data-theme="dark"] {
   --v4-bg: #0b0a08;
   --v4-surface: #151310;
-  --v4-surface-2: #1f1b13;
+  --v4-surface-2: #261f14;
   --v4-ink: #f2e7ce;
   --v4-soft: #d3c4a0;
   --v4-muted: #98896a;
   --v4-faint: #635941;
-  --v4-line: #282317;
-  --v4-line-strong: #463b25;
-  --v4-white: #191510;
+  --v4-line: #3a3323;
+  --v4-line-strong: #5b4c2f;
+  --v4-white: #1e1a12;
   --v4-radius: 0px;
 
   --skin-accent: #d2ab48;
