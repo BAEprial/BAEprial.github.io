@@ -391,6 +391,27 @@
       '<div>' + (newer ? '<a href="' + postHref(newer) + '"><span>上一篇</span>' + esc(newer.title) + '</a>' : '') + '</div>' +
       '<div class="next">' + (older ? '<a href="' + postHref(older) + '"><span>下一篇</span>' + esc(older.title) + '</a>' : '') + '</div>';
     document.title = post.title + ' · 戈壁滩';
+    updatePostMeta(post);
+  }
+
+  function metaContent(selector, value) {
+    var node = document.querySelector(selector);
+    if (node && value) node.setAttribute('content', value);
+  }
+
+  function updatePostMeta(post) {
+    var absolute = new URL(postHref(post), window.location.href).href;
+    var description = (post.summary || '').trim() ||
+      (post.body || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 180);
+    metaContent('meta[name="description"]', description);
+    metaContent('meta[property="og:title"]', post.title + ' · 戈壁滩');
+    metaContent('meta[property="og:description"]', description);
+    metaContent('meta[property="og:url"]', absolute);
+    metaContent('meta[property="article:published_time"]', post.date + 'T00:00:00+08:00');
+    metaContent('meta[name="twitter:title"]', post.title + ' · 戈壁滩');
+    metaContent('meta[name="twitter:description"]', description);
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', absolute);
   }
 
   function initTheme() {

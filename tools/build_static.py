@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Generate RSS, share pages, sitemap, and robots.txt from data/posts.js."""
+from __future__ import annotations
+
+import datetime as dt
+import email.utils
+import html
+import json
+import re
+import urllib.parse
+from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = 'https://baeprial.github.io'
+
+
+def load_array(name: str) -> list:
+    text = (ROOT / 'data' / 'posts.js').read_text(encoding='utf-8')
+    match = re.search(r'window\.' + re.escape(name) + r'\s*=\s*(\[[\s\S]*?\])\s*;\s*$', text)
+    if not match:
+        raise SystemExit('cannot parse data/posts.js')
+    return json.loads(match.group(1))
+
+
+def plain(value: str) -> str:
+    value = re.sub(r'<(script|style)[\s\S]*?</\1>', ' ', value or '', flags=re.I)
+    value = re.sub(r'<[^>]+>', ' ', value)
+    value = html.unescape(value)
+    return re.sub(r'\s+', ' ', value).strip()
+
+
+def summary_of(post: dict) -> str:
+    summary = (post.get('summary') or '').strip()
+    return summary or plain(post.get('body', ''))[:180]
+
+
+def absolute_assets(value: str) -> str:
+    def repl(match: re.Match) -> str:
+        attr, quote, path = match.group('attr'), match.group('quote'), match.group('path').lstrip('/')
+        return f'{attr}={quote}{SITE}/{path}{quote}'
+    return re.sub(r'(?P<attr>src|href)=(?P<quote>["\'])(?P<path>/?assets/[^"\']+)(?P=quote)', repl, value or '')
+
+
+def date_time(value: str, hour: int = 0) -> dt.datetime:
+    try:
+        day = dt.datetime.strptime(value, '%Y-%m-%d')
+    except (TypeError, ValueError):
+        day = dt.datetime.now()
+    return day.replace(hour=hour, minute=0, second=0, tzinfo=dt.timezone(dt.timedelta(hours=8)))
+
+
+def rfc822(value: str) -> str:
+    return email.utils.format_datetime(date_time(value))
+
+
+def iso8601(value: str) -> str:
+    return date_time(value).isoformat()
+
+
+def post_url(slug: str) -> str:
+    return f'{SITE}/post.html?p={urllib.parse.quote(slug)}'
+
+
+def build_feed(posts: list[dict]) -> str:
+    latest = posts[0]['date'] if posts else dt.date.today().isoformat()
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">',
+        '<channel>',
+        '<title>戈壁滩</title>',
+        f'<link>{SITE}/</link>',
+        '<description>写点东西，学点 Python。</description>',
+        '<language>zh-CN</language>',
+        f'<lastBuildDate>{rfc822(latest)}</lastBuildDate>',
+        f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>',
+    ]
+    for post in posts[:30]:
+        body = absolute_assets(post.get('body', '')).replace(']]>', ']]]]><![CDATA[>')
+        lines.extend([
+            '<item>',
+            f'<title>{xml_escape(post.get("title", ""))}</title>',
+            f'<link>{xml_escape(post_url(post.get("slug", "")))}</link>',
+            f'<guid isPermaLink="true">{xml_escape(post_url(post.get("slug", "")))}</guid>',
+            f'<pubDate>{rfc822(post.get("date", ""))}</pubDate>',
+            f'<description>{xml_escape(summary_of(post))}</description>',
+            f'<content:encoded><![CDATA[{body}]]></content:encoded>',
+        ])
+        if post.get('series'):
+            lines.append(f'<category>{xml_escape(post["series"])}</category>')
+        for tag in post.get('tags', []):
+            lines.append(f'<category>{xml_escape(tag)}</category>')
+        lines.append('</item>')
+    lines.extend(['</channel>', '</rss>', ''])
+    return '\n'.join(lines)
+
+
+def build_share(post: dict) -> str:
+    slug = post.get('slug', '')
+    title = post.get('title', '无标题')
+    desc = summary_of(post)
+    url = post_url(slug)
+    target = f'../post.html?p={urllib.parse.quote(slug)}'
+    image = f'{SITE}/assets/og-image.png'
+    return f'''<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} · 戈壁滩</title>
+<meta name="description" content="{html.escape(desc)}">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{html.escape(post_url(slug))}">
+<meta property="og:site_name" content="戈壁滩">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{html.escape(title)} · 戈壁滩">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{html.escape(url)}">
+<meta property="og:image" content="{image}">
+<meta property="article:published_time" content="{iso8601(post.get('date', ''))}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(title)} · 戈壁滩">
+<meta name="twitter:description" content="{html.escape(desc)}">
+<meta name="twitter:image" content="{image}">
+<meta http-equiv="refresh" content="0; url={html.escape(target)}">
+<style>body{{max-width:720px;margin:16vh auto;padding:0 28px;background:#f7f3ea;color:#181818;font-family:"Noto Serif SC","Songti SC",serif;line-height:1.8}}h1{{font-size:2.3rem;line-height:1.15;letter-spacing:-.04em;margin:0 0 1rem}}p{{color:#6a5f58}}a{{color:#9f2b23}}</style>
+</head>
+<body>
+<h1>{html.escape(title)}</h1>
+<p>{html.escape(desc)}</p>
+<p><a href="{html.escape(target)}">正在打开文章 ↗</a></p>
+<script>location.replace({json.dumps(target)});</script>
+</body>
+</html>
+'''
+
+
+def build_sitemap(posts: list[dict]) -> str:
+    urls = [
+        (f'{SITE}/', '2026-11-30'),
+        (f'{SITE}/articles.html', '2026-11-30'),
+        (f'{SITE}/series.html', '2026-11-30'),
+        (f'{SITE}/about.html', '2026-11-30'),
+    ] + [(post_url(post.get('slug', '')), post.get('date', '2026-11-30')) for post in posts]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for url, lastmod in urls:
+        lines += ['  <url>', f'    <loc>{xml_escape(url)}</loc>', f'    <lastmod>{lastmod}</lastmod>', '  </url>']
+    lines += ['</urlset>', '']
+    return '\n'.join(lines)
+
+
+def main() -> None:
+    posts = load_array('GOBI_POSTS')
+    posts.sort(key=lambda item: item.get('date', ''), reverse=True)
+    (ROOT / 'feed.xml').write_text(build_feed(posts), encoding='utf-8')
+    (ROOT / 'sitemap.xml').write_text(build_sitemap(posts), encoding='utf-8')
+    (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE + '/sitemap.xml\n', encoding='utf-8')
+    share_dir = ROOT / 'share'
+    share_dir.mkdir(exist_ok=True)
+    valid = {post.get('slug') for post in posts}
+    for old in share_dir.glob('*.html'):
+        if old.stem not in valid:
+            old.unlink()
+    for post in posts:
+        (share_dir / (post.get('slug', '') + '.html')).write_text(build_share(post), encoding='utf-8')
+    print(f'built feed.xml, sitemap.xml, robots.txt, {len(posts)} share pages')
+
+
+if __name__ == '__main__':
+    main()
