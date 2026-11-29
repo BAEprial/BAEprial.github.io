@@ -145,7 +145,6 @@ body.v4 .feature-card {
   padding: 34px 36px 30px;
   background: var(--v4-surface);
   border: 1px solid var(--v4-line);
-  border-left: 3px solid var(--v4-ink);
   border-radius: var(--v4-radius);
 }
 body.v4 .feature-kicker {

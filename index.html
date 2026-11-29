@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/archive.css">
 <link rel="stylesheet" href="assets/css/redesign.css">
+<link rel="stylesheet" href="assets/css/refine.css">
+<link rel="stylesheet" href="assets/css/ao3-filter.css">
 </head>
 <body class="home-page v4">
 <div class="site-page">
@@ -52,7 +54,6 @@
   <div class="home-grid">
     <div class="home-feed">
       <article class="feature-card" id="feature" hidden>
-        <p class="feature-kicker">最新文章</p>
         <a class="feature-link" id="feature-link" href="./">
           <span class="feature-body">
             <span class="feature-title" id="feature-title"></span>
@@ -62,26 +63,6 @@
           <span class="feature-arrow" aria-hidden="true">阅读 →</span>
         </a>
       </article>
-
-    <aside class="home-side" aria-label="搜索与筛选">
-      <div class="side-title">搜索</div>
-      <div class="search-box">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
-        <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
-      </div>
-      <div class="side-filter">
-        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span></button>
-      </div>
-      <div class="active-filters" id="active-filters" hidden></div>
-      <div class="filter-panel" id="filter-panel" hidden>
-        <div id="filter-groups"></div>
-        <div class="filter-foot">
-          <button type="button" id="filter-clear">清除全部</button>
-          <button type="button" id="filter-close">收起</button>
-        </div>
-      </div>
-      <p class="side-note">按标题、摘要、标签或系列搜索。筛选条件可以叠加。</p>
-    </aside>
 
       <section class="section" id="archive" aria-labelledby="index-title">
         <div class="section-head">
@@ -101,29 +82,50 @@
       </section>
     </div>
 
+    <aside class="home-side" aria-label="搜索、筛选与发布记录">
+      <div class="side-title">搜索</div>
+      <div class="search-box">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
+      </div>
+      <div class="side-filter">
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span></button>
+      </div>
+      <div class="active-filters" id="active-filters" hidden></div>
+      <div class="filter-panel" id="filter-panel" hidden>
+        <div id="filter-groups"></div>
+        <div class="filter-foot">
+          <button type="button" id="filter-clear">清除全部</button>
+          <button type="button" id="filter-close">收起</button>
+        </div>
+      </div>
 
+      <section class="calendar-section" id="calendar" aria-label="文章发布记录">
+        <div class="calendar-head">
+          <div class="side-title">发布记录</div>
+          <div class="calendar-nav">
+            <div class="cal-row cal-year">
+              <button type="button" id="cal-year-prev" aria-label="上一年" title="上一年">‹</button>
+              <span id="cal-year">2026</span>
+              <button type="button" id="cal-year-next" aria-label="下一年" title="下一年">›</button>
+            </div>
+            <div class="cal-row cal-month">
+              <button type="button" id="cal-month-prev" aria-label="上个月" title="上个月">‹</button>
+              <span id="cal-month">11月</span>
+              <button type="button" id="cal-month-next" aria-label="下个月" title="下个月">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="heatmap" id="heatmap" role="grid" aria-label="文章发布日历"></div>
+        <div class="heat-pop" id="heat-pop" hidden></div>
+        <div class="heat-legend"><span>少</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>多</span></div>
+      </section>
+    </aside>
   </div>
-
-  <section class="calendar-section" id="calendar" aria-label="文章发布日历">
-    <div class="calendar-head">
-      <div>
-        <div class="side-title">发布记录</div>
-        <p class="calendar-note">每个方块是一天，颜色越深文章越多。</p>
-      </div>
-      <div class="calendar-year">
-        <button type="button" id="cal-prev" aria-label="上一年" title="上一年">‹</button>
-        <span id="cal-year">2026</span>
-        <button type="button" id="cal-next" aria-label="下一年" title="下一年">›</button>
-      </div>
-    </div>
-    <div class="heatmap" id="heatmap" role="grid" aria-label="文章发布日历"></div>
-    <div class="heat-pop" id="heat-pop" hidden></div>
-    <div class="heat-legend"><span>少</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>多</span></div>
-  </section>
 </main>
 
 <footer class="site-foot">
-  <span>© 戈壁滩</span>
+  <span>© 2026 戈壁滩</span>
   <span class="foot-links">
     <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
     <a href="write.html">写作</a>
@@ -131,6 +133,6 @@
 </footer>
 </div>
 <script src="assets/js/theme.js"></script>
-<script src="assets/js/home.js"></script>
+<script src="assets/js/home.js?v=ao3"></script>
 </body>
 </html>

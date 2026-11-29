@@ -448,8 +448,8 @@
     applying = true;
     els.docTitle.value = current.title || '';
     els.docDate.value = current.date || todayISO();
-    els.docWarnings.value = current.warnings || '';
-    els.docTags.value = current.tags || '';
+    TagInputs.set('warnings', splitTags(current.warnings));
+    TagInputs.set('tags', splitTags(current.tags));
     els.docSeries.value = current.series || '';
     els.docSummary.value = current.summary || '';
     els.docSlug.value = current.slug || '';
@@ -470,8 +470,8 @@
       id: current.id,
       title: els.docTitle.value.trim(),
       date: els.docDate.value || todayISO(),
-      warnings: els.docWarnings.value.trim(),
-      tags: els.docTags.value.trim(),
+      warnings: TagInputs.get('warnings').join(', '),
+      tags: TagInputs.get('tags').join(', '),
       series: els.docSeries.value.trim(),
       summary: els.docSummary.value.trim(),
       slug: normalizeSlug(els.docSlug.value),
@@ -484,8 +484,8 @@
     if (!current) return;
     current.title = els.docTitle.value;
     current.date = els.docDate.value;
-    current.warnings = els.docWarnings.value;
-    current.tags = els.docTags.value;
+    current.warnings = TagInputs.get('warnings').join(', ');
+    current.tags = TagInputs.get('tags').join(', ');
     current.series = els.docSeries.value;
     current.summary = els.docSummary.value;
     current.slug = els.docSlug.value.trim();
@@ -1160,9 +1160,14 @@
       document.body.classList.toggle('drafts-open');
     });
 
-    [els.docTitle, els.docDate, els.docTags, els.docWarnings, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
+    [els.docTitle, els.docDate, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
       input.addEventListener('input', markDirty);
       input.addEventListener('change', markDirty);
+    });
+
+    [els.docTags, els.docWarnings].forEach(function (input) {
+      input.addEventListener('input', markDirty);
+      input.addEventListener('tagchange', markDirty);
     });
 
     els.docSlug.addEventListener('blur', function () {
@@ -1242,6 +1247,8 @@
   }
 
   function init() {
+    TagInputs.setup('tags', 'doc-tags', 'tag-chips-tags');
+    TagInputs.setup('warnings', 'doc-warnings', 'tag-chips-warnings');
     if (!initEditor()) return;
     bindEvents();
     loadInitial();

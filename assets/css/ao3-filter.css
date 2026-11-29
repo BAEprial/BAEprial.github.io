@@ -1,0 +1,19 @@
+/* 戈壁滩 — AO3 式标签筛选：在现有筛选 chip 上加文章数量，位置与配色不变 */
+
+body.v4 .home-side .filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .3em;
+}
+
+body.v4 .home-side .filter-count-num {
+  color: var(--v4-muted);
+  font-family: var(--v4-mono);
+  font-size: .62rem;
+  line-height: 1;
+}
+
+body.v4 .home-side .filter-chip[aria-pressed="true"] .filter-count-num {
+  color: var(--v4-bg);
+  opacity: .8;
+}

@@ -10,7 +10,9 @@
     loading: document.getElementById('loading'),
     error: document.getElementById('error'),
     progress: document.getElementById('read-progress-bar'),
-    postNav: document.getElementById('post-nav')
+    postNav: document.getElementById('post-nav'),
+    toc: document.getElementById('article-toc'),
+    tocLines: document.getElementById('toc-lines')
   };
 
   function fail(message) {
@@ -179,11 +181,9 @@
     var headings = Array.prototype.slice.call(els.body.querySelectorAll('h2, h3'));
     els.tocLines.innerHTML = '';
     if (!headings.length) {
-      els.layout.classList.add('no-toc');
       els.toc.hidden = true;
       return;
     }
-    els.layout.classList.remove('no-toc');
     els.toc.hidden = false;
     var items = [];
     headings.forEach(function (heading, index) {
@@ -284,6 +284,7 @@
 
     els.loading.hidden = true;
     els.article.hidden = false;
+    buildToc();
     buildPostNav(index, slug);
     updateProgress();
   }

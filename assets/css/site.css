@@ -84,8 +84,6 @@
 html {
   -webkit-text-size-adjust: 100%;
   background-color: var(--bg);
-  background-image: repeating-linear-gradient(90deg, transparent 0, transparent 119px, var(--grid) 119px, var(--grid) 120px);
-  background-attachment: fixed;
 }
 
 body {
@@ -880,16 +878,6 @@ body.home-page .site-foot {
   text-transform: uppercase;
 }
 
-.site-foot::before {
-  content: "";
-  position: absolute;
-  top: -4px;
-  left: 0;
-  width: 6.5rem;
-  height: 7px;
-  background: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 9px);
-}
-
 .site-foot a {
   padding-bottom: 1px;
   border-bottom: 1px solid transparent;
@@ -1168,7 +1156,6 @@ body.home-page .site-foot {
   padding: 1.15rem 1.3rem;
   overflow-x: auto;
   border: 1px solid var(--line-strong);
-  border-left: 3px solid var(--ink);
   background: var(--code-bg);
   color: var(--code-ink);
   font-family: var(--font-mono);

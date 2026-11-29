@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="assets/vendor/toastui-editor.min.css">
 <link rel="stylesheet" href="assets/css/write.css">
 <link rel="stylesheet" href="assets/css/redesign.css">
+<link rel="stylesheet" href="assets/css/refine.css">
+<link rel="stylesheet" href="assets/css/tag-input.css">
 </head>
 <body class="writer v4">
 
@@ -69,11 +71,11 @@
         <input id="doc-title" class="doc-title" placeholder="无标题" autocomplete="off" aria-label="文章标题">
         <div class="doc-meta">
           <label class="field">日期<input id="doc-date" type="date"></label>
-          <label class="field grow">主题标签<input id="doc-tags" placeholder="逗号分隔，例如：测试, 开张" autocomplete="off"></label>
+          <label class="field grow tag-field"><span>主题标签</span><span class="tag-box" id="tag-box-tags"><span class="tag-chips" id="tag-chips-tags"></span><input id="doc-tags" class="tag-entry" placeholder="输入标签，逗号或回车确认" autocomplete="off" aria-label="主题标签"></span></label>
           <label class="field series-field">系列<input id="doc-series" placeholder="可选" autocomplete="off"></label>
         </div>
         <div class="doc-meta doc-meta-sub">
-          <label class="field grow">内容提示<input id="doc-warnings" placeholder="逗号分隔，例如：无警示, 主要角色死亡" autocomplete="off"></label>
+          <label class="field grow tag-field"><span>内容提示</span><span class="tag-box" id="tag-box-warnings"><span class="tag-chips" id="tag-chips-warnings"></span><input id="doc-warnings" class="tag-entry" placeholder="输入预警，逗号或回车确认" autocomplete="off" aria-label="内容提示"></span></label>
         </div>
         <details class="doc-more">
           <summary>摘要与链接</summary>
@@ -185,6 +187,7 @@
 <script src="assets/vendor/toastui-editor-zh-cn.js"></script>
 <script src="assets/vendor/marked.umd.js"></script>
 <script src="assets/vendor/purify.min.js"></script>
+<script src="assets/js/tag-input.js"></script>
 <script src="assets/js/write.js"></script>
 </body>
 </html>

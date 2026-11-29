@@ -5,13 +5,16 @@
   var state = {
     posts: [],
     query: '',
-    tag: '',
-    warning: '',
-    year: '',
-    series: '',
+    series: [],
+    year: [],
+    tag: [],
+    warning: [],
     filterOpen: false,
-    heatYear: null
+    heatYear: null,
+    heatMonth: null
   };
+
+  var FILTER_LABELS = { series: '系列', year: '更新', tag: '标签', warning: '预警' };
 
   var heatIndex = {};
 
@@ -39,8 +42,11 @@
     heatmap: document.getElementById('heatmap'),
     heatPop: document.getElementById('heat-pop'),
     calYear: document.getElementById('cal-year'),
-    calPrev: document.getElementById('cal-prev'),
-    calNext: document.getElementById('cal-next')
+    calMonth: document.getElementById('cal-month'),
+    calYearPrev: document.getElementById('cal-year-prev'),
+    calYearNext: document.getElementById('cal-year-next'),
+    calMonthPrev: document.getElementById('cal-month-prev'),
+    calMonthNext: document.getElementById('cal-month-next')
   };
 
   function make(tag, className, text) {
@@ -111,10 +117,15 @@
 
   function parseQuery() {
     var params = new URLSearchParams(window.location.search);
-    var keys = ['tag', 'warning', 'year', 'series'];
+    var keys = ['series', 'year', 'tag', 'warning'];
     keys.forEach(function (key) {
       var value = params.get(key);
-      if (value) state[key] = value.trim();
+      if (value) {
+        String(value).split(',').forEach(function (item) {
+          var tag = item.trim();
+          if (tag && state[key].indexOf(tag) === -1) state[key].push(tag);
+        });
+      }
     });
     var q = params.get('q');
     if (q) {
@@ -129,11 +140,15 @@
     }).filter(Boolean);
   }
 
+  function anyMatch(postValues, selected) {
+    return selected.some(function (value) { return postValues.indexOf(value) !== -1; });
+  }
+
   function matches(post) {
-    if (state.year && post.date.slice(0, 4) !== state.year) return false;
-    if (state.warning && post.warnings.indexOf(state.warning) === -1) return false;
-    if (state.tag && post.tags.indexOf(state.tag) === -1) return false;
-    if (state.series && post.series !== state.series) return false;
+    if (state.year.length && state.year.indexOf(post.date.slice(0, 4)) === -1) return false;
+    if (state.warning.length && !anyMatch(post.warnings, state.warning)) return false;
+    if (state.tag.length && !anyMatch(post.tags, state.tag)) return false;
+    if (state.series.length && state.series.indexOf(post.series) === -1) return false;
 
     var terms = queryTerms();
     if (!terms.length) return true;
@@ -151,18 +166,16 @@
 
   function selectedFilters() {
     var list = [];
-    if (state.year) list.push({ key: 'year', value: state.year });
-    if (state.warning) list.push({ key: 'warning', value: state.warning });
-    if (state.tag) list.push({ key: 'tag', value: state.tag });
-    if (state.series) list.push({ key: 'series', value: state.series });
+    ['series', 'year', 'tag', 'warning'].forEach(function (key) {
+      state[key].forEach(function (value) {
+        list.push({ key: key, value: value });
+      });
+    });
     return list;
   }
 
   function filterLabel(key, value) {
-    if (key === 'tag') return '#' + value;
-    if (key === 'warning') return '提示 · ' + value;
-    if (key === 'series') return '系列 · ' + value;
-    return value;
+    return FILTER_LABELS[key] + ' · ' + value;
   }
 
   function hasFilter() {
@@ -174,13 +187,16 @@
   }
 
   function setFilter(key, value) {
-    state[key] = state[key] === value ? '' : value;
+    var index = state[key].indexOf(value);
+    if (index === -1) state[key].push(value);
+    else state[key].splice(index, 1);
     updateFilterState();
     renderList();
   }
 
-  function removeFilter(key) {
-    state[key] = '';
+  function removeFilter(key, value) {
+    var index = state[key].indexOf(value);
+    if (index !== -1) state[key].splice(index, 1);
     updateFilterState();
     renderList();
   }
@@ -288,7 +304,7 @@
       button.type = 'button';
       button.title = '取消这个筛选';
       button.addEventListener('click', function () {
-        removeFilter(item.key);
+        removeFilter(item.key, item.value);
       });
       els.activeFilters.appendChild(button);
     });
@@ -306,7 +322,7 @@
     Array.prototype.forEach.call(els.filterGroups.querySelectorAll('.filter-chip'), function (chip) {
       var key = chip.getAttribute('data-filter-key');
       var value = chip.getAttribute('data-value');
-      chip.setAttribute('aria-pressed', state[key] === value ? 'true' : 'false');
+      chip.setAttribute('aria-pressed', state[key].indexOf(value) !== -1 ? 'true' : 'false');
     });
     renderActiveFilters();
   }
@@ -321,6 +337,16 @@
     return unique(values);
   }
 
+  function countFor(key, value) {
+    return state.posts.filter(function (post) {
+      if (key === 'year') return post.date.slice(0, 4) === value;
+      if (key === 'series') return post.series === value;
+      if (key === 'tag') return post.tags.indexOf(value) !== -1;
+      if (key === 'warning') return post.warnings.indexOf(value) !== -1;
+      return false;
+    }).length;
+  }
+
   function addFilterGroup(label, key, values) {
     if (!values.length) return;
     var group = make('div', 'filter-group');
@@ -331,7 +357,8 @@
       button.type = 'button';
       button.setAttribute('data-filter-key', key);
       button.setAttribute('data-value', value);
-      button.setAttribute('aria-pressed', state[key] === value ? 'true' : 'false');
+      button.setAttribute('aria-pressed', state[key].indexOf(value) !== -1 ? 'true' : 'false');
+      button.appendChild(make('span', 'filter-count-num', String(countFor(key, value))));
       button.addEventListener('click', function () {
         setFilter(key, value);
       });
@@ -343,16 +370,15 @@
 
   function buildFilterGroups() {
     els.filterGroups.innerHTML = '';
+    var byName = function (a, b) { return a.localeCompare(b, 'zh-CN'); };
     var years = uniqueValues(function (post) { return post.date ? post.date.slice(0, 4) : ''; }).sort().reverse();
-    var warnings = uniqueValues(function (post) { return post.warnings; }).sort(function (a, b) {
-      return a.localeCompare(b, 'zh-CN');
-    });
-    var series = uniqueValues(function (post) { return post.series; }).sort(function (a, b) {
-      return a.localeCompare(b, 'zh-CN');
-    });
-    addFilterGroup('年份', 'year', years);
-    addFilterGroup('内容提示', 'warning', warnings);
-    addFilterGroup('系列', 'series', series);
+    var series = uniqueValues(function (post) { return post.series; }).sort(byName);
+    var tags = uniqueValues(function (post) { return post.tags; }).sort(byName);
+    var warnings = uniqueValues(function (post) { return post.warnings; }).sort(byName);
+    addFilterGroup('文章所属系列', 'series', series);
+    addFilterGroup('更新时间', 'year', years);
+    addFilterGroup('内容标签', 'tag', tags);
+    addFilterGroup('预警避雷', 'warning', warnings);
   }
 
   function pad2(value) {
@@ -421,71 +447,65 @@
     els.heatPop.style.setProperty('--arrow-x', Math.max(10, Math.min(arrow, width - 10)) + 'px');
   }
 
+  function currentHeatMonth() {
+    var latest = state.posts[0];
+    if (latest && /^\d{4}-\d{2}/.test(latest.date)) {
+      return {
+        year: Number(latest.date.slice(0, 4)),
+        month: Number(latest.date.slice(5, 7)) - 1
+      };
+    }
+    var now = new Date();
+    return { year: now.getFullYear(), month: now.getMonth() };
+  }
+
   function renderCalendar() {
     var range = heatRange();
-    if (state.heatYear === null) state.heatYear = range.max;
+    if (state.heatYear === null || state.heatMonth === null) {
+      var initial = currentHeatMonth();
+      if (state.heatYear === null) state.heatYear = initial.year;
+      if (state.heatMonth === null) state.heatMonth = initial.month;
+    }
     state.heatYear = Math.max(range.min, Math.min(state.heatYear, range.max));
+    state.heatMonth = Math.max(0, Math.min(11, state.heatMonth));
 
-    els.calYear.textContent = state.heatYear;
-    els.calPrev.disabled = state.heatYear <= range.min;
-    els.calNext.disabled = state.heatYear >= range.max;
+    var year = state.heatYear;
+    var month = state.heatMonth;
+    els.calYear.textContent = String(year);
+    els.calMonth.textContent = (month + 1) + '月';
+    els.calYearPrev.disabled = year <= range.min;
+    els.calYearNext.disabled = year >= range.max;
+    els.calMonthPrev.disabled = year <= range.min && month === 0;
+    els.calMonthNext.disabled = year >= range.max && month === 11;
+    els.calendar.setAttribute('aria-label', year + '年' + (month + 1) + '月文章发布记录');
+
     els.heatmap.innerHTML = '';
     hideHeatPop();
-
     var today = localToday();
-    var year = state.heatYear;
-    var start = new Date(year, 0, 1);
-    start.setDate(start.getDate() - start.getDay());
-    var end = new Date(year, 11, 31);
-    end.setDate(end.getDate() + (6 - end.getDay()));
 
-    var weeks = [];
-    var cursor = new Date(start.getTime());
-    while (cursor <= end) {
-      var week = [];
-      for (var i = 0; i < 7; i += 1) {
-        var date = new Date(cursor.getTime());
-        date.setDate(cursor.getDate() + i);
-        week.push(date);
-      }
-      weeks.push(week);
-      cursor.setDate(cursor.getDate() + 7);
-    }
+    var first = new Date(year, month, 1);
+    var offset = (first.getDay() + 6) % 7;
+    var days = new Date(year, month + 1, 0).getDate();
+    var rows = Math.ceil((offset + days) / 7);
 
-    els.heatmap.style.setProperty('--weeks', String(weeks.length));
-    var graph = make('div', 'heat-graph');
-
-    var months = make('div', 'heat-months');
-    months.setAttribute('aria-hidden', 'true');
-    weeks.forEach(function (week) {
-      var first = null;
-      week.forEach(function (date) {
-        if (date.getFullYear() === year && date.getDate() === 1) first = date;
-      });
-      var label = first ? (first.getMonth() + 1) + '月' : '';
-      months.appendChild(make('span', 'heat-month', label));
+    var dows = make('div', 'heat-dows');
+    dows.setAttribute('aria-hidden', 'true');
+    ['一', '二', '三', '四', '五', '六', '日'].forEach(function (name) {
+      dows.appendChild(make('span', '', name));
     });
-    graph.appendChild(months);
-
-    var body = make('div', 'heat-body');
-    var weekdays = make('div', 'heat-weekdays');
-    weekdays.setAttribute('aria-hidden', 'true');
-    ['', '一', '', '三', '', '五', ''].forEach(function (name) {
-      weekdays.appendChild(make('span', 'heat-weekday', name));
-    });
-    body.appendChild(weekdays);
 
     var grid = make('div', 'heat-grid');
     grid.setAttribute('role', 'grid');
-    weeks.forEach(function (week) {
-      week.forEach(function (date) {
-        if (date.getFullYear() !== year) {
+    for (var row = 0; row < rows; row += 1) {
+      for (var col = 0; col < 7; col += 1) {
+        var dayNumber = row * 7 + col - offset + 1;
+        if (dayNumber < 1 || dayNumber > days) {
           var out = make('span', 'heat-cell is-out');
           out.setAttribute('aria-hidden', 'true');
           grid.appendChild(out);
-          return;
+          continue;
         }
-        var key = date.getFullYear() + '-' + pad2(date.getMonth() + 1) + '-' + pad2(date.getDate());
+        var key = year + '-' + pad2(month + 1) + '-' + pad2(dayNumber);
         var entries = heatIndex[key] || [];
         var cell;
         if (entries.length) {
@@ -505,13 +525,14 @@
           cell.setAttribute('aria-label', key + '，没有文章');
         }
         cell.setAttribute('data-level', String(Math.min(4, entries.length)));
+        cell.setAttribute('data-date', key);
         if (key === today) cell.classList.add('is-today');
+        cell.appendChild(make('span', 'heat-day', String(dayNumber)));
         grid.appendChild(cell);
-      });
-    });
-    body.appendChild(grid);
-    graph.appendChild(body);
-    els.heatmap.appendChild(graph);
+      }
+    }
+    els.heatmap.appendChild(dows);
+    els.heatmap.appendChild(grid);
   }
 
     function showLoadError(message) {
@@ -547,22 +568,47 @@
   });
 
   els.filterClear.addEventListener('click', function () {
-    state.year = '';
-    state.warning = '';
-    state.tag = '';
-    state.series = '';
+    state.series = [];
+    state.year = [];
+    state.tag = [];
+    state.warning = [];
     updateFilterState();
     renderList();
   });
 
-  els.calPrev.addEventListener('click', function () {
+  els.calYearPrev.addEventListener('click', function () {
     state.heatYear -= 1;
     renderCalendar();
   });
 
-  els.calNext.addEventListener('click', function () {
+  els.calYearNext.addEventListener('click', function () {
     state.heatYear += 1;
     renderCalendar();
+  });
+
+  function shiftHeatMonth(delta) {
+    var month = state.heatMonth + delta;
+    var year = state.heatYear;
+    if (month < 0) {
+      month = 11;
+      year -= 1;
+    } else if (month > 11) {
+      month = 0;
+      year += 1;
+    }
+    var range = heatRange();
+    if (year < range.min || year > range.max) return;
+    state.heatYear = year;
+    state.heatMonth = month;
+    renderCalendar();
+  }
+
+  els.calMonthPrev.addEventListener('click', function () {
+    shiftHeatMonth(-1);
+  });
+
+  els.calMonthNext.addEventListener('click', function () {
+    shiftHeatMonth(1);
   });
 
   document.addEventListener('click', function (event) {

@@ -719,8 +719,7 @@ body.about-page.archive-page {
 /* 右侧搜索区 */
 
 .index {
-  border-left: 2px solid var(--ink);
-  padding-left: 1.35rem;
+  padding-left: 0;
 }
 
 .index-head {
@@ -948,7 +947,7 @@ body.about-page.archive-page {
   font-family: var(--font-mono);
   font-size: .56rem;
   line-height: 1.65;
-  box-shadow: 4px 4px 0 var(--line-strong);
+  box-shadow: 0 10px 28px rgba(24, 24, 24, .12);
 }
 
 .heat-pop[hidden] {
@@ -1120,7 +1119,6 @@ body.about-page.archive-page {
   margin: 0;
   padding: 1.45rem 1.55rem 1.55rem;
   border: 1px solid var(--panel-line);
-  border-left: 4px solid var(--accent);
   background: var(--panel-2);
 }
 
