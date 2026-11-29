@@ -9,7 +9,6 @@
     year: [],
     tag: [],
     warning: [],
-    filterOpen: false,
     heatYear: null,
     heatMonth: null
   };
@@ -26,13 +25,11 @@
     streamCount: document.getElementById('stream-count'),
     empty: document.getElementById('empty'),
     search: document.getElementById('search'),
-    filterToggle: document.getElementById('filter-toggle'),
     filterPanel: document.getElementById('filter-panel'),
     filterGroups: document.getElementById('filter-groups'),
     filterCount: document.getElementById('filter-count'),
     activeFilters: document.getElementById('active-filters'),
     filterClear: document.getElementById('filter-clear'),
-    filterClose: document.getElementById('filter-close'),
     feature: document.getElementById('feature'),
     featureLink: document.getElementById('feature-link'),
     featureTitle: document.getElementById('feature-title'),
@@ -316,8 +313,6 @@
     var count = filters.length;
     els.filterCount.textContent = count ? String(count) : '';
     els.filterCount.hidden = count === 0;
-    els.filterToggle.setAttribute('aria-expanded', state.filterOpen ? 'true' : 'false');
-    els.filterPanel.hidden = !state.filterOpen;
     els.filterClear.disabled = count === 0;
     Array.prototype.forEach.call(els.filterGroups.querySelectorAll('.filter-chip'), function (chip) {
       var key = chip.getAttribute('data-filter-key');
@@ -546,24 +541,13 @@
     els.filterGroups.innerHTML = '';
     els.activeFilters.hidden = true;
     els.filterCount.hidden = true;
-    els.filterPanel.hidden = true;
-    els.filterToggle.disabled = true;
+    els.filterClear.disabled = true;
     els.feature.hidden = true;
   }
 
   els.search.addEventListener('input', function () {
     state.query = els.search.value.trim().toLowerCase();
     renderList();
-    updateFilterState();
-  });
-
-  els.filterToggle.addEventListener('click', function () {
-    state.filterOpen = !state.filterOpen;
-    updateFilterState();
-  });
-
-  els.filterClose.addEventListener('click', function () {
-    state.filterOpen = false;
     updateFilterState();
   });
 
@@ -619,11 +603,6 @@
   document.addEventListener('keydown', function (event) {
     if (event.key !== 'Escape') return;
     hideHeatPop();
-    if (state.filterOpen) {
-      state.filterOpen = false;
-      updateFilterState();
-      els.filterToggle.focus();
-    }
   });
 
   fetch('posts.json', { cache: 'no-store' })

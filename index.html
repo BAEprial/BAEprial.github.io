@@ -88,15 +88,12 @@
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
         <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
       </div>
-      <div class="side-filter">
-        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span></button>
-      </div>
+      <div class="side-title filter-heading">筛选<span class="filter-count" id="filter-count" hidden></span></div>
       <div class="active-filters" id="active-filters" hidden></div>
-      <div class="filter-panel" id="filter-panel" hidden>
+      <div class="filter-panel" id="filter-panel">
         <div id="filter-groups"></div>
         <div class="filter-foot">
           <button type="button" id="filter-clear">清除全部</button>
-          <button type="button" id="filter-close">收起</button>
         </div>
       </div>
 
@@ -133,6 +130,6 @@
 </footer>
 </div>
 <script src="assets/js/theme.js"></script>
-<script src="assets/js/home.js?v=ao3"></script>
+<script src="assets/js/home.js?v=expanded"></script>
 </body>
 </html>
