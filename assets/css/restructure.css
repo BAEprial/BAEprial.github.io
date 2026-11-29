@@ -24,7 +24,7 @@ body.v4 .latest-grid {
 body.v4 .latest-card {
   display: flex;
   flex-direction: column;
-  width: 94%;
+  width: 100%;
   min-height: 268px;
   padding: 34px 38px 28px;
   border: 1px solid var(--v4-line);
@@ -34,7 +34,6 @@ body.v4 .latest-card {
   text-decoration: none;
   transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
 }
-body.v4 .latest-card:nth-child(even) { align-self: flex-end; }
 body.v4 .latest-card:hover {
   border-color: var(--v4-line-strong);
   transform: translateY(-2px);
@@ -95,8 +94,8 @@ body.v4 .latest-arrow {
 
 body.v4.archive-page .archive-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 240px;
-  gap: 62px;
+  grid-template-columns: minmax(0, 240px) minmax(0, 1fr) 240px;
+  gap: 30px;
   max-width: none;
   margin: 0;
   padding: 0;
@@ -107,7 +106,7 @@ body.v4.archive-page .archive-head {
   margin-bottom: 20px;
 }
 
-body.v4.archive-page .archive-feed { min-width: 0; }
+body.v4.archive-page .archive-feed { grid-column: 2; min-width: 0; }
 
 body.v4 .card-grid {
   display: flex;
@@ -200,9 +199,10 @@ body.v4 .pc-arrow {
   color: var(--v4-soft);
 }
 
-/* ============ 文章页：右侧搜索与筛选 ============ */
+/* ============ 文章页：右侧搜索 ============ */
 
 body.v4.archive-page .archive-side {
+  grid-column: 3;
   position: sticky;
   top: 20px;
   padding: 0;
@@ -227,64 +227,6 @@ body.v4.archive-page .archive-side .search-box {
 body.v4.archive-page .archive-side .search-box svg { width: 13px; height: 13px; }
 body.v4.archive-page .archive-side .search-box input { font-size: .8rem; }
 
-body.v4.archive-page .archive-side .side-filter { margin-top: 10px; }
-body.v4.archive-page .archive-side .filter-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  padding: 8px 10px;
-  border: 1px solid var(--v4-line);
-  border-radius: 3px;
-  background: var(--v4-surface);
-  color: var(--v4-soft);
-  font-family: var(--font-mono);
-  font-size: .68rem;
-  letter-spacing: .03em;
-  cursor: pointer;
-  transition: border-color .15s ease, color .15s ease;
-}
-body.v4.archive-page .archive-side .filter-toggle:hover {
-  border-color: var(--v4-line-strong);
-  color: var(--v4-ink);
-}
-body.v4.archive-page .archive-side .filter-toggle[aria-expanded="true"] {
-  border-color: var(--v4-line-strong);
-  color: var(--v4-ink);
-}
-body.v4.archive-page .archive-side .filter-count {
-  margin-left: auto;
-  margin-right: 8px;
-  font-family: var(--font-mono);
-  font-size: .62rem;
-  color: var(--v4-soft);
-}
-body.v4.archive-page .archive-side .filter-caret {
-  font-size: .8rem;
-  line-height: 1;
-  transition: transform .15s ease;
-}
-body.v4.archive-page .archive-side .filter-toggle[aria-expanded="true"] .filter-caret { transform: rotate(180deg); }
-
-body.v4.archive-page .archive-side .filter-panel {
-  margin-top: 10px;
-  padding: 4px 12px;
-  border: 1px solid var(--v4-line);
-  border-radius: 4px;
-  background: var(--v4-surface);
-}
-body.v4.archive-page .archive-side .filter-panel[hidden] { display: none; }
-body.v4.archive-page .archive-side .filter-group { padding: 8px 0; }
-body.v4.archive-page .archive-side .filter-group h4 { margin-bottom: 5px; font-size: .62rem; }
-body.v4.archive-page .archive-side .filter-chip,
-body.v4.archive-page .archive-side .active-filter {
-  padding: 2px 6px;
-  font-size: .65rem;
-}
-body.v4.archive-page .archive-side .filter-foot { padding: 7px 0; }
-body.v4.archive-page .archive-side .filter-foot button { font-size: .65rem; }
-body.v4.archive-page .archive-side .active-filters { margin-top: 10px; }
-
 /* ============ 自适应 ============ */
 
 @media (max-width: 900px) {
@@ -294,5 +236,7 @@ body.v4.archive-page .archive-side .active-filters { margin-top: 10px; }
     grid-template-columns: 1fr;
     gap: 28px;
   }
+  body.v4.archive-page .archive-feed,
+  body.v4.archive-page .archive-side { grid-column: 1; }
   body.v4.archive-page .archive-side { position: static; }
 }

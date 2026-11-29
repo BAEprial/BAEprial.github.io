@@ -1297,7 +1297,7 @@
 
   function bindEvents() {
     els.btnSave.addEventListener('click', function () {
-      saveNow().then(function () { toast('已存到本机'); });
+      saveNow();
     });
     els.btnNew.addEventListener('click', createNewDraft);
     els.btnPreview.addEventListener('click', openPreview);

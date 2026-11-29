@@ -1035,12 +1035,15 @@ body.writer::after {
   max-width: min(80vw, 480px);
   padding: .68rem .9rem;
   transform: translate(-50%, 14px);
-  background: var(--ink);
-  color: var(--paper);
+  border: 1px solid var(--v4-line);
+  border-radius: 3px;
+  background: var(--v4-surface);
+  color: var(--v4-ink);
   font-family: var(--font-mono);
   font-size: .6rem;
   line-height: 1.5;
   letter-spacing: .04em;
+  box-shadow: 0 4px 14px rgba(24, 24, 24, .05);
   opacity: 0;
   pointer-events: none;
   transition: opacity .18s ease, transform .18s ease;
@@ -1052,8 +1055,9 @@ body.writer::after {
 }
 
 .toast.error {
-  background: var(--invert-bg);
-  color: var(--invert-ink);
+  border-color: var(--v4-line-strong);
+  background: var(--v4-surface-2);
+  color: var(--v4-ink);
 }
 
 
@@ -1173,8 +1177,9 @@ body.writer::after {
 }
 
 :root[data-theme="light"] .toast.error {
-  background: var(--invert-bg);
-  color: var(--invert-ink);
+  border-color: var(--v4-line-strong);
+  background: var(--v4-surface-2);
+  color: var(--v4-ink);
 }
 
 /* ---------- 窄屏 ---------- */

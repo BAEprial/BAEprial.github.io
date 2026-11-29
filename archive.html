@@ -23,8 +23,7 @@
 <link rel="stylesheet" href="assets/css/archive.css">
 <link rel="stylesheet" href="assets/css/redesign.css">
 <link rel="stylesheet" href="assets/css/refine.css">
-<link rel="stylesheet" href="assets/css/ao3-filter.css">
-<link rel="stylesheet" href="assets/css/restructure.css?v=restyle2">
+<link rel="stylesheet" href="assets/css/restructure.css?v=restyle3">
 </head>
 <body class="archive-page v4">
 <div class="site-page">
@@ -52,27 +51,15 @@
         <h2 id="archive-title">全部文章</h2>
         <span class="list-count" id="archive-count">—</span>
       </div>
-      <div class="active-filters" id="active-filters" hidden></div>
       <div class="card-grid" id="card-grid"></div>
       <p class="empty" id="archive-empty" hidden>没有匹配的文章。</p>
     </div>
 
-    <aside class="archive-side" aria-label="搜索与筛选">
+    <aside class="archive-side" aria-label="搜索">
       <div class="side-title">搜索</div>
       <div class="search-box">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
         <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
-      </div>
-
-      <div class="side-filter">
-        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span><span class="filter-caret" aria-hidden="true">⌄</span></button>
-      </div>
-      <div class="filter-panel" id="filter-panel" hidden>
-        <div id="filter-groups"></div>
-        <div class="filter-foot">
-          <button type="button" id="filter-clear">清除全部</button>
-          <button type="button" id="filter-close">收起</button>
-        </div>
       </div>
     </aside>
   </div>
@@ -87,6 +74,6 @@
 </footer>
 </div>
 <script src="assets/js/theme.js"></script>
-<script src="assets/js/archive.js?v=restyle2"></script>
+<script src="assets/js/archive.js?v=searchonly"></script>
 </body>
 </html>
