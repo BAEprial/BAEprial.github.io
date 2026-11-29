@@ -1376,7 +1376,7 @@
     document.addEventListener('keydown', function (event) {
       if ((event.ctrlKey || event.metaKey) && (event.key === 's' || event.key === 'S')) {
         event.preventDefault();
-        saveNow().then(function () { toast('已存到本机'); });
+        saveNow();
       }
       if (event.key === 'Escape') document.body.classList.remove('drafts-open');
     });
