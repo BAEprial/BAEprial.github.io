@@ -383,6 +383,31 @@
       '<span>' + esc(fmtDate(post.date)) + '</span>' +
       (post.series ? '<span class="tag tag-series">' + esc(post.series) + '</span>' : '<span class="tag">散篇</span>') +
       (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('');
+    var shareBtn = document.createElement('button');
+    shareBtn.type = 'button';
+    shareBtn.className = 'share-btn';
+    shareBtn.textContent = '复制分享链接';
+    shareBtn.addEventListener('click', function () {
+      var shareUrl = new URL('share/' + encodeURIComponent(post.slug) + '.html', window.location.href).href;
+      function done() { shareBtn.textContent = '已复制'; setTimeout(function () { shareBtn.textContent = '复制分享链接'; }, 1600); }
+      function fallback() {
+        var area = document.createElement('textarea');
+        area.value = shareUrl;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        try { document.execCommand('copy'); done(); } catch (event) { window.prompt('复制分享链接：', shareUrl); }
+        area.remove();
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(shareUrl).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+    document.getElementById('post-meta').appendChild(shareBtn);
     document.getElementById('post-body').innerHTML = post.body;
     var index = posts.indexOf(post);
     var newer = posts[index - 1];
