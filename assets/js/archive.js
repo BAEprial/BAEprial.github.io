@@ -166,13 +166,20 @@
       var card = make('a', 'post-card');
       card.href = postUrl(post);
 
-      var top = make('div', 'pc-top');
+      var avatar = make('img', 'pc-avatar');
+      avatar.src = 'assets/img/avatar.jpg';
+      avatar.alt = '';
+
+      var body = make('div', 'pc-body');
+
+      var head = make('div', 'pc-head');
+      head.appendChild(make('span', 'pc-author', '憬刀'));
       if (post.date) {
         var time = make('time', 'pc-date', post.date);
         time.setAttribute('datetime', post.date);
-        top.appendChild(time);
+        head.appendChild(time);
       }
-      if (post.series) top.appendChild(make('span', 'pc-series', '系列 · ' + post.series));
+      if (post.series) head.appendChild(make('span', 'pc-series', '系列 · ' + post.series));
 
       var title = make('h3', 'pc-title', post.title);
       var summary = make('p', 'pc-summary', post.summary || '打开阅读这篇文章。');
@@ -184,13 +191,15 @@
       post.warnings.slice(0, 2).forEach(function (warning) {
         foot.appendChild(make('span', 'pc-warning', '提示 · ' + warning));
       });
-      var arrow = make('span', 'pc-arrow', '阅读 →');
-      foot.appendChild(arrow);
+      foot.appendChild(make('span', 'pc-arrow', '阅读 →'));
 
-      card.appendChild(top);
-      card.appendChild(title);
-      card.appendChild(summary);
-      if (foot.childNodes.length) card.appendChild(foot);
+      body.appendChild(head);
+      body.appendChild(title);
+      body.appendChild(summary);
+      if (foot.childNodes.length) body.appendChild(foot);
+
+      card.appendChild(avatar);
+      card.appendChild(body);
       els.cardGrid.appendChild(card);
     });
 

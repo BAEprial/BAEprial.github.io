@@ -5,6 +5,7 @@
 
   var API = 'https://api.github.com/repos/BAEprial/baeprial.github.io';
   var TOKEN_KEY = 'writer:github-token';
+  var PASSWORD_KEY = 'writer:local-password';
   var LAST_KEY = 'writer:last';
   var DB_NAME = 'gobiblog-writer';
   var STORE = 'drafts';
@@ -45,7 +46,11 @@
     pubSubmit: document.getElementById('pub-submit'),
     pubClear: document.getElementById('pub-clear'),
     gate: document.getElementById('writer-gate'),
-    gateToken: document.getElementById('gate-token'),
+    gateLead: document.getElementById('gate-lead'),
+    gatePasswordField: document.getElementById('gate-password-field'),
+    gatePassword: document.getElementById('gate-password'),
+    gateAdvanced: document.getElementById('gate-advanced'),
+    gatePublishKey: document.getElementById('gate-publish-key'),
     gateError: document.getElementById('gate-error'),
     gateUnlock: document.getElementById('gate-unlock'),
     writerApp: document.querySelector('.writer-app'),
@@ -1062,7 +1067,7 @@
     els.pubSlug.textContent = slug;
     els.pubTokenState.textContent = token ? '已存本机 · 自动带出' : '未设置';
     els.pubSubmit.disabled = !token;
-    els.pubSubmit.textContent = token ? '确认发布' : '需设置令牌';
+    els.pubSubmit.textContent = token ? '确认发布' : '需配置发布密钥';
     els.pubError.hidden = true;
     els.pubError.textContent = '';
     els.pubProgress.hidden = true;
@@ -1079,7 +1084,7 @@
     var token = '';
     try { token = window.localStorage.getItem(TOKEN_KEY) || ''; } catch (error) {}
     if (!token) {
-      showPubError('本机还没有令牌，请先设置。');
+      showPubError('本机还没有发布密钥，请在门禁的「发布设置」里配置一次。');
       closeDialog(els.publishDialog);
       showGate();
       return;
@@ -1143,7 +1148,20 @@
     }
   }
 
-  /* ---------- 门禁：本机令牌 ---------- */
+  /* ---------- 门禁：本机密码 + 发布密钥 ---------- */
+
+  function readLocal(key) {
+    try { return window.localStorage.getItem(key) || ''; } catch (error) { return ''; }
+  }
+
+  function writeLocal(key, value) {
+    try { window.localStorage.setItem(key, value); return true; } catch (error) { return false; }
+  }
+
+  function gateError(message) {
+    els.gateError.hidden = false;
+    els.gateError.textContent = message;
+  }
 
   function showGate() {
     if (!els.gate) return;
@@ -1151,6 +1169,26 @@
     if (els.writerApp) els.writerApp.hidden = true;
     els.gateError.hidden = true;
     els.gateError.textContent = '';
+
+    var hasPassword = Boolean(readLocal(PASSWORD_KEY));
+    var hasToken = Boolean(readLocal(TOKEN_KEY));
+
+    if (els.gateLead) {
+      els.gateLead.textContent = hasPassword
+        ? '此页面仅限本站作者使用，请输入你设置的密码。'
+        : '此页面仅限本站作者使用。首次使用请设置一个密码。';
+    }
+    if (els.gateUnlock) {
+      els.gateUnlock.textContent = hasPassword ? '解锁写作' : '设置并进入';
+    }
+    if (els.gateAdvanced) {
+      els.gateAdvanced.hidden = hasToken;
+      els.gateAdvanced.open = !hasToken;
+    }
+    if (els.gatePassword) {
+      els.gatePassword.value = '';
+      window.setTimeout(function () { els.gatePassword.focus(); }, 30);
+    }
   }
 
   function hideGate() {
@@ -1170,27 +1208,83 @@
     loadInitial();
   }
 
+  function verifyPublishKey(key, done) {
+    if (!window.fetch) { done(true); return; }
+    els.gateUnlock.disabled = true;
+    els.gateUnlock.textContent = '验证中…';
+    window.fetch('https://api.github.com/user', {
+      headers: { Authorization: 'Bearer ' + key, Accept: 'application/vnd.github+json' }
+    }).then(function (response) {
+      done(response.ok);
+    }).catch(function () {
+      done(false);
+    }).then(function () {
+      els.gateUnlock.disabled = false;
+      els.gateUnlock.textContent = readLocal(PASSWORD_KEY) ? '解锁写作' : '设置并进入';
+    });
+  }
+
   function unlock() {
-    var token = (els.gateToken.value || '').trim();
-    if (!token) {
-      els.gateError.hidden = false;
-      els.gateError.textContent = '请输入访问令牌。';
-      els.gateToken.focus();
+    var password = (els.gatePassword.value || '').trim();
+    var savedPassword = readLocal(PASSWORD_KEY);
+    var savedToken = readLocal(TOKEN_KEY);
+
+    if (!password) {
+      gateError('请输入密码。');
+      els.gatePassword.focus();
       return;
     }
-    try { window.localStorage.setItem(TOKEN_KEY, token); } catch (error) {}
-    els.gateToken.value = '';
+    if (savedPassword && password !== savedPassword) {
+      gateError('密码不正确，请重试。');
+      els.gatePassword.select();
+      return;
+    }
+
+    var publishKey = '';
+    if (!savedToken) {
+      publishKey = (els.gatePublishKey.value || '').trim();
+      if (!publishKey) {
+        gateError('首次使用需要发布密钥，请展开「发布设置」填写。');
+        els.gateAdvanced.hidden = false;
+        els.gateAdvanced.open = true;
+        els.gatePublishKey.focus();
+        return;
+      }
+      verifyPublishKey(publishKey, function (valid) {
+        if (!valid) {
+          gateError('发布密钥无效或网络不通，请检查后重试。');
+          return;
+        }
+        writeLocal(TOKEN_KEY, publishKey);
+        finishUnlock(savedPassword, password);
+      });
+      return;
+    }
+
+    finishUnlock(savedPassword, password);
+  }
+
+  function finishUnlock(savedPassword, password) {
+    if (!savedPassword && !writeLocal(PASSWORD_KEY, password)) {
+      gateError('浏览器不允许保存密码，请检查隐私设置。');
+      return;
+    }
+    els.gatePassword.value = '';
+    if (els.gatePublishKey) els.gatePublishKey.value = '';
     hideGate();
     startApp();
-    toast('已记住令牌，之后无需再输入');
+    toast(savedPassword ? '已解锁写作' : '密码和发布密钥已记住，之后无需再输入');
   }
 
   els.gateUnlock.addEventListener('click', unlock);
-  els.gateToken.addEventListener('keydown', function (event) {
-    if (event.key === 'Enter') {
-      event.preventDefault();
-      unlock();
-    }
+  [els.gatePassword, els.gatePublishKey].forEach(function (input) {
+    if (!input) return;
+    input.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        unlock();
+      }
+    });
   });
 
   /* ---------- 事件 ---------- */
@@ -1273,10 +1367,10 @@
       try { window.localStorage.removeItem(TOKEN_KEY); } catch (error) {}
       els.pubTokenState.textContent = '未设置';
       els.pubSubmit.disabled = true;
-      els.pubSubmit.textContent = '需设置令牌';
+      els.pubSubmit.textContent = '需配置发布密钥';
       closeDialog(els.publishDialog);
       showGate();
-      toast('已清除本机令牌');
+      toast('已清除发布密钥');
     });
 
     document.addEventListener('keydown', function (event) {
@@ -1303,9 +1397,7 @@
   }
 
   function init() {
-    var token = '';
-    try { token = window.localStorage.getItem(TOKEN_KEY) || ''; } catch (error) {}
-    if (!token) {
+    if (!readLocal(PASSWORD_KEY) || !readLocal(TOKEN_KEY)) {
       showGate();
       return;
     }

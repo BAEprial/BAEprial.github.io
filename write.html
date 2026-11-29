@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="assets/css/redesign.css">
 <link rel="stylesheet" href="assets/css/refine.css">
 <link rel="stylesheet" href="assets/css/tag-input.css">
-<link rel="stylesheet" href="assets/css/writer-ui.css">
+<link rel="stylesheet" href="assets/css/writer-ui.css?v=pw">
 </head>
 <body class="writer v4">
 
@@ -172,15 +172,15 @@
       <dl class="pub-summary">
         <div><dt>标题</dt><dd id="pub-title">—</dd></div>
         <div><dt>slug</dt><dd id="pub-slug">—</dd></div>
-        <div><dt>令牌</dt><dd id="pub-token-state">—</dd></div>
+        <div><dt>发布密钥</dt><dd id="pub-token-state">—</dd></div>
       </dl>
-      <p class="hint">令牌只存本机浏览器，发布时自动带出，不用每次输入。</p>
+      <p class="hint">发布密钥只存本机浏览器，发布时自动带出，不用每次输入。</p>
       <p class="dialog-error" id="pub-error" hidden></p>
       <p class="dialog-progress" id="pub-progress" hidden></p>
       <div class="pub-result" id="pub-result" hidden></div>
     </div>
     <footer class="dialog-foot">
-      <button type="button" class="link-btn" id="pub-clear">清除本机令牌</button>
+      <button type="button" class="link-btn" id="pub-clear">清除发布密钥</button>
       <span class="spacer"></span>
       <button type="button" class="btn" data-close="publish-dialog">取消</button>
       <button type="button" class="btn primary" id="pub-submit">确认发布</button>
@@ -192,11 +192,21 @@
   <div class="gate-card">
     <div class="gate-mark">✎</div>
     <h1>写作</h1>
-    <p>此页面仅限本站作者使用。首次使用需在本机设置访问令牌，之后每次都无需输入。</p>
-    <label class="gate-field">访问令牌<input id="gate-token" type="password" placeholder="github_pat_..." autocomplete="off"></label>
+    <p id="gate-lead">此页面仅限本站作者使用。首次使用请设置一个密码。</p>
+    <label class="gate-field" id="gate-password-field">设置密码<input id="gate-password" type="password" placeholder="自己设一个，之后本机免输入" autocomplete="off"></label>
+    <details class="gate-advanced" id="gate-advanced">
+      <summary>发布设置（首次使用）</summary>
+      <p>发布文章需要 GitHub 发布密钥，获取一次即可，之后自动记住：</p>
+      <ol>
+        <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 密钥生成页</a></li>
+        <li>仓库选 <code>baeprial.github.io</code>，权限勾 <code>Contents: Read and write</code></li>
+        <li>点 <b>Generate token</b>，复制那串字符粘到下框</li>
+      </ol>
+      <label class="gate-field">发布密钥<input id="gate-publish-key" type="password" placeholder="粘贴生成的密钥" autocomplete="off"></label>
+    </details>
     <p class="gate-error" id="gate-error" hidden></p>
-    <button type="button" class="btn primary" id="gate-unlock">解锁写作</button>
-    <p class="gate-hint">令牌只保存在这台电脑的浏览器里，不会写进文章或上传到任何地方。</p>
+    <button type="button" class="btn primary" id="gate-unlock">设置并进入</button>
+    <p class="gate-hint">密码与发布密钥只保存在这台电脑的浏览器里，不会上传到站点。</p>
     <a class="gate-back" href="./">← 返回首页</a>
   </div>
 </div>
@@ -209,6 +219,6 @@
 <script src="assets/vendor/marked.umd.js"></script>
 <script src="assets/vendor/purify.min.js"></script>
 <script src="assets/js/tag-input.js"></script>
-<script src="assets/js/write.js"></script>
+<script src="assets/js/write.js?v=pw"></script>
 </body>
 </html>

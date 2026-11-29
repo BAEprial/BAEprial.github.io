@@ -112,12 +112,12 @@ body.writer .writer-gate {
 body.writer .writer-gate[hidden] { display: none; }
 
 body.writer .gate-card {
-  width: min(400px, 100%);
-  padding: 36px 34px;
+  width: min(440px, 100%);
+  padding: 34px 32px;
   border: 1px solid var(--v4-line);
   border-radius: var(--v4-radius);
   background: var(--v4-surface);
-  text-align: center;
+  text-align: left;
 }
 body.writer .gate-mark {
   font-size: 1.8rem;
@@ -180,6 +180,43 @@ body.writer .gate-back {
   text-decoration: none;
 }
 body.writer .gate-back:hover { color: var(--v4-ink); }
+
+body.writer .gate-advanced {
+  margin: 2px 0 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--v4-line);
+}
+body.writer .gate-advanced[hidden] { display: none; }
+body.writer .gate-advanced summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .03em;
+  color: var(--v4-soft);
+}
+body.writer .gate-advanced summary::-webkit-details-marker { display: none; }
+body.writer .gate-advanced summary::before { content: '▸ '; }
+body.writer .gate-advanced[open] summary::before { content: '▾ '; }
+body.writer .gate-advanced summary:hover { color: var(--v4-ink); }
+body.writer .gate-advanced > p,
+body.writer .gate-advanced ol {
+  margin: 10px 0;
+  color: var(--v4-soft);
+  font-size: .72rem;
+  line-height: 1.65;
+}
+body.writer .gate-advanced ol { padding-left: 18px; }
+body.writer .gate-advanced code {
+  padding: 1px 4px;
+  border-radius: 2px;
+  background: var(--v4-surface-2);
+  font-family: var(--font-mono);
+  font-size: .68rem;
+}
+body.writer .gate-advanced a { color: var(--v4-ink); text-decoration: underline; }
+body.writer .gate-advanced .gate-field { margin-top: 12px; }
+body.writer .gate-advanced .gate-field input { font-size: .72rem; }
 
 /* ============ 发布确认摘要 ============ */
 
