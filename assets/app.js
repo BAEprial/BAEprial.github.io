@@ -397,7 +397,7 @@
         button.setAttribute('title', '切换到' + next + '模式');
         button.setAttribute('aria-pressed', String(theme === 'dark'));
       });
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#2a1a0e' : '#f8f7ff');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0d0c0a' : '#fbf9ff');
     }
     var saved = 'light';
     try { saved = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'; } catch (event) {}
