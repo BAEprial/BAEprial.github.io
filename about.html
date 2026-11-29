@@ -5,18 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>憬刀 | 戈壁滩</title>
 <meta name="description" content="憬刀的个人页面。">
-<meta name="theme-color" content="#d5d4d0">
+<meta name="theme-color" content="#181818">
 <script>
 (function () {
   try {
     var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') {
-      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
+    if (t !== 'light' && t !== 'dark') t = 'dark';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.style.colorScheme = t;
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#151412' : '#d5d4d0');
+    if (m) m.setAttribute('content', t === 'dark' ? '#181818' : '#A7A7A7');
   } catch (error) {}
 })();
 </script>
@@ -28,11 +26,28 @@
 <meta property="og:url" content="https://baeprial.github.io/about.html">
 <meta property="og:image" content="https://baeprial.github.io/assets/img/avatar.jpg">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/archive.css">
 </head>
-<body class="about-page">
+<body class="about-page archive-page">
+<div class="site-shell about-shell">
+<aside class="site-rail" aria-label="站点导航">
+  <a class="rail-brand" href="./" aria-label="戈壁滩首页">戈</a>
+  <p class="rail-issue">NO.001<br>2026</p>
+  <nav class="rail-nav">
+    <a href="./"><span class="rail-num">01</span><span class="rail-label">首页</span></a>
+    <a href="./#archive"><span class="rail-num">02</span><span class="rail-label">档案</span></a>
+    <a class="is-current" href="about.html"><span class="rail-num">03</span><span class="rail-label">关于</span></a>
+    <a href="write.html"><span class="rail-num">04</span><span class="rail-label">写作</span></a>
+  </nav>
+  <div class="rail-foot">
+    <a href="https://github.com/BAEprial/baeprial.github.io" aria-label="GitHub">GH</a>
+    <span>2026</span>
+  </div>
+</aside>
+<div class="site-canvas about-canvas">
 
 <header class="about-top">
-  <a class="about-brand" href="./">戈壁滩</a>
+  <p class="about-kicker">PERSONAL CARD / NO.001 / 2026</p>
   <div class="about-actions">
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
     <a class="about-back" href="./">← 回首页</a>
@@ -68,6 +83,8 @@
   </div>
 </main>
 
+</div>
+</div>
 <script src="assets/js/theme.js"></script>
 </body>
 </html>

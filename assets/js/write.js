@@ -22,6 +22,9 @@
     docTitle: document.getElementById('doc-title'),
     docDate: document.getElementById('doc-date'),
     docTags: document.getElementById('doc-tags'),
+    docWarnings: document.getElementById('doc-warnings'),
+    docRating: document.getElementById('doc-rating'),
+    docTagPreview: document.getElementById('doc-tag-preview'),
     docSeries: document.getElementById('doc-series'),
     docSummary: document.getElementById('doc-summary'),
     docSlug: document.getElementById('doc-slug'),
@@ -254,6 +257,8 @@
       id: uid(),
       title: '',
       date: todayISO(),
+      rating: '全年龄',
+      warnings: '无警示',
       tags: '',
       series: '',
       summary: '',
@@ -268,6 +273,19 @@
       .split(/[,，]/)
       .map(function (tag) { return tag.trim(); })
       .filter(Boolean);
+  }
+
+  function updateTagPreview() {
+    if (!els.docTagPreview) return;
+    els.docTagPreview.innerHTML = '';
+    var rating = els.docRating.value || '全年龄';
+    var items = [rating].concat(splitTags(els.docWarnings.value), splitTags(els.docTags.value));
+    items.forEach(function (item, index) {
+      var span = document.createElement('span');
+      if (index === 0) span.className = 'is-rating';
+      span.textContent = item;
+      els.docTagPreview.appendChild(span);
+    });
   }
 
   function normalizeSlug(value) {
@@ -420,10 +438,13 @@
     applying = true;
     els.docTitle.value = current.title || '';
     els.docDate.value = current.date || todayISO();
+    els.docWarnings.value = current.warnings || '';
     els.docTags.value = current.tags || '';
+    els.docRating.value = current.rating || '全年龄';
     els.docSeries.value = current.series || '';
     els.docSummary.value = current.summary || '';
     els.docSlug.value = current.slug || '';
+    updateTagPreview();
     if (editor) {
       editor.setMarkdown(current.markdown || '', false);
       resetHistory(current.markdown || '');
@@ -441,6 +462,8 @@
       id: current.id,
       title: els.docTitle.value.trim(),
       date: els.docDate.value || todayISO(),
+      rating: els.docRating.value || '全年龄',
+      warnings: els.docWarnings.value.trim(),
       tags: els.docTags.value.trim(),
       series: els.docSeries.value.trim(),
       summary: els.docSummary.value.trim(),
@@ -454,8 +477,11 @@
     if (!current) return;
     current.title = els.docTitle.value;
     current.date = els.docDate.value;
+    current.rating = els.docRating.value || '全年龄';
+    current.warnings = els.docWarnings.value;
     current.tags = els.docTags.value;
     current.series = els.docSeries.value;
+    updateTagPreview();
     current.summary = els.docSummary.value;
     current.slug = els.docSlug.value.trim();
   }
@@ -679,7 +705,20 @@
     }
     els.previewTags.innerHTML = '';
     var previewTags = splitTags(draft.tags);
-    els.previewTagSep.hidden = previewTags.length === 0;
+    var previewWarnings = splitTags(draft.warnings);
+    els.previewTagSep.hidden = !draft.rating && previewTags.length === 0 && previewWarnings.length === 0;
+    if (draft.rating) {
+      var rating = document.createElement('span');
+      rating.className = 'tag tag-rating';
+      rating.textContent = draft.rating;
+      els.previewTags.appendChild(rating);
+    }
+    previewWarnings.forEach(function (warning) {
+      var warningNode = document.createElement('span');
+      warningNode.className = 'tag tag-warning';
+      warningNode.textContent = '△ ' + warning;
+      els.previewTags.appendChild(warningNode);
+    });
     previewTags.forEach(function (tag) {
       var span = document.createElement('span');
       span.className = 'tag';
@@ -708,6 +747,11 @@
     if (series) {
       lines.push('series: ' + yamlScalar(series));
     }
+    lines.push('rating: ' + yamlScalar(draft.rating || '全年龄'));
+    var warnings = splitTags(draft.warnings);
+    if (warnings.length) {
+      lines.push('warnings: [' + warnings.map(yamlScalar).join(', ') + ']');
+    }
     var tags = splitTags(draft.tags);
     if (tags.length) {
       lines.push('tags: [' + tags.map(yamlScalar).join(', ') + ']');
@@ -728,6 +772,12 @@
   }
 
   function buildExportHTML(draft, css) {
+    var rating = draft.rating
+      ? '<span class="tag tag-rating">' + escapeHtml(draft.rating) + '</span>'
+      : '';
+    var warnings = splitTags(draft.warnings).map(function (warning) {
+      return '<span class="tag tag-warning">△ ' + escapeHtml(warning) + '</span>';
+    }).join('');
     var tags = splitTags(draft.tags).map(function (tag) {
       return '<span class="tag">' + escapeHtml(tag) + '</span>';
     }).join('');
@@ -735,10 +785,10 @@
       ? '<time datetime="' + escapeHtml(draft.date) + '">' + escapeHtml(draft.date) + '</time>'
       : '<span>未标日期</span>';
     var meta = date;
-    if (tags) {
-      meta += '<span class="dot" aria-hidden="true">/</span><span class="article-tags">' + tags + '</span>';
+    if (rating || warnings || tags) {
+      meta += '<span class="dot" aria-hidden="true">/</span><span class="article-tags">' + rating + warnings + tags + '</span>';
     }
-    var style = css || 'body{max-width:42rem;margin:0 auto;padding:3rem 1.5rem;font-family:serif;line-height:1.9;color:#111;background:#d5d4d0}';
+    var style = css || 'body{max-width:42rem;margin:0 auto;padding:3rem 1.5rem;font-family:serif;line-height:1.9;color:#181818;background:#A7A7A7}';
     return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
       escapeHtml(draft.title || '未命名') +
       '</title><style>' + style + '</style><style>@media print{@page{margin:18mm 16mm}body{background:#fff;padding:0}.article-main{padding:0}}</style></head><body class="export-page"><main class="article-main"><article class="article"><header class="article-head"><p class="article-kicker">文章</p><h1 class="article-title">' +
@@ -939,6 +989,8 @@
         date: draft.date,
         summary: draft.summary,
         series: String(draft.series || '').trim(),
+        rating: draft.rating || '全年龄',
+        warnings: splitTags(draft.warnings),
         tags: splitTags(draft.tags)
       };
       var found = -1;
@@ -1114,7 +1166,7 @@
       document.body.classList.toggle('drafts-open');
     });
 
-    [els.docTitle, els.docDate, els.docTags, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
+    [els.docTitle, els.docDate, els.docTags, els.docWarnings, els.docRating, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
       input.addEventListener('input', markDirty);
       input.addEventListener('change', markDirty);
     });

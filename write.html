@@ -5,18 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>写作 | 戈壁滩</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#d5d4d0">
+<meta name="theme-color" content="#181818">
 <script>
 (function () {
   try {
     var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') {
-      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
+    if (t !== 'light' && t !== 'dark') t = 'dark';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.style.colorScheme = t;
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#151412' : '#d5d4d0');
+    if (m) m.setAttribute('content', t === 'dark' ? '#181818' : '#A7A7A7');
   } catch (error) {}
 })();
 </script>
@@ -67,9 +65,19 @@
         <input id="doc-title" class="doc-title" placeholder="无标题" autocomplete="off" aria-label="文章标题">
         <div class="doc-meta">
           <label class="field">日期<input id="doc-date" type="date"></label>
-          <label class="field grow">标签<input id="doc-tags" placeholder="用逗号分隔" autocomplete="off"></label>
+          <label class="field rating-field">分级<select id="doc-rating" aria-label="文章分级">
+            <option value="全年龄">全年龄</option>
+            <option value="青少年">青少年</option>
+            <option value="成熟">成熟</option>
+            <option value="限制级">限制级</option>
+          </select></label>
+          <label class="field grow">主题标签<input id="doc-tags" placeholder="逗号分隔，例如：测试, 开张" autocomplete="off"></label>
           <label class="field series-field">系列<input id="doc-series" placeholder="可选" autocomplete="off"></label>
           <button type="button" class="btn tiny" id="btn-mode">源码</button>
+        </div>
+        <div class="doc-meta doc-meta-sub">
+          <label class="field grow">内容提示<input id="doc-warnings" placeholder="逗号分隔，例如：无警示, 主要角色死亡" autocomplete="off"></label>
+          <div class="tag-preview" id="doc-tag-preview" aria-hidden="true"></div>
         </div>
         <details class="doc-more">
           <summary>摘要与链接</summary>

@@ -1,11 +1,15 @@
-/* 首页：读 posts.json，渲染列表与检索目录 */
+/* 首页：读 posts.json，渲染精选、档案列表、分级/内容提示/主题标签检索 */
 (function () {
   'use strict';
+
+  var RATINGS = ['全年龄', '青少年', '成熟', '限制级'];
 
   var state = {
     posts: [],
     query: '',
     tag: '',
+    rating: '',
+    warning: '',
     year: '',
     series: '',
     filterOpen: false
@@ -23,7 +27,17 @@
     filterCount: document.getElementById('filter-count'),
     activeFilters: document.getElementById('active-filters'),
     filterClear: document.getElementById('filter-clear'),
-    filterClose: document.getElementById('filter-close')
+    filterClose: document.getElementById('filter-close'),
+    tagCloud: document.getElementById('tag-cloud'),
+    tagTotal: document.getElementById('tag-total'),
+    issueCount: document.getElementById('issue-count'),
+    issueUpdated: document.getElementById('issue-updated'),
+    feature: document.getElementById('feature'),
+    featureLink: document.getElementById('feature-link'),
+    featureIndex: document.getElementById('feature-index'),
+    featureTitle: document.getElementById('feature-title'),
+    featureSummary: document.getElementById('feature-summary'),
+    featureMeta: document.getElementById('feature-meta')
   };
 
   function make(tag, className, text) {
@@ -33,17 +47,40 @@
     return node;
   }
 
+  function unique(list) {
+    var seen = Object.create(null);
+    var out = [];
+    list.forEach(function (item) {
+      var value = String(item === undefined || item === null ? '' : item).trim();
+      if (!value || seen[value]) return;
+      seen[value] = true;
+      out.push(value);
+    });
+    return out;
+  }
+
+  function asList(value) {
+    if (Array.isArray(value)) return value.map(String).map(function (s) { return s.trim(); }).filter(Boolean);
+    if (typeof value === 'string' && value.trim()) {
+      return value.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    }
+    return [];
+  }
+
   function normalizePost(raw) {
     if (!raw || typeof raw !== 'object') return null;
     var slug = String(raw.slug || '').trim();
     var title = String(raw.title || '').trim();
     if (!slug || !title) return null;
-    var tags = Array.isArray(raw.tags) ? raw.tags.map(String).filter(Boolean) : [];
+    var rating = String(raw.rating || '全年龄').trim();
+    if (RATINGS.indexOf(rating) === -1) rating = rating || '全年龄';
     return {
       slug: slug,
       title: title,
       date: String(raw.date || '').trim(),
-      tags: tags,
+      tags: unique(asList(raw.tags)),
+      warnings: unique(asList(raw.warnings)),
+      rating: rating,
       series: String(raw.series || '').trim(),
       summary: String(raw.summary || '').trim()
     };
@@ -56,8 +93,24 @@
     });
   }
 
+  function parseQuery() {
+    var params = new URLSearchParams(window.location.search);
+    var keys = ['tag', 'rating', 'warning', 'year', 'series'];
+    keys.forEach(function (key) {
+      var value = params.get(key);
+      if (value) state[key] = value.trim();
+    });
+    var q = params.get('q');
+    if (q) {
+      state.query = q.trim().toLowerCase();
+      els.search.value = q.trim();
+    }
+  }
+
   function matches(post) {
     if (state.year && post.date.slice(0, 4) !== state.year) return false;
+    if (state.rating && post.rating !== state.rating) return false;
+    if (state.warning && post.warnings.indexOf(state.warning) === -1) return false;
     if (state.tag && post.tags.indexOf(state.tag) === -1) return false;
     if (state.series && post.series !== state.series) return false;
     if (!state.query) return true;
@@ -67,6 +120,8 @@
   function selectedFilters() {
     var list = [];
     if (state.year) list.push({ key: 'year', value: state.year });
+    if (state.rating) list.push({ key: 'rating', value: state.rating });
+    if (state.warning) list.push({ key: 'warning', value: state.warning });
     if (state.tag) list.push({ key: 'tag', value: state.tag });
     if (state.series) list.push({ key: 'series', value: state.series });
     return list;
@@ -74,8 +129,24 @@
 
   function filterLabel(key, value) {
     if (key === 'tag') return '#' + value;
+    if (key === 'rating') return '分级 · ' + value;
+    if (key === 'warning') return '提示 · ' + value;
     if (key === 'series') return '系列 · ' + value;
     return value;
+  }
+
+  function hasFilter() {
+    return Boolean(state.query || selectedFilters().length);
+  }
+
+  function postUrl(post) {
+    return 'post.html?p=' + encodeURIComponent(post.slug);
+  }
+
+  function tagUrl(key, value) {
+    var params = new URLSearchParams();
+    params.set(key, value);
+    return './?' + params.toString();
   }
 
   function setFilter(key, value) {
@@ -90,6 +161,35 @@
     renderList();
   }
 
+  function makeTag(text, className) {
+    return make('span', 'tag' + (className ? ' ' + className : ''), text);
+  }
+
+  function renderFeature() {
+    var post = state.posts[0];
+    if (!post || hasFilter()) {
+      els.feature.hidden = true;
+      return;
+    }
+    els.feature.hidden = false;
+    els.featureLink.href = postUrl(post);
+    els.featureIndex.textContent = '01';
+    els.featureTitle.textContent = post.title;
+    els.featureSummary.textContent = post.summary || '—';
+    els.featureMeta.innerHTML = '';
+
+    if (post.date) {
+      var time = make('time', null, post.date);
+      time.setAttribute('datetime', post.date);
+      els.featureMeta.appendChild(time);
+    }
+    els.featureMeta.appendChild(makeTag(post.rating, 'tag-rating'));
+    if (post.series) els.featureMeta.appendChild(make('span', 'tag-series', '系列 · ' + post.series));
+    post.tags.slice(0, 4).forEach(function (tag) {
+      els.featureMeta.appendChild(makeTag(tag));
+    });
+  }
+
   function renderList() {
     var filtered = state.posts.filter(matches);
     els.list.innerHTML = '';
@@ -97,7 +197,7 @@
     filtered.forEach(function (post) {
       var li = make('li');
       var a = make('a', 'post-link');
-      a.href = 'post.html?p=' + encodeURIComponent(post.slug);
+      a.href = postUrl(post);
 
       var date = make('time', 'post-date', post.date || '未标日期');
       if (post.date) date.setAttribute('datetime', post.date);
@@ -107,13 +207,15 @@
       if (post.summary) main.appendChild(make('p', 'post-summary', post.summary));
       if (post.series) main.appendChild(make('p', 'post-series', '系列 · ' + post.series));
 
-      if (post.tags.length) {
-        var tags = make('div', 'post-tags');
-        post.tags.forEach(function (tag) {
-          tags.appendChild(make('span', 'tag', tag));
-        });
-        main.appendChild(tags);
-      }
+      var tags = make('div', 'post-tags');
+      tags.appendChild(makeTag(post.rating, 'tag-rating'));
+      post.warnings.forEach(function (warning) {
+        tags.appendChild(makeTag('△ ' + warning, 'tag-warning'));
+      });
+      post.tags.forEach(function (tag) {
+        tags.appendChild(makeTag(tag));
+      });
+      if (tags.children.length) main.appendChild(tags);
 
       var arrow = make('span', 'post-arrow', '→');
       arrow.setAttribute('aria-hidden', 'true');
@@ -127,16 +229,16 @@
 
     var total = state.posts.length;
     var shown = filtered.length;
-    var hasFilter = Boolean(state.query || selectedFilters().length);
     if (total === 0) {
       els.count.textContent = '空';
-    } else if (hasFilter) {
+    } else if (hasFilter()) {
       els.count.textContent = shown + ' / ' + total + ' 篇';
     } else {
       els.count.textContent = total + ' 篇';
     }
     els.empty.hidden = shown !== 0;
     els.empty.textContent = total === 0 ? '还没有文章。' : '没有匹配的文章。';
+    renderFeature();
   }
 
   function renderActiveFilters() {
@@ -154,6 +256,12 @@
     els.activeFilters.hidden = filters.length === 0;
   }
 
+  function updateTagCloud() {
+    Array.prototype.forEach.call(els.tagCloud.querySelectorAll('button'), function (button) {
+      button.classList.toggle('is-active', button.getAttribute('data-value') === state.tag);
+    });
+  }
+
   function updateFilterState() {
     var filters = selectedFilters();
     var count = filters.length;
@@ -167,23 +275,19 @@
       var value = chip.getAttribute('data-value');
       chip.setAttribute('aria-pressed', state[key] === value ? 'true' : 'false');
     });
+    updateTagCloud();
     renderActiveFilters();
+    renderFeature();
   }
 
   function uniqueValues(getter) {
-    var seen = Object.create(null);
     var values = [];
     state.posts.forEach(function (post) {
       var raw = getter(post);
       var list = Array.isArray(raw) ? raw : [raw];
-      list.forEach(function (value) {
-        var text = String(value === undefined || value === null ? '' : value).trim();
-        if (!text || seen[text]) return;
-        seen[text] = true;
-        values.push(text);
-      });
+      list.forEach(function (value) { values.push(value); });
     });
-    return values;
+    return unique(values);
   }
 
   function addFilterGroup(label, key, values) {
@@ -209,6 +313,12 @@
   function buildFilterGroups() {
     els.filterGroups.innerHTML = '';
     var years = uniqueValues(function (post) { return post.date ? post.date.slice(0, 4) : ''; }).sort().reverse();
+    var ratings = RATINGS.filter(function (rating) {
+      return state.posts.some(function (post) { return post.rating === rating; });
+    });
+    var warnings = uniqueValues(function (post) { return post.warnings; }).sort(function (a, b) {
+      return a.localeCompare(b, 'zh-CN');
+    });
     var tags = uniqueValues(function (post) { return post.tags; }).sort(function (a, b) {
       return a.localeCompare(b, 'zh-CN');
     });
@@ -216,8 +326,35 @@
       return a.localeCompare(b, 'zh-CN');
     });
     addFilterGroup('年份', 'year', years);
-    addFilterGroup('标签', 'tag', tags);
+    addFilterGroup('分级', 'rating', ratings);
+    addFilterGroup('内容提示', 'warning', warnings);
+    addFilterGroup('主题标签', 'tag', tags);
     addFilterGroup('系列', 'series', series);
+  }
+
+  function buildTagCloud() {
+    var tags = uniqueValues(function (post) { return post.tags; }).sort(function (a, b) {
+      return a.localeCompare(b, 'zh-CN');
+    });
+    els.tagCloud.innerHTML = '';
+    els.tagTotal.textContent = tags.length ? String(tags.length) : '—';
+    tags.slice(0, 12).forEach(function (tag) {
+      var button = make('button', null, tag);
+      button.type = 'button';
+      button.setAttribute('data-value', tag);
+      button.title = '筛选标签：' + tag;
+      button.addEventListener('click', function () {
+        setFilter('tag', tag);
+      });
+      els.tagCloud.appendChild(button);
+    });
+    if (!tags.length) els.tagCloud.appendChild(make('span', 'index-note', '还没有标签。'));
+  }
+
+  function updateIssue() {
+    var total = state.posts.length;
+    els.issueCount.textContent = total ? String(total).padStart(2, '0') : '00';
+    els.issueUpdated.textContent = total && state.posts[0].date ? 'LATEST ' + state.posts[0].date : 'LATEST —';
   }
 
   function showLoadError(message) {
@@ -231,11 +368,13 @@
     els.filterCount.hidden = true;
     els.filterPanel.hidden = true;
     els.filterToggle.disabled = true;
+    els.feature.hidden = true;
   }
 
   els.search.addEventListener('input', function () {
     state.query = els.search.value.trim().toLowerCase();
     renderList();
+    updateFilterState();
   });
 
   els.filterToggle.addEventListener('click', function () {
@@ -250,6 +389,8 @@
 
   els.filterClear.addEventListener('click', function () {
     state.year = '';
+    state.rating = '';
+    state.warning = '';
     state.tag = '';
     state.series = '';
     updateFilterState();
@@ -271,8 +412,11 @@
     .then(function (data) {
       if (!Array.isArray(data)) throw new Error('posts.json 不是数组');
       state.posts = sortedPosts(data.map(normalizePost).filter(Boolean));
+      parseQuery();
       els.indexTotal.textContent = state.posts.length ? state.posts.length + ' 篇' : '—';
       buildFilterGroups();
+      buildTagCloud();
+      updateIssue();
       renderList();
       updateFilterState();
     })
