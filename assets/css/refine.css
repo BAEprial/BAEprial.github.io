@@ -178,43 +178,6 @@ body.v4 .site-foot {
 body.v4 .site-foot .foot-links { display: flex; align-items: center; gap: 14px; }
 body.v4 .site-foot a { color: var(--v4-muted); }
 
-/* 写作页：不再锁死一屏；加宽、加高、整页可滚，底部留白 */
-body.v4.writer { height: auto; min-height: 100vh; overflow-x: hidden; overflow-y: auto; }
-body.v4.writer .writer-app { height: auto; min-height: 100vh; }
-body.v4.writer .app-body {
-  flex: 0 0 auto;
-  display: block;
-  min-height: 0;
-  padding: 24px 28px 160px;
-}
-body.v4.writer .doc {
-  height: auto;
-  max-width: 1060px;
-  padding: 0 0 16px;
-  display: block;
-}
-body.v4.writer .doc-head { width: 100%; margin: 0 auto; }
-body.v4.writer .doc-title { font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
-body.v4.writer .format-toolbar {
-  width: 100%;
-  margin: 16px 0 0;
-  padding: 8px 10px;
-  background: var(--v4-surface);
-  border: 1px solid var(--v4-line);
-  border-radius: 5px;
-}
-body.v4.writer .editor-shell {
-  width: 100%;
-  height: clamp(820px, 86vh, 1040px);
-  min-height: 820px;
-  flex: 0 0 auto;
-  margin: 12px 0 0;
-}
-body.v4.writer .editor-shell #editor,
-body.v4.writer .editor-shell .toastui-editor-defaultUI { height: 100%; }
-body.v4.writer .doc-foot { width: 100%; margin: 0; padding: 10px 0 0; }
-
-
 /* 可读性：次要信息仍要过 4.5:1，不用 --v4-faint 写字 */
 body.v4 .feature-summary,
 body.v4 .feature-meta,
@@ -251,21 +214,6 @@ body.v4 .post-nav,
 body.v4 .card-kicker,
 body.v4 .card-foot { font-size: .7rem; }
 body.v4 .heat-day { font-size: 11px; }
-body.v4.writer .field,
-body.v4.writer .field input,
-body.v4.writer .field textarea,
-body.v4.writer .field select,
-body.v4.writer .doc-slug,
-body.v4.writer .link-btn,
-body.v4.writer .drafts-note,
-body.v4.writer .doc-foot,
-body.v4.writer .menu-pop button,
-body.v4.writer .dialog p,
-body.v4.writer .dialog label,
-body.v4.writer .dialog .check,
-body.v4.writer .format-toolbar button,
-body.v4.writer .mode-switch,
-body.v4.writer .word-count { font-size: .7rem; }
 body.v4 .card-name { color: var(--v4-ink); }
 body.v4 .work-tag-key,
 body.v4 .article .work-tags .work-tag-row:last-child .work-tag-key,
@@ -286,19 +234,6 @@ body.v4 .home-side .filter-group h4,
 body.v4 .home-side .filter-chip,
 body.v4 .home-side .active-filter,
 body.v4 .home-side .heat-legend { font-size: 11px; }
-body.v4.writer .app-actions .btn,
-body.v4.writer .field,
-body.v4.writer .link-btn,
-body.v4.writer .drafts-note,
-body.v4.writer .doc-foot,
-body.v4.writer .menu-pop button,
-body.v4.writer .dialog p,
-body.v4.writer .dialog label,
-body.v4.writer .dialog .check,
-body.v4.writer .format-toolbar button,
-body.v4.writer .mode-switch,
-body.v4.writer .word-count { font-size: 11px; }
-body.v4.writer #doc-title::placeholder { color: var(--v4-muted); opacity: 1; }
 
 
 /* 对比度：小型功能文字统一到 soft；暗色 muted 略提亮 */
@@ -308,12 +243,7 @@ body.v4 .card-kicker,
 body.v4 .card-foot,
 body.v4 .site-foot { color: var(--v4-soft); }
 body.v4 #search::placeholder,
-body.v4 .field input::placeholder,
-body.v4.writer #doc-title::placeholder { color: var(--v4-soft); }
-body.v4.writer .mode-switch { color: var(--v4-soft); }
-body.v4.writer .dialog p,
-body.v4.writer .dialog .check,
-body.v4.writer .dialog label { font-size: 12px; color: var(--v4-soft); }
+body.v4 .field input::placeholder { color: var(--v4-soft); }
 
 body.v4 .home-side .calendar-head .side-title { font-size: 11px; color: var(--v4-soft); }
 body.v4 .home-side .filter-group h4 { font-size: 11px; color: var(--v4-soft); }
@@ -327,32 +257,9 @@ body.v4 .idx-meta,
 body.v4 .site-nav a { color: var(--v4-soft); }
 body.v4 .site-nav a:hover { color: var(--v4-ink); }
 
-body.v4.writer .app-crumb,
-body.v4.writer .app-status,
-body.v4.writer #btn-new,
-body.v4.writer .drawer-close,
-body.v4.writer #word-count,
-body.v4.writer #mode-label,
-body.v4.writer .tool-mode,
-body.v4.writer .doc-summary summary { color: var(--v4-soft); }
-body.v4.writer .tool-mode { font-size: 11px; }
-body.v4.writer .doc-summary summary { font-size: 11px; }
 
-body.v4.writer .app-crumb { opacity: 1; }
 
-body.v4.writer .field { color: var(--v4-soft); }
-body.v4.writer #btn-mode { font-size: 11px; color: var(--v4-soft); }
-body.v4.writer .doc-more summary { font-size: 11px; color: var(--v4-soft); }
-body.v4.writer .field input,
-body.v4.writer .field textarea { color: var(--v4-ink); }
 
-body.v4.writer .tool-mode { font-size: 11px !important; color: var(--v4-soft) !important; }
-body.v4.writer input,
-body.v4.writer textarea,
-body.v4.writer select { color: var(--v4-ink); }
-body.v4.writer input::placeholder,
-body.v4.writer textarea::placeholder,
-body.v4.writer #doc-title::placeholder { color: var(--v4-soft) !important; opacity: 1; }
 
 body.v4 { max-width: none; width: auto; padding: 0; }
 
@@ -378,8 +285,6 @@ body.v4 { max-width: none; width: auto; padding: 0; }
 }
 
 @media (max-width: 760px) {
-  body.v4.writer .app-body { padding: 16px 16px 120px; }
-  body.v4.writer .editor-shell { height: clamp(640px, 76vh, 860px); min-height: 640px; }
 }
 
 @media (max-width: 620px) {

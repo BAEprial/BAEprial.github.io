@@ -227,6 +227,15 @@ body.v4.archive-page .archive-side .search-box {
 body.v4.archive-page .archive-side .search-box svg { width: 13px; height: 13px; }
 body.v4.archive-page .archive-side .search-box input { font-size: .8rem; }
 
+/* ============ 首页对齐 ============ */
+
+@media (min-width: 901px) {
+  /* 右侧栏顶线与卡片顶线齐平 */
+  body.v4 .home-side .calendar-section { margin-top: 71px; }
+  /* 热力图铺满右栏，与月份导航、图例同宽 */
+  body.v4 .home-side .heatmap { --heat-cell: 31.14px; --heat-gap: 3px; }
+}
+
 /* ============ 自适应 ============ */
 
 @media (max-width: 900px) {

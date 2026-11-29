@@ -1,4 +1,3 @@
 User-agent: *
-Disallow: /write.html
 
 Sitemap: https://baeprial.github.io/sitemap.xml
