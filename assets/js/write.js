@@ -788,7 +788,7 @@
     if (rating || warnings || tags) {
       meta += '<span class="dot" aria-hidden="true">/</span><span class="article-tags">' + rating + warnings + tags + '</span>';
     }
-    var style = css || 'body{max-width:42rem;margin:0 auto;padding:3rem 1.5rem;font-family:serif;line-height:1.9;color:#181818;background:#A7A7A7}';
+    var style = css || 'body{max-width:42rem;margin:0 auto;padding:3rem 1.5rem;font-family:serif;line-height:1.9;color:#181818;background:#EDEDED}';
     return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
       escapeHtml(draft.title || '未命名') +
       '</title><style>' + style + '</style><style>@media print{@page{margin:18mm 16mm}body{background:#fff;padding:0}.article-main{padding:0}}</style></head><body class="export-page"><main class="article-main"><article class="article"><header class="article-head"><p class="article-kicker">文章</p><h1 class="article-title">' +

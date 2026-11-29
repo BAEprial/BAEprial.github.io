@@ -30,23 +30,23 @@ body.writer {
 }
 
 :root[data-theme="light"] body.writer {
-  --writer-bg: var(--c4);
-  --writer-bar: var(--c4);
-  --writer-panel: var(--c4);
-  --writer-doc: var(--c4);
-  --writer-head: var(--c4);
-  --writer-paper: var(--c4);
-  --writer-border: var(--c2);
-  --writer-border-soft: rgba(24, 24, 24, .18);
-  --writer-border-strong: var(--c1);
-  --writer-hover: var(--c3);
-  --writer-toolbar: var(--c3);
+  --writer-bg: #ededed;
+  --writer-bar: #ededed;
+  --writer-panel: #e8e8e8;
+  --writer-doc: #ededed;
+  --writer-head: #ededed;
+  --writer-paper: #ededed;
+  --writer-border: #c7c7c7;
+  --writer-border-soft: rgba(24, 24, 24, .14);
+  --writer-border-strong: #a9a9a9;
+  --writer-hover: #dedede;
+  --writer-toolbar: #dedede;
   --writer-muted: var(--c1);
   --writer-muted-strong: var(--c0);
   --writer-placeholder: var(--c2);
   --writer-icon: var(--c1);
   --writer-code-bg: var(--c0);
-  --writer-code-ink: var(--c4);
+  --writer-code-ink: #ededed;
   --writer-primary-hover: var(--c1);
 }
 
@@ -56,8 +56,7 @@ body.writer::after {
 }
 
 :root[data-theme="light"] body.writer::after {
-  opacity: .075;
-  mix-blend-mode: multiply;
+  display: none;
 }
 
 .writer-app {

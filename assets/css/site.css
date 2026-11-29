@@ -34,22 +34,23 @@
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: var(--c4);
-  --surface: var(--c3);
+  --bg: #ededed;
+  --surface: #dedede;
   --surface-ink: var(--c0);
   --ink: var(--c0);
   --ink-soft: var(--c1);
-  --ink-mute: var(--c1);
-  --line: var(--c2);
-  --line-strong: var(--c1);
-  --line-faint: rgba(24, 24, 24, .18);
-  --grid: rgba(24, 24, 24, .055);
-  --wash: rgba(24, 24, 24, .07);
-  --placeholder: var(--c1);
+  --ink-mute: var(--c2);
+  --line: #c7c7c7;
+  --line-strong: #a9a9a9;
+  --line-faint: rgba(24, 24, 24, .14);
+  --grid: transparent;
+  --wash: rgba(24, 24, 24, .05);
+  --placeholder: var(--c2);
   --invert-bg: var(--c0);
-  --invert-ink: var(--c4);
+  --invert-ink: #ededed;
   --code-bg: var(--c0);
-  --code-ink: var(--c4);
+  --code-ink: #ededed;
+  background-image: none;
 }
 
 *,
@@ -90,8 +91,7 @@ body::after {
 }
 
 :root[data-theme="light"] body::after {
-  opacity: .075;
-  mix-blend-mode: multiply;
+  display: none;
 }
 
 ::selection {

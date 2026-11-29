@@ -22,7 +22,7 @@
   function apply(theme, persist) {
     root.setAttribute('data-theme', theme);
     root.style.colorScheme = theme;
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#181818' : '#A7A7A7');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#181818' : '#EDEDED');
 
     Array.prototype.forEach.call(buttons, function (button) {
       var label = labelFor(theme);
