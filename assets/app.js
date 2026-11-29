@@ -25,7 +25,10 @@
       return true;
     }).sort(function (a, b) { return a.localeCompare(b, 'zh-CN'); });
   };
-  var allSeries = unique(posts.map(function (post) { return post.series; }));
+  var registeredSeries = (window.GOBI_SERIES || []).map(function (item) {
+    return typeof item === 'string' ? item : item && item.name;
+  }).filter(Boolean);
+  var allSeries = unique(registeredSeries.concat(posts.map(function (post) { return post.series; })));
   var allTags = unique(posts.reduce(function (list, post) { return list.concat(post.tags || []); }, []));
 
   function initNavSearch(onInput) {
@@ -55,14 +58,19 @@
     if (!list) return;
     var latest = posts.slice(0, 3);
     if (count) count.textContent = latest.length + ' 篇';
-    list.innerHTML = latest.map(function (post) {
-      return '<a class="latest-item" href="' + postHref(post) + '">' +
-        '<span class="latest-date">' + esc(fmtDate(post.date)) + '</span>' +
-        '<span class="latest-body">' +
+    list.innerHTML = latest.map(function (post, index) {
+      var hasSeries = Boolean(post.series);
+      var cover = post.series || (post.tags && post.tags[0]) || '散篇';
+      return '<a class="latest-card" href="' + postHref(post) + '">' +
+        '<span class="latest-cover" aria-hidden="true">' +
+          '<span class="latest-cover-top"><span class="latest-index">' + String(index + 1).padStart(2, '0') + '</span><span class="latest-cover-label">' + (hasSeries ? '系列' : '散篇') + '</span></span>' +
+          '<span class="latest-cover-name">' + esc(cover) + '</span>' +
+        '</span>' +
+        '<span class="latest-card-body">' +
+          '<span class="latest-date">' + esc(fmtDate(post.date)) + '</span>' +
           '<h3>' + esc(post.title) + '</h3>' +
           '<p class="latest-summary">' + esc(post.summary) + '</p>' +
           '<span class="latest-tags">' +
-            (post.series ? '<span class="tag tag-series">' + esc(post.series) + '</span>' : '') +
             (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('') +
           '</span>' +
         '</span>' +
@@ -258,7 +266,7 @@
       resultCount.textContent = changed ? result.length + ' / ' + total + ' 篇' : total + ' 篇';
       list.innerHTML = result.map(function (post) {
         return '<a class="article-card" href="' + postHref(post) + '">' +
-          '<div class="card-line"><span>' + esc(fmtDate(post.date)) + '</span><span class="sep">/</span><span>' + esc(post.series) + '</span></div>' +
+          '<div class="card-line"><span>' + esc(fmtDate(post.date)) + '</span><span class="sep">/</span><span>' + esc(post.series || '散篇') + '</span></div>' +
           '<h2>' + esc(post.title) + '</h2>' +
           '<p>' + esc(post.summary) + '</p>' +
           '<div class="tags">' + (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('') + '</div>' +
@@ -337,22 +345,24 @@
     if (!wrap) return;
     var groups = {};
     posts.forEach(function (post) {
+      if (!post.series) return;
       if (!groups[post.series]) groups[post.series] = [];
       groups[post.series].push(post);
     });
-    var names = Object.keys(groups).sort(function (a, b) {
-      return groups[b][0].date.localeCompare(groups[a][0].date);
+    var names = registeredSeries.slice();
+    Object.keys(groups).forEach(function (name) {
+      if (names.indexOf(name) === -1) names.push(name);
     });
     document.getElementById('series-count').textContent = names.length + ' 个系列';
     wrap.innerHTML = names.map(function (name) {
-      var items = groups[name];
+      var items = groups[name] || [];
       return '<section class="series-block">' +
         '<div class="series-head"><h2>' + esc(name) + '</h2><span>' + items.length + ' 篇</span></div>' +
-        '<div class="series-items">' + items.map(function (post) {
+        (items.length ? '<div class="series-items">' + items.map(function (post) {
           return '<a class="series-item" href="' + postHref(post) + '">' +
             '<h3>' + esc(post.title) + '</h3>' +
           '</a>';
-        }).join('') + '</div>' +
+        }).join('') + '</div>' : '<p class="series-empty">还没有文章。</p>') +
       '</section>';
     }).join('');
   }
@@ -371,7 +381,7 @@
     document.getElementById('post-title').textContent = post.title;
     document.getElementById('post-meta').innerHTML =
       '<span>' + esc(fmtDate(post.date)) + '</span>' +
-      '<span class="tag tag-series">' + esc(post.series) + '</span>' +
+      (post.series ? '<span class="tag tag-series">' + esc(post.series) + '</span>' : '<span class="tag">散篇</span>') +
       (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('');
     document.getElementById('post-body').innerHTML = post.body;
     var index = posts.indexOf(post);
@@ -397,7 +407,7 @@
         button.setAttribute('title', '切换到' + next + '模式');
         button.setAttribute('aria-pressed', String(theme === 'dark'));
       });
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0d0c0a' : '#fbf9ff');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#090c12' : '#fcfbf7');
     }
     var saved = 'light';
     try { saved = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'; } catch (event) {}

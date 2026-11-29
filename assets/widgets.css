@@ -1,0 +1,91 @@
+/* 戈壁滩 · 文章组件（写作台生成的受控 HTML） */
+.article-lead {
+  margin: 0 0 1.8rem;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.85;
+}
+.author-note {
+  margin-top: 3.6rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.85;
+}
+.author-note strong { color: var(--ink); font-weight: 700; }
+.gobi-widget {
+  margin: 2rem 0;
+  padding: 1.05rem 1.2rem 1.1rem;
+  background: var(--tag);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.gobi-widget::before {
+  content: attr(data-label);
+  display: block;
+  margin-bottom: .45rem;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: .68rem;
+  letter-spacing: .08em;
+}
+.gobi-widget p { margin: 0; }
+.gobi-widget p + p { margin-top: .65rem; }
+.gobi-widget.gobi-warning { background: var(--accent-soft); }
+.gobi-widget.gobi-warning::before { color: var(--accent); }
+.gobi-widget.gobi-quiet { background: var(--surface); }
+.gobi-quote {
+  margin: 2.2rem 0;
+  padding: 1.4rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.gobi-quote blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.16rem;
+  line-height: 1.8;
+}
+.gobi-quote figcaption {
+  margin-top: .7rem;
+  color: var(--muted);
+  font-size: .8rem;
+}
+.gobi-character {
+  margin: 2rem 0;
+  padding: 1.2rem 1.3rem;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+}
+.gobi-character-name {
+  font-family: var(--sans);
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+.gobi-character p { margin: .4rem 0 0; color: var(--muted); font-size: .94rem; }
+.gobi-character-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: .8rem; }
+.gobi-character-tags span { padding: 2px 7px; border-radius: 999px; background: var(--tag); color: var(--muted); font-size: .72rem; }
+.gobi-divider {
+  margin: 3rem auto;
+  border: 0;
+  color: var(--accent-2);
+  text-align: center;
+}
+.gobi-divider::after { content: "· · ·"; letter-spacing: .8em; font-size: 1rem; }
+.gobi-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 2rem 0;
+}
+.gobi-gallery img, .gobi-video video { display: block; width: 100%; border-radius: 10px; }
+.gobi-gallery figcaption, .gobi-video figcaption { grid-column: 1 / -1; margin-top: .35rem; color: var(--muted); font-size: .78rem; }
+.gobi-video { margin: 2rem 0; }
+.gobi-video video { background: #000; }
+.gobi-video figcaption { margin-top: .45rem; color: var(--muted); font-size: .78rem; }
+@media (max-width: 620px) { .gobi-gallery { grid-template-columns: 1fr; } }
