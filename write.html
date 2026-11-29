@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>写作 | 戈壁滩</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#181818">
+<meta name="theme-color" content="#fbfaf7">
 <script>
 (function () {
   try {
     var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') t = 'dark';
+    if (t !== 'light' && t !== 'dark') t = 'light';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.style.colorScheme = t;
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#181818' : '#EDEDED');
+    if (m) m.setAttribute('content', t === 'dark' ? '#141413' : '#fbfaf7');
   } catch (error) {}
 })();
 </script>
@@ -22,19 +22,20 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/vendor/toastui-editor.min.css">
 <link rel="stylesheet" href="assets/css/write.css">
+<link rel="stylesheet" href="assets/css/redesign.css">
 </head>
-<body class="writer">
+<body class="writer v4">
 
 <div class="writer-app">
   <header class="app-bar">
     <div class="app-brand">
       <a href="./">戈壁滩</a>
-      <span>/ 写作</span>
+      <span class="app-crumb">写作</span>
     </div>
     <div class="app-status" id="save-state">未保存</div>
     <div class="app-actions">
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
-      <button type="button" class="btn only-mobile" id="btn-drafts">草稿</button>
+      <button type="button" class="btn" id="btn-drafts">草稿</button>
       <button type="button" class="btn" id="btn-save">存稿</button>
       <details class="menu" id="export-menu">
         <summary class="btn">导出</summary>
@@ -54,7 +55,10 @@
     <aside class="drafts" id="drafts" aria-label="草稿列表">
       <div class="drafts-head">
         <span>草稿</span>
-        <button type="button" id="btn-new">+ 新稿</button>
+        <div class="drafts-actions">
+          <button type="button" id="btn-new">+ 新稿</button>
+          <button type="button" class="drawer-close" data-close-drafts aria-label="关闭草稿">×</button>
+        </div>
       </div>
       <ul id="draft-list"></ul>
       <p class="drafts-note">只存在本机浏览器。<br>换电脑不会同步。</p>
@@ -65,19 +69,11 @@
         <input id="doc-title" class="doc-title" placeholder="无标题" autocomplete="off" aria-label="文章标题">
         <div class="doc-meta">
           <label class="field">日期<input id="doc-date" type="date"></label>
-          <label class="field rating-field">分级<select id="doc-rating" aria-label="文章分级">
-            <option value="全年龄">全年龄</option>
-            <option value="青少年">青少年</option>
-            <option value="成熟">成熟</option>
-            <option value="限制级">限制级</option>
-          </select></label>
           <label class="field grow">主题标签<input id="doc-tags" placeholder="逗号分隔，例如：测试, 开张" autocomplete="off"></label>
           <label class="field series-field">系列<input id="doc-series" placeholder="可选" autocomplete="off"></label>
-          <button type="button" class="btn tiny" id="btn-mode">源码</button>
         </div>
         <div class="doc-meta doc-meta-sub">
           <label class="field grow">内容提示<input id="doc-warnings" placeholder="逗号分隔，例如：无警示, 主要角色死亡" autocomplete="off"></label>
-          <div class="tag-preview" id="doc-tag-preview" aria-hidden="true"></div>
         </div>
         <details class="doc-more">
           <summary>摘要与链接</summary>
@@ -86,6 +82,39 @@
             <label class="field block">链接 slug<input id="doc-slug" placeholder="test" autocomplete="off"></label>
           </div>
         </details>
+      </div>
+
+      <div class="format-toolbar" id="format-toolbar" role="toolbar" aria-label="格式工具栏">
+        <div class="tool-group">
+          <button type="button" data-cmd="undo" title="撤销 (Ctrl+Z)" aria-label="撤销">↶</button>
+          <button type="button" data-cmd="redo" title="重做 (Ctrl+Shift+Z)" aria-label="重做">↷</button>
+        </div>
+        <div class="tool-group">
+          <button type="button" data-cmd="heading" data-level="1" title="一级标题" aria-label="一级标题">H1</button>
+          <button type="button" data-cmd="heading" data-level="2" title="二级标题" aria-label="二级标题">H2</button>
+          <button type="button" data-cmd="heading" data-level="3" title="三级标题" aria-label="三级标题">H3</button>
+        </div>
+        <div class="tool-group">
+          <button type="button" data-cmd="bold" title="粗体" aria-label="粗体"><strong>B</strong></button>
+          <button type="button" data-cmd="italic" title="斜体" aria-label="斜体"><em>I</em></button>
+          <button type="button" data-cmd="strike" title="删除线" aria-label="删除线"><s>S</s></button>
+        </div>
+        <div class="tool-group">
+          <button type="button" data-cmd="quote" title="引用" aria-label="引用">❝</button>
+          <button type="button" data-cmd="bulletList" title="无序列表" aria-label="无序列表">•</button>
+          <button type="button" data-cmd="orderedList" title="有序列表" aria-label="有序列表">1.</button>
+        </div>
+        <div class="tool-group">
+          <button type="button" data-cmd="link" title="链接" aria-label="链接">↗</button>
+          <button type="button" data-cmd="code" title="行内代码" aria-label="行内代码">&lt;/&gt;</button>
+          <button type="button" data-cmd="codeBlock" title="代码块" aria-label="代码块">{ }</button>
+        </div>
+        <div class="tool-group">
+          <button type="button" data-cmd="table" title="表格" aria-label="表格">▦</button>
+          <button type="button" data-cmd="hr" title="分隔线" aria-label="分隔线">—</button>
+        </div>
+        <div class="tool-spacer"></div>
+        <button type="button" class="tool-mode" id="btn-mode">源码</button>
       </div>
 
       <div class="editor-shell">
@@ -109,7 +138,6 @@
     <div class="preview-scroll">
       <article class="article preview-article">
         <header class="article-head">
-          <p class="article-kicker">文章</p>
           <h1 class="article-title" id="preview-title"></h1>
           <div class="article-meta">
             <time id="preview-date"></time>

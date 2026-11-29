@@ -2,7 +2,6 @@
 title: "测试"
 date: "2026-11-29"
 series: "站务"
-rating: "全年龄"
 warnings: [无警示]
 tags: [测试, 开张]
 summary: "新博客的第一篇测试文章。"

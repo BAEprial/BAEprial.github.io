@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>文章 | 戈壁滩</title>
 <meta name="description" content="戈壁滩上的文章。">
-<meta name="theme-color" content="#181818">
+<meta name="theme-color" content="#fbfaf7">
 <script>
 (function () {
   try {
     var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') t = 'dark';
+    if (t !== 'light' && t !== 'dark') t = 'light';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.style.colorScheme = t;
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#181818' : '#EDEDED');
+    if (m) m.setAttribute('content', t === 'dark' ? '#141413' : '#fbfaf7');
   } catch (error) {}
 })();
 </script>
@@ -23,67 +23,41 @@
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/archive.css">
+<link rel="stylesheet" href="assets/css/redesign.css">
 </head>
-<body class="post-page archive-page">
+<body class="post-page v4">
 <div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>
-<div class="site-shell">
-<aside class="site-rail" aria-label="站点导航">
-  <a class="rail-brand" href="./" aria-label="戈壁滩首页">戈</a>
-  <p class="rail-issue">NO.001<br>2026</p>
-  <nav class="rail-nav">
-    <a href="./"><span class="rail-num">01</span><span class="rail-label">首页</span></a>
-    <a class="is-current" href="./#archive"><span class="rail-num">02</span><span class="rail-label">档案</span></a>
-    <a href="about.html"><span class="rail-num">03</span><span class="rail-label">关于</span></a>
-    <a href="write.html"><span class="rail-num">04</span><span class="rail-label">写作</span></a>
+<div class="site-page">
+<header class="site-head">
+  <a class="site-brand" href="./">戈壁滩<span class="brand-dot">.</span></a>
+  <nav class="site-nav" aria-label="站点导航">
+    <a href="./">首页</a>
+    <a class="is-current" href="./#archive">文章</a>
+    <a href="about.html">关于</a>
+    <a href="write.html">写作</a>
   </nav>
-  <div class="rail-foot">
-    <a href="https://github.com/BAEprial/baeprial.github.io" aria-label="GitHub">GH</a>
-    <span>2026</span>
-  </div>
-</aside>
-<div class="site-canvas">
-
-<header class="masthead slim">
-  <a class="brand" href="./">戈壁滩</a>
-  <div class="top-actions">
+  <div class="site-actions">
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
-    <a class="me" href="about.html" aria-label="打开憬刀的个人页面">
-    <img class="me-avatar" src="assets/img/avatar.jpg" alt="憬刀的头像" width="46" height="46">
-    <span class="me-text">
-      <span class="me-name">憬刀</span>
-      <span class="me-role">Personal Card</span>
-    </span>
-  </a>
+    <a class="site-me" href="about.html" aria-label="打开憬刀的个人页面">
+      <img src="assets/img/avatar.jpg" alt="憬刀的头像" width="30" height="30">
+      <span>憬刀</span>
+    </a>
   </div>
 </header>
 
 <main class="article-main">
-  <div class="article-layout" id="article-layout">
-    <article class="article" id="article" hidden>
-      <header class="article-head">
-        <p class="article-kicker" id="article-kicker">档案</p>
-        <h1 class="article-title" id="article-title"></h1>
-        <div class="article-meta">
-          <time id="article-date"></time>
-          <span class="dot" aria-hidden="true">/</span>
-          <span id="article-reading"></span>
-          <span class="dot" id="article-series-dot" aria-hidden="true" hidden>/</span>
-          <span class="article-series" id="article-series" hidden></span>
-        </div>
-        <section class="work-tags" id="work-tags" aria-label="文章标签"></section>
-      </header>
-      <div class="article-body" id="article-body"></div>
-      <nav class="post-nav" id="post-nav" aria-label="前后文章"></nav>
-      <footer class="article-foot">
-        <a href="./">← 全部文章</a>
-        <a href="write.html">写作</a>
-      </footer>
-    </article>
-
-    <aside class="toc" id="toc" hidden aria-label="文章目录">
-      <nav class="toc-lines" id="toc-lines"></nav>
-    </aside>
-  </div>
+  <article class="article" id="article" hidden>
+    <header class="article-head">
+      <h1 class="article-title" id="article-title"></h1>
+      <section class="work-tags" id="work-tags" aria-label="文章信息"></section>
+    </header>
+    <div class="article-body" id="article-body"></div>
+    <nav class="post-nav" id="post-nav" aria-label="前后文章"></nav>
+    <footer class="article-foot">
+      <a href="./">← 全部文章</a>
+      <a href="write.html">写一篇</a>
+    </footer>
+  </article>
 
   <div class="loading" id="loading">正在读取文章…</div>
   <div class="load-error" id="error" hidden>
@@ -93,14 +67,12 @@
 </main>
 
 <footer class="site-foot">
-  <span>© 2026 戈壁滩</span>
+  <span>© 戈壁滩</span>
   <span class="foot-links">
     <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
-    <a class="foot-write" href="write.html">写作</a>
+    <a href="write.html">写作</a>
   </span>
 </footer>
-
-</div>
 </div>
 <script src="assets/js/theme.js"></script>
 <script src="assets/vendor/marked.umd.js"></script>

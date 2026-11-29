@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>戈壁滩</title>
-<meta name="description" content="憬刀的个人博客：写点东西，学点 Python。">
-<meta name="theme-color" content="#181818">
+<meta name="description" content="憬刀的个人博客。">
+<meta name="theme-color" content="#fbfaf7">
 <script>
 (function () {
   try {
     var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') t = 'dark';
+    if (t !== 'light' && t !== 'dark') t = 'light';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.style.colorScheme = t;
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#181818' : '#EDEDED');
+    if (m) m.setAttribute('content', t === 'dark' ? '#141413' : '#fbfaf7');
   } catch (error) {}
 })();
 </script>
@@ -22,120 +22,113 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="戈壁滩">
-<meta property="og:description" content="憬刀的个人博客：写点东西，学点 Python。">
+<meta property="og:description" content="憬刀的个人博客。">
 <meta property="og:url" content="https://baeprial.github.io/">
 <meta property="og:image" content="https://baeprial.github.io/assets/img/avatar.jpg">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/archive.css">
+<link rel="stylesheet" href="assets/css/redesign.css">
 </head>
-<body class="home-page archive-page">
-<div class="site-shell">
-<aside class="site-rail" aria-label="站点导航">
-  <a class="rail-brand" href="./" aria-label="戈壁滩首页">戈</a>
-  <p class="rail-issue">NO.001<br>2026</p>
-  <nav class="rail-nav">
-    <a class="is-current" href="./"><span class="rail-num">01</span><span class="rail-label">首页</span></a>
-    <a href="./#archive"><span class="rail-num">02</span><span class="rail-label">档案</span></a>
-    <a href="about.html"><span class="rail-num">03</span><span class="rail-label">关于</span></a>
-    <a href="write.html"><span class="rail-num">04</span><span class="rail-label">写作</span></a>
+<body class="home-page v4">
+<div class="site-page">
+<header class="site-head">
+  <a class="site-brand" href="./">戈壁滩<span class="brand-dot">.</span></a>
+  <nav class="site-nav" aria-label="站点导航">
+    <a class="is-current" href="./">首页</a>
+    <a href="#archive">文章</a>
+    <a href="about.html">关于</a>
+    <a href="write.html">写作</a>
   </nav>
-  <div class="rail-foot">
-    <a href="https://github.com/BAEprial/baeprial.github.io" aria-label="GitHub">GH</a>
-    <span>2026</span>
-  </div>
-</aside>
-<div class="site-canvas">
-
-<header class="masthead home">
-  <div class="brand-block">
-    <p class="kicker">GOBI ARCHIVE / NO.001 / 2026</p>
-    <a class="brand" href="./">戈壁滩</a>
-    <p class="brand-note">写点东西，学点 Python。</p>
-  </div>
-  <div class="top-actions">
+  <div class="site-actions">
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
-    <a class="write-link" href="write.html" title="打开写作页"><span class="write-mark" aria-hidden="true">✎</span>写作</a>
-    <a class="me" href="about.html" aria-label="打开憬刀的个人页面">
-      <img class="me-avatar" src="assets/img/avatar.jpg" alt="憬刀的头像" width="46" height="46">
-      <span class="me-text">
-        <span class="me-name">憬刀</span>
-        <span class="me-role">Personal Card</span>
-      </span>
+    <a class="site-me" href="about.html" aria-label="打开憬刀的个人页面">
+      <img src="assets/img/avatar.jpg" alt="憬刀的头像" width="30" height="30">
+      <span>憬刀</span>
     </a>
   </div>
 </header>
 
-<div class="issue-line" aria-hidden="true">
-  <span>INDEX <b id="issue-count">—</b></span>
-  <span id="issue-updated">LATEST —</span>
-  <span>ARCHIVE / 2026</span>
-</div>
+<main class="site-main">
+  <div class="home-grid">
+    <div class="home-feed">
+      <article class="feature-card" id="feature" hidden>
+        <p class="feature-kicker">最新文章</p>
+        <a class="feature-link" id="feature-link" href="./">
+          <span class="feature-body">
+            <span class="feature-title" id="feature-title"></span>
+            <span class="feature-summary" id="feature-summary"></span>
+            <span class="feature-meta" id="feature-meta"></span>
+          </span>
+          <span class="feature-arrow" aria-hidden="true">阅读 →</span>
+        </a>
+      </article>
 
-<div class="layout">
-  <main class="feed">
-    <article class="feature-card" id="feature" hidden>
-      <p class="feature-kicker">LATEST / 最新</p>
-      <a class="feature-link" id="feature-link" href="./">
-        <span class="feature-index" id="feature-index">01</span>
-        <span class="feature-body">
-          <span class="feature-title" id="feature-title"></span>
-          <span class="feature-summary" id="feature-summary"></span>
-          <span class="feature-meta" id="feature-meta"></span>
-        </span>
-        <span class="feature-arrow" aria-hidden="true">↗</span>
-      </a>
-    </article>
-
-    <div class="list-head" id="archive">
-      <h2>档案</h2>
-      <span class="list-count" id="list-count">—</span>
-    </div>
-    <ol class="post-list" id="post-list"></ol>
-    <p class="empty" id="empty" hidden>没有匹配的文章。</p>
-  </main>
-
-  <aside class="index" id="index" aria-label="文章检索目录">
-    <div class="index-head">
-      <span>⌕ 目录</span>
-      <span id="index-total">—</span>
-    </div>
-    <div class="search-row">
-      <div class="search">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-          <circle cx="7" cy="7" r="4.5"></circle>
-          <path d="M10.5 10.5 14 14"></path>
-        </svg>
-        <input id="search" type="search" placeholder="搜标题" autocomplete="off" aria-label="按标题搜索文章">
+    <aside class="home-side" aria-label="搜索与筛选">
+      <div class="side-title">搜索</div>
+      <div class="search-box">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
       </div>
-      <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">
-        筛选<span class="filter-count" id="filter-count" hidden></span>
-      </button>
+      <div class="side-filter">
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span></button>
+      </div>
+      <div class="active-filters" id="active-filters" hidden></div>
+      <div class="filter-panel" id="filter-panel" hidden>
+        <div id="filter-groups"></div>
+        <div class="filter-foot">
+          <button type="button" id="filter-clear">清除全部</button>
+          <button type="button" id="filter-close">收起</button>
+        </div>
+      </div>
+      <p class="side-note">按标题、摘要、标签或系列搜索。筛选条件可以叠加。</p>
+    </aside>
+
+      <section class="section" id="archive" aria-labelledby="index-title">
+        <div class="section-head">
+          <h2 id="index-title">文章目录</h2>
+          <span class="list-count" id="list-count">—</span>
+        </div>
+        <ol class="post-index" id="post-index"></ol>
+        <p class="empty" id="empty" hidden>没有匹配的文章。</p>
+      </section>
+
+      <section class="section" id="stream" aria-labelledby="stream-title" hidden>
+        <div class="section-head">
+          <h2 id="stream-title">更多文章</h2>
+          <span class="list-count" id="stream-count">—</span>
+        </div>
+        <ol class="post-list" id="post-list"></ol>
+      </section>
     </div>
-    <div class="active-filters" id="active-filters" hidden></div>
-    <div class="filter-panel" id="filter-panel" hidden>
-      <div id="filter-groups"></div>
-      <div class="filter-foot">
-        <button type="button" id="filter-clear">清除全部</button>
-        <button type="button" id="filter-close">收起</button>
+
+
+  </div>
+
+  <section class="calendar-section" id="calendar" aria-label="文章发布日历">
+    <div class="calendar-head">
+      <div>
+        <div class="side-title">发布记录</div>
+        <p class="calendar-note">每个方块是一天，颜色越深文章越多。</p>
+      </div>
+      <div class="calendar-year">
+        <button type="button" id="cal-prev" aria-label="上一年" title="上一年">‹</button>
+        <span id="cal-year">2026</span>
+        <button type="button" id="cal-next" aria-label="下一年" title="下一年">›</button>
       </div>
     </div>
-    <div class="index-tags">
-      <div class="index-tags-head"><span>标签</span><span id="tag-total">—</span></div>
-      <div class="tag-cloud" id="tag-cloud"></div>
-    </div>
-    <p class="index-note">按标题搜索。筛选可叠加，再点一次取消。</p>
-  </aside>
-</div>
+    <div class="heatmap" id="heatmap" role="grid" aria-label="文章发布日历"></div>
+    <div class="heat-pop" id="heat-pop" hidden></div>
+    <div class="heat-legend"><span>少</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>多</span></div>
+  </section>
+</main>
 
 <footer class="site-foot">
-  <span>© 2026 戈壁滩</span>
+  <span>© 戈壁滩</span>
   <span class="foot-links">
     <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
-    <a class="foot-write" href="write.html">写作</a>
+    <a href="write.html">写作</a>
   </span>
 </footer>
-
-</div>
 </div>
 <script src="assets/js/theme.js"></script>
 <script src="assets/js/home.js"></script>

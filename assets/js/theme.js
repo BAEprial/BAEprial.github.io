@@ -1,4 +1,4 @@
-/* 主题：默认暗色，手动选择后记住。内联脚本已在 <head> 里先设好，避免闪白。 */
+/* 主题：默认日间，手动选择后记住。内联脚本已在 <head> 里先设好，避免闪白。 */
 (function () {
   'use strict';
 
@@ -22,7 +22,7 @@
   function apply(theme, persist) {
     root.setAttribute('data-theme', theme);
     root.style.colorScheme = theme;
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#181818' : '#EDEDED');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#141413' : '#fbfaf7');
 
     Array.prototype.forEach.call(buttons, function (button) {
       var label = labelFor(theme);
@@ -39,7 +39,7 @@
     }
   }
 
-  apply(stored() || 'dark', false);
+  apply(stored() || 'light', false);
 
   Array.prototype.forEach.call(buttons, function (button) {
     button.addEventListener('click', function () {

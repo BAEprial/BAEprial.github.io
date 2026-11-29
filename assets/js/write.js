@@ -23,8 +23,6 @@
     docDate: document.getElementById('doc-date'),
     docTags: document.getElementById('doc-tags'),
     docWarnings: document.getElementById('doc-warnings'),
-    docRating: document.getElementById('doc-rating'),
-    docTagPreview: document.getElementById('doc-tag-preview'),
     docSeries: document.getElementById('doc-series'),
     docSummary: document.getElementById('doc-summary'),
     docSlug: document.getElementById('doc-slug'),
@@ -257,7 +255,6 @@
       id: uid(),
       title: '',
       date: todayISO(),
-      rating: '全年龄',
       warnings: '无警示',
       tags: '',
       series: '',
@@ -273,19 +270,6 @@
       .split(/[,，]/)
       .map(function (tag) { return tag.trim(); })
       .filter(Boolean);
-  }
-
-  function updateTagPreview() {
-    if (!els.docTagPreview) return;
-    els.docTagPreview.innerHTML = '';
-    var rating = els.docRating.value || '全年龄';
-    var items = [rating].concat(splitTags(els.docWarnings.value), splitTags(els.docTags.value));
-    items.forEach(function (item, index) {
-      var span = document.createElement('span');
-      if (index === 0) span.className = 'is-rating';
-      span.textContent = item;
-      els.docTagPreview.appendChild(span);
-    });
   }
 
   function normalizeSlug(value) {
@@ -405,18 +389,9 @@
         hideModeSwitch: true,
         usageStatistics: false,
         autofocus: false,
-        toolbarItems: [
-          [
-            { name: 'historyUndo', tooltip: '撤销 (Ctrl+Z)', el: makeHistoryButton('undo') },
-            { name: 'historyRedo', tooltip: '重做 (Ctrl+Shift+Z)', el: makeHistoryButton('redo') }
-          ],
-          ['heading', 'bold', 'italic', 'strike'],
-          ['quote', 'code', 'codeblock'],
-          ['ul', 'ol', 'indent', 'outdent'],
-          ['table', 'link'],
-          ['hr']
-        ]
+        toolbarItems: []
       });
+      window.__gobiEditor = editor;
     } catch (error) {
       els.editor.innerHTML = '<div class="editor-fail">编辑器启动失败：' + escapeHtml(error.message) + '</div>';
       return false;
@@ -430,7 +405,42 @@
       els.modeLabel.textContent = isMd ? 'Markdown' : '所见即所得';
       els.btnMode.textContent = isMd ? '所见即所得' : '源码';
     });
+    bindToolbar();
     return true;
+  }
+
+  function bindToolbar() {
+    var bar = document.getElementById('format-toolbar');
+    if (!bar) return;
+    var undoButton = bar.querySelector('[data-cmd="undo"]');
+    var redoButton = bar.querySelector('[data-cmd="redo"]');
+    historyButtons = [undoButton, redoButton].filter(Boolean);
+    updateHistoryButtons();
+
+    bar.addEventListener('click', function (event) {
+      var button = event.target.closest('[data-cmd]');
+      if (!button) return;
+      event.preventDefault();
+      var cmd = button.getAttribute('data-cmd');
+      if (cmd === 'undo') { undoHistory(); return; }
+      if (cmd === 'redo') { redoHistory(); return; }
+      if (!editor) return;
+
+      if (cmd === 'heading') {
+        editor.exec('heading', { level: Number(button.getAttribute('data-level')) || 1 });
+      } else if (cmd === 'link') {
+        var url = window.prompt('链接地址', 'https://');
+        if (!url) return;
+        var text = window.prompt('链接文字', url);
+        if (text === null) text = url;
+        editor.exec('addLink', { linkUrl: url, linkText: text });
+      } else if (cmd === 'table') {
+        editor.exec('addTable', { rowCount: 3, columnCount: 3 });
+      } else {
+        editor.exec(cmd);
+      }
+      editor.focus();
+    });
   }
 
   function applyDraft() {
@@ -440,11 +450,9 @@
     els.docDate.value = current.date || todayISO();
     els.docWarnings.value = current.warnings || '';
     els.docTags.value = current.tags || '';
-    els.docRating.value = current.rating || '全年龄';
     els.docSeries.value = current.series || '';
     els.docSummary.value = current.summary || '';
     els.docSlug.value = current.slug || '';
-    updateTagPreview();
     if (editor) {
       editor.setMarkdown(current.markdown || '', false);
       resetHistory(current.markdown || '');
@@ -462,7 +470,6 @@
       id: current.id,
       title: els.docTitle.value.trim(),
       date: els.docDate.value || todayISO(),
-      rating: els.docRating.value || '全年龄',
       warnings: els.docWarnings.value.trim(),
       tags: els.docTags.value.trim(),
       series: els.docSeries.value.trim(),
@@ -477,11 +484,9 @@
     if (!current) return;
     current.title = els.docTitle.value;
     current.date = els.docDate.value;
-    current.rating = els.docRating.value || '全年龄';
     current.warnings = els.docWarnings.value;
     current.tags = els.docTags.value;
     current.series = els.docSeries.value;
-    updateTagPreview();
     current.summary = els.docSummary.value;
     current.slug = els.docSlug.value.trim();
   }
@@ -706,13 +711,7 @@
     els.previewTags.innerHTML = '';
     var previewTags = splitTags(draft.tags);
     var previewWarnings = splitTags(draft.warnings);
-    els.previewTagSep.hidden = !draft.rating && previewTags.length === 0 && previewWarnings.length === 0;
-    if (draft.rating) {
-      var rating = document.createElement('span');
-      rating.className = 'tag tag-rating';
-      rating.textContent = draft.rating;
-      els.previewTags.appendChild(rating);
-    }
+    els.previewTagSep.hidden = previewTags.length === 0 && previewWarnings.length === 0;
     previewWarnings.forEach(function (warning) {
       var warningNode = document.createElement('span');
       warningNode.className = 'tag tag-warning';
@@ -747,7 +746,6 @@
     if (series) {
       lines.push('series: ' + yamlScalar(series));
     }
-    lines.push('rating: ' + yamlScalar(draft.rating || '全年龄'));
     var warnings = splitTags(draft.warnings);
     if (warnings.length) {
       lines.push('warnings: [' + warnings.map(yamlScalar).join(', ') + ']');
@@ -772,9 +770,6 @@
   }
 
   function buildExportHTML(draft, css) {
-    var rating = draft.rating
-      ? '<span class="tag tag-rating">' + escapeHtml(draft.rating) + '</span>'
-      : '';
     var warnings = splitTags(draft.warnings).map(function (warning) {
       return '<span class="tag tag-warning">△ ' + escapeHtml(warning) + '</span>';
     }).join('');
@@ -785,8 +780,8 @@
       ? '<time datetime="' + escapeHtml(draft.date) + '">' + escapeHtml(draft.date) + '</time>'
       : '<span>未标日期</span>';
     var meta = date;
-    if (rating || warnings || tags) {
-      meta += '<span class="dot" aria-hidden="true">/</span><span class="article-tags">' + rating + warnings + tags + '</span>';
+    if (warnings || tags) {
+      meta += '<span class="dot" aria-hidden="true">/</span><span class="article-tags">' + warnings + tags + '</span>';
     }
     var style = css || 'body{max-width:42rem;margin:0 auto;padding:3rem 1.5rem;font-family:serif;line-height:1.9;color:#181818;background:#EDEDED}';
     return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
@@ -989,7 +984,6 @@
         date: draft.date,
         summary: draft.summary,
         series: String(draft.series || '').trim(),
-        rating: draft.rating || '全年龄',
         warnings: splitTags(draft.warnings),
         tags: splitTags(draft.tags)
       };
@@ -1166,7 +1160,7 @@
       document.body.classList.toggle('drafts-open');
     });
 
-    [els.docTitle, els.docDate, els.docTags, els.docWarnings, els.docRating, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
+    [els.docTitle, els.docDate, els.docTags, els.docWarnings, els.docSeries, els.docSummary, els.docSlug].forEach(function (input) {
       input.addEventListener('input', markDirty);
       input.addEventListener('change', markDirty);
     });
@@ -1197,6 +1191,11 @@
       switchDraft(item.getAttribute('data-id'));
     });
 
+    Array.prototype.forEach.call(document.querySelectorAll('[data-close-drafts]'), function (button) {
+      button.addEventListener('click', function () {
+        document.body.classList.remove('drafts-open');
+      });
+    });
     Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function (button) {
       button.addEventListener('click', function () {
         closeDialog(document.getElementById(button.getAttribute('data-close')));

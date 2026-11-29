@@ -4,17 +4,9 @@
 
   var els = {
     article: document.getElementById('article'),
-    kicker: document.getElementById('article-kicker'),
     title: document.getElementById('article-title'),
-    date: document.getElementById('article-date'),
-    reading: document.getElementById('article-reading'),
-    series: document.getElementById('article-series'),
-    seriesDot: document.getElementById('article-series-dot'),
     workTags: document.getElementById('work-tags'),
     body: document.getElementById('article-body'),
-    layout: document.getElementById('article-layout'),
-    toc: document.getElementById('toc'),
-    tocLines: document.getElementById('toc-lines'),
     loading: document.getElementById('loading'),
     error: document.getElementById('error'),
     progress: document.getElementById('read-progress-bar'),
@@ -71,13 +63,6 @@
     return [];
   }
 
-  function readingTime(text) {
-    var chinese = (text.match(/[\u4e00-\u9fa5]/g) || []).length;
-    var words = (text.match(/[A-Za-z0-9]+/g) || []).length;
-    var minutes = Math.max(1, Math.round((chinese + words * 1.5) / 350));
-    return '约 ' + minutes + ' 分钟';
-  }
-
   function setMeta(selector, attrs) {
     var node = document.head.querySelector(selector);
     if (!node) {
@@ -110,21 +95,25 @@
     var list = document.createElement('span');
     list.className = 'work-tag-list';
     items.forEach(function (item) {
-      var a = document.createElement('a');
-      a.className = 'work-tag' + (className ? ' ' + className : '');
-      a.textContent = item.text;
-      a.href = item.href;
-      list.appendChild(a);
+      var node;
+      if (item.href) {
+        node = document.createElement('a');
+        node.href = item.href;
+      } else {
+        node = document.createElement('span');
+      }
+      node.className = 'work-tag' + (className ? ' ' + className : '') + (item.href ? '' : ' is-date');
+      node.textContent = item.text;
+      list.appendChild(node);
     });
     row.appendChild(key);
     row.appendChild(list);
     return row;
   }
 
-  function buildWorkTags(rating, warnings, tags, series) {
+  function buildWorkTags(warnings, tags, series, date) {
     els.workTags.innerHTML = '';
     var rows = [];
-    rows.push(makeTagRow('分级', [{ text: rating, href: tagHref('rating', rating) }], 'rating'));
     if (warnings.length) {
       rows.push(makeTagRow('内容提示', warnings.map(function (warning) {
         return { text: warning, href: tagHref('warning', warning) };
@@ -137,6 +126,9 @@
     }
     if (series) {
       rows.push(makeTagRow('系列', [{ text: series, href: tagHref('series', series) }], 'series'));
+    }
+    if (date) {
+      rows.push(makeTagRow('日期', [{ text: date }], ''));
     }
     rows.forEach(function (row) {
       if (row) els.workTags.appendChild(row);
@@ -245,7 +237,7 @@
     els.progress.style.width = (ratio * 100).toFixed(2) + '%';
   }
 
-  function render(title, date, rating, warnings, tags, summary, markdown, series, index) {
+  function render(title, date, warnings, tags, summary, markdown, series, index) {
     var html;
     if (window.marked) {
       html = window.marked.parse(markdown, { gfm: true, breaks: false });
@@ -276,19 +268,8 @@
     });
 
     els.title.textContent = title;
-    els.kicker.textContent = '档案' + (date ? ' / ' + date.slice(0, 4) : '');
-    if (date) {
-      els.date.textContent = date;
-      els.date.setAttribute('datetime', date);
-    } else {
-      els.date.textContent = '未标日期';
-    }
-    els.reading.textContent = readingTime(markdown);
     var seriesText = String(series || '').trim();
-    els.series.textContent = seriesText ? '系列 · ' + seriesText : '';
-    els.series.hidden = !seriesText;
-    els.seriesDot.hidden = !seriesText;
-    buildWorkTags(rating, warnings, tags, seriesText);
+    buildWorkTags(warnings, tags, seriesText, date || '未标日期');
 
     document.title = title + ' | 戈壁滩';
     var description = summary || markdown.replace(/[#>*_\-\[\]()]/g, '').replace(/\s+/g, ' ').trim().slice(0, 120);
@@ -303,7 +284,6 @@
 
     els.loading.hidden = true;
     els.article.hidden = false;
-    buildToc();
     buildPostNav(index, slug);
     updateProgress();
   }
@@ -337,12 +317,11 @@
 
       var title = String(data.title || entry.title || slug);
       var date = String(data.date || entry.date || '');
-      var rating = String(data.rating || entry.rating || '全年龄');
       var warnings = asTags(data.warnings || entry.warnings);
       var tags = asTags(data.tags || entry.tags);
       var series = String(data.series || entry.series || '');
       var summary = String(data.summary || entry.summary || '');
-      render(title, date, rating, warnings, tags, summary, parsed.body, series, index);
+      render(title, date, warnings, tags, summary, parsed.body, series, index);
     })
     .catch(function (error) {
       fail(error);
