@@ -969,7 +969,6 @@ body.writer::after {
 .dialog-error {
   margin: .6rem 0 0;
   padding: .5rem .6rem;
-  border-left: 3px solid var(--invert-bg);
   background: var(--invert-bg);
   color: var(--invert-ink);
   font-family: var(--font-mono);
@@ -1211,7 +1210,7 @@ body.writer::after {
     width: 264px;
     flex-basis: 264px;
     transform: translateX(-100%);
-    box-shadow: 10px 0 0 var(--line);
+    box-shadow: 10px 0 24px rgba(24, 24, 24, .12);
     transition: transform .2s ease;
   }
 
