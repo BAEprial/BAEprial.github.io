@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文章 | 戈壁滩</title>
+<meta name="description" content="戈壁滩的全部文章，按时间倒序。">
+<meta name="theme-color" content="#fbfaf7">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (t !== 'light' && t !== 'dark') t = 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.style.colorScheme = t;
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#141413' : '#fbfaf7');
+  } catch (error) {}
+})();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/archive.css">
+<link rel="stylesheet" href="assets/css/redesign.css">
+<link rel="stylesheet" href="assets/css/refine.css">
+<link rel="stylesheet" href="assets/css/ao3-filter.css">
+<link rel="stylesheet" href="assets/css/restructure.css">
+</head>
+<body class="archive-page v4">
+<div class="site-page">
+<header class="site-head">
+  <a class="site-brand" href="./">戈壁滩<span class="brand-dot">.</span></a>
+  <nav class="site-nav" aria-label="站点导航">
+    <a href="./">首页</a>
+    <a class="is-current" href="archive.html">文章</a>
+    <a href="about.html">关于</a>
+    <a href="write.html">写作</a>
+  </nav>
+  <div class="site-actions">
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
+    <a class="site-me" href="about.html" aria-label="打开憬刀的个人页面">
+      <img src="assets/img/avatar.jpg" alt="憬刀的头像" width="30" height="30">
+      <span>憬刀</span>
+    </a>
+  </div>
+</header>
+
+<main class="site-main">
+  <div class="archive-grid">
+    <div class="archive-feed">
+      <div class="section-head archive-head">
+        <h2 id="archive-title">全部文章</h2>
+        <span class="list-count" id="archive-count">—</span>
+      </div>
+      <div class="active-filters" id="active-filters" hidden></div>
+      <div class="card-grid" id="card-grid"></div>
+      <p class="empty" id="archive-empty" hidden>没有匹配的文章。</p>
+    </div>
+
+    <aside class="archive-side" aria-label="搜索与筛选">
+      <div class="side-title">搜索</div>
+      <div class="search-box">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
+      </div>
+
+      <div class="side-filter">
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">筛选<span class="filter-count" id="filter-count" hidden></span><span class="filter-caret" aria-hidden="true">⌄</span></button>
+      </div>
+      <div class="filter-panel" id="filter-panel" hidden>
+        <div id="filter-groups"></div>
+        <div class="filter-foot">
+          <button type="button" id="filter-clear">清除全部</button>
+          <button type="button" id="filter-close">收起</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <span>© 2026 戈壁滩</span>
+  <span class="foot-links">
+    <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
+    <a href="write.html">写作</a>
+  </span>
+</footer>
+</div>
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/archive.js"></script>
+</body>
+</html>

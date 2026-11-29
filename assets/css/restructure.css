@@ -1,0 +1,271 @@
+/* 戈壁滩 — 页面重构：主页门户 + 独立文章页
+   沿用 v4 变量，不新增配色，只调整空间与卡片结构 */
+
+/* ============ 主页：最近发布 ============ */
+
+body.v4 .latest-section { margin-bottom: 8px; }
+
+body.v4 .section-more {
+  font-family: var(--font-mono);
+  font-size: .66rem;
+  letter-spacing: .03em;
+  color: var(--v4-soft);
+  text-decoration: none;
+  transition: color .15s ease;
+}
+body.v4 .section-more:hover { color: var(--v4-ink); }
+
+body.v4 .latest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+body.v4 .latest-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 210px;
+  padding: 22px 24px 20px;
+  border: 1px solid var(--v4-line);
+  border-radius: var(--v4-radius);
+  background: var(--v4-surface);
+  color: var(--v4-ink);
+  text-decoration: none;
+  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+body.v4 .latest-card:hover {
+  border-color: var(--v4-line-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(24, 24, 24, .06);
+}
+
+body.v4 .latest-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  color: var(--v4-muted);
+}
+body.v4 .latest-series { color: var(--v4-soft); }
+
+body.v4 .latest-title {
+  margin: 14px 0 8px;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+body.v4 .latest-summary {
+  margin: 0;
+  color: var(--v4-soft);
+  font-size: .84rem;
+  line-height: 1.7;
+}
+
+body.v4 .latest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+body.v4 .latest-tag {
+  padding: 2px 7px;
+  border: 1px solid var(--v4-line);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: .6rem;
+  color: var(--v4-muted);
+}
+
+body.v4 .latest-arrow {
+  margin-top: auto;
+  padding-top: 16px;
+  font-family: var(--font-mono);
+  font-size: .66rem;
+  letter-spacing: .04em;
+  color: var(--v4-soft);
+}
+
+/* ============ 文章页：两栏布局 ============ */
+
+body.v4.archive-page .archive-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 236px;
+  gap: 46px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  align-items: start;
+}
+
+body.v4.archive-page .archive-head {
+  margin-bottom: 20px;
+}
+
+body.v4.archive-page .archive-feed { min-width: 0; }
+
+body.v4 .card-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+body.v4 .post-card {
+  display: block;
+  padding: 22px 26px;
+  border: 1px solid var(--v4-line);
+  border-radius: var(--v4-radius);
+  background: var(--v4-surface);
+  color: var(--v4-ink);
+  text-decoration: none;
+  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+body.v4 .post-card:hover {
+  border-color: var(--v4-line-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(24, 24, 24, .06);
+}
+
+body.v4 .pc-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  color: var(--v4-muted);
+}
+body.v4 .pc-series { color: var(--v4-soft); }
+
+body.v4 .pc-title {
+  margin: 12px 0 8px;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+body.v4 .pc-summary {
+  margin: 0;
+  color: var(--v4-soft);
+  font-size: .84rem;
+  line-height: 1.7;
+}
+
+body.v4 .pc-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-top: 16px;
+}
+body.v4 .pc-tag,
+body.v4 .pc-warning {
+  padding: 2px 7px;
+  border: 1px solid var(--v4-line);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: .6rem;
+  color: var(--v4-muted);
+}
+body.v4 .pc-arrow {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: .66rem;
+  color: var(--v4-soft);
+}
+
+/* ============ 文章页：右侧搜索与筛选 ============ */
+
+body.v4.archive-page .archive-side {
+  position: sticky;
+  top: 20px;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+}
+
+body.v4.archive-page .archive-side .side-title {
+  display: block;
+  margin: 0 0 7px;
+  font-size: .68rem;
+  letter-spacing: .06em;
+}
+
+body.v4.archive-page .archive-side .search-box {
+  height: 34px;
+  padding: 0 9px;
+  gap: 6px;
+  border-radius: 3px;
+}
+body.v4.archive-page .archive-side .search-box svg { width: 13px; height: 13px; }
+body.v4.archive-page .archive-side .search-box input { font-size: .8rem; }
+
+body.v4.archive-page .archive-side .side-filter { margin-top: 10px; }
+body.v4.archive-page .archive-side .filter-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--v4-line);
+  border-radius: 3px;
+  background: var(--v4-surface);
+  color: var(--v4-soft);
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .03em;
+  cursor: pointer;
+  transition: border-color .15s ease, color .15s ease;
+}
+body.v4.archive-page .archive-side .filter-toggle:hover {
+  border-color: var(--v4-line-strong);
+  color: var(--v4-ink);
+}
+body.v4.archive-page .archive-side .filter-toggle[aria-expanded="true"] {
+  border-color: var(--v4-line-strong);
+  color: var(--v4-ink);
+}
+body.v4.archive-page .archive-side .filter-count {
+  margin-left: auto;
+  margin-right: 8px;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  color: var(--v4-soft);
+}
+body.v4.archive-page .archive-side .filter-caret {
+  font-size: .8rem;
+  line-height: 1;
+  transition: transform .15s ease;
+}
+body.v4.archive-page .archive-side .filter-toggle[aria-expanded="true"] .filter-caret { transform: rotate(180deg); }
+
+body.v4.archive-page .archive-side .filter-panel {
+  margin-top: 10px;
+  padding: 4px 12px;
+  border: 1px solid var(--v4-line);
+  border-radius: 4px;
+  background: var(--v4-surface);
+}
+body.v4.archive-page .archive-side .filter-panel[hidden] { display: none; }
+body.v4.archive-page .archive-side .filter-group { padding: 8px 0; }
+body.v4.archive-page .archive-side .filter-group h4 { margin-bottom: 5px; font-size: .62rem; }
+body.v4.archive-page .archive-side .filter-chip,
+body.v4.archive-page .archive-side .active-filter {
+  padding: 2px 6px;
+  font-size: .65rem;
+}
+body.v4.archive-page .archive-side .filter-foot { padding: 7px 0; }
+body.v4.archive-page .archive-side .filter-foot button { font-size: .65rem; }
+body.v4.archive-page .archive-side .active-filters { margin-top: 10px; }
+
+/* ============ 自适应 ============ */
+
+@media (max-width: 900px) {
+  body.v4 .latest-grid { grid-template-columns: 1fr; }
+  body.v4.archive-page .archive-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  body.v4.archive-page .archive-side { position: static; }
+}

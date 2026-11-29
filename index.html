@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="assets/css/archive.css">
 <link rel="stylesheet" href="assets/css/redesign.css">
 <link rel="stylesheet" href="assets/css/refine.css">
-<link rel="stylesheet" href="assets/css/ao3-filter.css">
+<link rel="stylesheet" href="assets/css/restructure.css">
 </head>
 <body class="home-page v4">
 <div class="site-page">
@@ -37,7 +37,7 @@
   <a class="site-brand" href="./">戈壁滩<span class="brand-dot">.</span></a>
   <nav class="site-nav" aria-label="站点导航">
     <a class="is-current" href="./">首页</a>
-    <a href="#archive">文章</a>
+    <a href="archive.html">文章</a>
     <a href="about.html">关于</a>
     <a href="write.html">写作</a>
   </nav>
@@ -53,50 +53,17 @@
 <main class="site-main">
   <div class="home-grid">
     <div class="home-feed">
-      <article class="feature-card" id="feature" hidden>
-        <a class="feature-link" id="feature-link" href="./">
-          <span class="feature-body">
-            <span class="feature-title" id="feature-title"></span>
-            <span class="feature-summary" id="feature-summary"></span>
-            <span class="feature-meta" id="feature-meta"></span>
-          </span>
-          <span class="feature-arrow" aria-hidden="true">阅读 →</span>
-        </a>
-      </article>
-
-      <section class="section" id="archive" aria-labelledby="index-title">
+      <section class="section latest-section" aria-labelledby="latest-title">
         <div class="section-head">
-          <h2 id="index-title">文章目录</h2>
-          <span class="list-count" id="list-count">—</span>
+          <h2 id="latest-title">最近发布</h2>
+          <a class="section-more" href="archive.html">全部文章 →</a>
         </div>
-        <ol class="post-index" id="post-index"></ol>
-        <p class="empty" id="empty" hidden>没有匹配的文章。</p>
-      </section>
-
-      <section class="section" id="stream" aria-labelledby="stream-title" hidden>
-        <div class="section-head">
-          <h2 id="stream-title">更多文章</h2>
-          <span class="list-count" id="stream-count">—</span>
-        </div>
-        <ol class="post-list" id="post-list"></ol>
+        <div class="latest-grid" id="latest-grid"></div>
+        <p class="empty" id="latest-empty" hidden>还没有文章。</p>
       </section>
     </div>
 
-    <aside class="home-side" aria-label="搜索、筛选与发布记录">
-      <div class="side-title">搜索</div>
-      <div class="search-box">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
-        <input id="search" type="search" placeholder="标题、标签或关键词" autocomplete="off" aria-label="按标题、摘要、标签或系列搜索文章">
-      </div>
-      <div class="side-title filter-heading">筛选<span class="filter-count" id="filter-count" hidden></span></div>
-      <div class="active-filters" id="active-filters" hidden></div>
-      <div class="filter-panel" id="filter-panel">
-        <div id="filter-groups"></div>
-        <div class="filter-foot">
-          <button type="button" id="filter-clear">清除全部</button>
-        </div>
-      </div>
-
+    <aside class="home-side" aria-label="发布记录">
       <section class="calendar-section" id="calendar" aria-label="文章发布记录">
         <div class="calendar-head">
           <div class="side-title">发布记录</div>
@@ -125,11 +92,11 @@
   <span>© 2026 戈壁滩</span>
   <span class="foot-links">
     <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
-    <a href="write.html">写作</a>
+    <a href="archive.html">文章</a>
   </span>
 </footer>
 </div>
 <script src="assets/js/theme.js"></script>
-<script src="assets/js/home.js?v=expanded"></script>
+<script src="assets/js/home.js?v=portal"></script>
 </body>
 </html>

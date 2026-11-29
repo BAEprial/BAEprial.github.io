@@ -36,14 +36,19 @@
     previewTagSep: document.getElementById('preview-tag-sep'),
     previewBody: document.getElementById('preview-body'),
     publishDialog: document.getElementById('publish-dialog'),
+    pubTitle: document.getElementById('pub-title'),
     pubSlug: document.getElementById('pub-slug'),
-    pubToken: document.getElementById('pub-token'),
-    pubRemember: document.getElementById('pub-remember'),
+    pubTokenState: document.getElementById('pub-token-state'),
     pubError: document.getElementById('pub-error'),
     pubProgress: document.getElementById('pub-progress'),
     pubResult: document.getElementById('pub-result'),
     pubSubmit: document.getElementById('pub-submit'),
     pubClear: document.getElementById('pub-clear'),
+    gate: document.getElementById('writer-gate'),
+    gateToken: document.getElementById('gate-token'),
+    gateError: document.getElementById('gate-error'),
+    gateUnlock: document.getElementById('gate-unlock'),
+    writerApp: document.querySelector('.writer-app'),
     toast: document.getElementById('toast')
   };
 
@@ -434,6 +439,10 @@
         var text = window.prompt('链接文字', url);
         if (text === null) text = url;
         editor.exec('addLink', { linkUrl: url, linkText: text });
+      } else if (cmd === 'image') {
+        var imageUrl = window.prompt('图片地址', 'https://');
+        if (!imageUrl) return;
+        editor.exec('addImage', { imageUrl: imageUrl });
       } else if (cmd === 'table') {
         editor.exec('addTable', { rowCount: 3, columnCount: 3 });
       } else {
@@ -1047,43 +1056,40 @@
       return;
     }
     var slug = draft.slug || ensureSlug();
-    els.pubSlug.value = slug;
     var token = '';
     try { token = window.localStorage.getItem(TOKEN_KEY) || ''; } catch (error) {}
-    els.pubToken.value = token;
-    els.pubRemember.checked = Boolean(token);
+    els.pubTitle.textContent = draft.title;
+    els.pubSlug.textContent = slug;
+    els.pubTokenState.textContent = token ? '已存本机 · 自动带出' : '未设置';
+    els.pubSubmit.disabled = !token;
+    els.pubSubmit.textContent = token ? '确认发布' : '需设置令牌';
     els.pubError.hidden = true;
     els.pubError.textContent = '';
     els.pubProgress.hidden = true;
     els.pubResult.hidden = true;
     els.pubResult.innerHTML = '';
-    els.pubSubmit.disabled = false;
-    els.pubSubmit.textContent = '发布';
     publishing = false;
     openDialog(els.publishDialog);
-    window.setTimeout(function () {
-      if (!token) els.pubToken.focus();
-      else els.pubSubmit.focus();
-    }, 30);
+    if (token) window.setTimeout(function () { els.pubSubmit.focus(); }, 30);
   }
 
   function submitPublish() {
     if (publishing) return;
     els.pubError.hidden = true;
-    var token = els.pubToken.value.trim();
+    var token = '';
+    try { token = window.localStorage.getItem(TOKEN_KEY) || ''; } catch (error) {}
     if (!token) {
-      showPubError('请先填入 GitHub token。');
-      els.pubToken.focus();
+      showPubError('本机还没有令牌，请先设置。');
+      closeDialog(els.publishDialog);
+      showGate();
       return;
     }
-    var slug = normalizeSlug(els.pubSlug.value);
+    var slug = normalizeSlug(els.docSlug.value || current.slug);
     if (!slug) slug = ensureSlug();
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
-      showPubError('slug 只能用小写字母、数字和连字符，例如 test 或 my-post。');
-      els.pubSlug.focus();
+      showPubError('slug 只能用小写字母、数字和连字符。');
       return;
     }
-    els.pubSlug.value = slug;
     var draft = collectDraft();
     if (!draft.title) {
       showPubError('标题不能为空。');
@@ -1096,10 +1102,7 @@
     draft.slug = slug;
     els.docSlug.value = slug;
     current.slug = slug;
-    try {
-      if (els.pubRemember.checked) window.localStorage.setItem(TOKEN_KEY, token);
-      else window.localStorage.removeItem(TOKEN_KEY);
-    } catch (error) {}
+    els.pubSlug.textContent = slug;
     els.pubResult.hidden = true;
     setPublishing(true, '读取 posts.json…');
     publishDraft(draft, token, function (message) {
@@ -1139,6 +1142,56 @@
       dialog.removeAttribute('open');
     }
   }
+
+  /* ---------- 门禁：本机令牌 ---------- */
+
+  function showGate() {
+    if (!els.gate) return;
+    els.gate.hidden = false;
+    if (els.writerApp) els.writerApp.hidden = true;
+    els.gateError.hidden = true;
+    els.gateError.textContent = '';
+  }
+
+  function hideGate() {
+    if (!els.gate) return;
+    els.gate.hidden = true;
+    if (els.writerApp) els.writerApp.hidden = false;
+  }
+
+  var appStarted = false;
+  function startApp() {
+    if (appStarted) return;
+    appStarted = true;
+    TagInputs.setup('tags', 'doc-tags', 'tag-chips-tags');
+    TagInputs.setup('warnings', 'doc-warnings', 'tag-chips-warnings');
+    if (!initEditor()) return;
+    bindEvents();
+    loadInitial();
+  }
+
+  function unlock() {
+    var token = (els.gateToken.value || '').trim();
+    if (!token) {
+      els.gateError.hidden = false;
+      els.gateError.textContent = '请输入访问令牌。';
+      els.gateToken.focus();
+      return;
+    }
+    try { window.localStorage.setItem(TOKEN_KEY, token); } catch (error) {}
+    els.gateToken.value = '';
+    hideGate();
+    startApp();
+    toast('已记住令牌，之后无需再输入');
+  }
+
+  els.gateUnlock.addEventListener('click', unlock);
+  els.gateToken.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      unlock();
+    }
+  });
 
   /* ---------- 事件 ---------- */
 
@@ -1218,8 +1271,11 @@
     els.pubSubmit.addEventListener('click', submitPublish);
     els.pubClear.addEventListener('click', function () {
       try { window.localStorage.removeItem(TOKEN_KEY); } catch (error) {}
-      els.pubToken.value = '';
-      els.pubRemember.checked = false;
+      els.pubTokenState.textContent = '未设置';
+      els.pubSubmit.disabled = true;
+      els.pubSubmit.textContent = '需设置令牌';
+      closeDialog(els.publishDialog);
+      showGate();
       toast('已清除本机令牌');
     });
 
@@ -1247,11 +1303,14 @@
   }
 
   function init() {
-    TagInputs.setup('tags', 'doc-tags', 'tag-chips-tags');
-    TagInputs.setup('warnings', 'doc-warnings', 'tag-chips-warnings');
-    if (!initEditor()) return;
-    bindEvents();
-    loadInitial();
+    var token = '';
+    try { token = window.localStorage.getItem(TOKEN_KEY) || ''; } catch (error) {}
+    if (!token) {
+      showGate();
+      return;
+    }
+    hideGate();
+    startApp();
   }
 
   init();
