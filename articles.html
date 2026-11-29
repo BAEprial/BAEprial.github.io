@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文章 · 戈壁滩</title>
+<meta name="description" content="戈壁滩的文章总览，可按系列和标签包含或排除。">
+<meta name="theme-color" content="#fbf9ff">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="articles">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">戈</span><span>戈壁滩</span></a>
+    <nav class="nav-left" aria-label="站点导航">
+      <a href="index.html">首页</a>
+      <a href="articles.html" class="is-current" aria-current="page">文章</a>
+      <a href="series.html">系列</a>
+    </nav>
+    <div class="nav-right">
+      <form class="nav-search" role="search" action="articles.html" method="get">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <label class="sr-only" for="nav-search">搜索文章</label>
+        <input id="nav-search" name="q" type="search" placeholder="搜索文章" autocomplete="off">
+      </form>
+      <button class="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">夜</button>
+      <a class="personal-link" href="about.html"><span class="dot" aria-hidden="true">憬</span><span>个人</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-head">
+      <div><h1>文章</h1></div>
+      <span class="page-count" id="result-count">—</span>
+    </header>
+
+    <div class="articles-layout">
+    <section class="filter-shell" aria-label="排序与筛选">
+      <div class="filter-bar">
+        <button class="filter-toggle" type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel">排序与筛选<span class="count" id="filter-count" hidden></span></button>
+        <span class="filter-hint">包含全部所选标签；排除任一即可</span>
+      </div>
+      <div class="active-filters" id="active-filters" hidden></div>
+      <div class="filter-panel" id="filter-panel" hidden>
+        <div class="filter-columns">
+          <section class="filter-column include" aria-labelledby="include-title">
+            <h2 id="include-title">包含</h2>
+            <p class="filter-note">系列任选其一；标签需要全部命中。</p>
+            <div class="filter-group" data-group="include-series"><h3>系列</h3><div class="filter-chips" data-chips="include-series"></div></div>
+            <div class="filter-group" data-group="include-tags"><h3>标签</h3><div class="filter-chips" data-chips="include-tags"></div></div>
+          </section>
+          <section class="filter-column exclude" aria-labelledby="exclude-title">
+            <h2 id="exclude-title">排除</h2>
+            <p class="filter-note">只要命中任一排除项，就不显示。</p>
+            <div class="filter-group" data-group="exclude-series"><h3>系列</h3><div class="filter-chips" data-chips="exclude-series"></div></div>
+            <div class="filter-group" data-group="exclude-tags"><h3>标签</h3><div class="filter-chips" data-chips="exclude-tags"></div></div>
+          </section>
+        </div>
+        <div class="filter-foot">
+          <label class="sort">排序
+            <select id="sort-select">
+              <option value="newest">最新发布</option>
+              <option value="oldest">最早发布</option>
+              <option value="title">标题</option>
+            </select>
+          </label>
+          <div><button class="text-btn" type="button" id="filter-clear">清除全部</button>　<button class="text-btn" type="button" id="filter-close">收起</button></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="article-list" id="article-list"></div>
+    <p class="empty-state" id="empty-state" hidden>没有符合条件的文章。试着减少包含标签，或清除排除项。</p>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 戈壁滩</span>
+    <span><a href="articles.html">文章</a> · <a href="about.html">个人</a></span>
+  </div>
+</footer>
+<script src="data/posts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

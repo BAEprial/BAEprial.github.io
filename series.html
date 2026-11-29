@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>系列 · 戈壁滩</title>
+<meta name="description" content="戈壁滩的文章系列归档。">
+<meta name="theme-color" content="#fbf9ff">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="series">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">戈</span><span>戈壁滩</span></a>
+    <nav class="nav-left" aria-label="站点导航">
+      <a href="index.html">首页</a>
+      <a href="articles.html">文章</a>
+      <a href="series.html" class="is-current" aria-current="page">系列</a>
+    </nav>
+    <div class="nav-right">
+      <form class="nav-search" role="search" action="articles.html" method="get">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <label class="sr-only" for="nav-search">搜索文章</label>
+        <input id="nav-search" name="q" type="search" placeholder="搜索文章" autocomplete="off">
+      </form>
+      <button class="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">夜</button>
+      <a class="personal-link" href="about.html"><span class="dot" aria-hidden="true">憬</span><span>个人</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-head">
+      <div><h1>系列</h1></div>
+      <span class="page-count" id="series-count">—</span>
+    </header>
+    <div class="series-list" id="series-list"></div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 戈壁滩</span>
+    <span><a href="articles.html">文章</a> · <a href="about.html">个人</a></span>
+  </div>
+</footer>
+<script src="data/posts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

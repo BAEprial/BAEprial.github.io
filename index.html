@@ -4,97 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>戈壁滩</title>
-<meta name="description" content="憬刀的个人博客。">
-<meta name="theme-color" content="#f2f1f6">
-<script>
-(function () {
-  try {
-    var t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') t = 'light';
-    document.documentElement.setAttribute('data-theme', t);
-    document.documentElement.style.colorScheme = t;
-    var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#0b0a08' : '#f2f1f6');
-  } catch (error) {}
-})();
-</script>
-<link rel="canonical" href="https://baeprial.github.io/">
+<meta name="description" content="戈壁滩，憬刀的博客。">
+<meta name="theme-color" content="#fbf9ff">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:title" content="戈壁滩">
-<meta property="og:description" content="憬刀的个人博客。">
-<meta property="og:url" content="https://baeprial.github.io/">
-<meta property="og:image" content="https://baeprial.github.io/assets/img/avatar.jpg">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/archive.css">
-<link rel="stylesheet" href="assets/css/redesign.css?v=nowriter">
-<link rel="stylesheet" href="assets/css/refine.css?v=nowriter">
-<link rel="stylesheet" href="assets/css/restructure.css?v=restyle4">
-<link rel="stylesheet" href="assets/css/skin.css?v=ink8">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="home-page v4">
-<div class="site-page">
+<body data-page="home">
 <header class="site-head">
-  <a class="site-brand" href="./">戈壁滩<span class="brand-dot">.</span></a>
-  <nav class="site-nav" aria-label="站点导航">
-    <a class="is-current" href="./">首页</a>
-    <a href="archive.html">文章</a>
-  </nav>
-  <div class="site-actions">
-    <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式"><span class="theme-night" aria-hidden="true">夜</span><span class="theme-day" aria-hidden="true">日</span></button>
-    <a class="site-me" href="about.html" aria-label="打开憬刀的个人页面">
-      <img src="assets/img/avatar.jpg" alt="憬刀的头像" width="30" height="30">
-      <span>憬刀</span>
-    </a>
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">戈</span><span>戈壁滩</span></a>
+    <nav class="nav-left" aria-label="站点导航">
+      <a href="index.html" class="is-current" aria-current="page">首页</a>
+      <a href="articles.html">文章</a>
+      <a href="series.html">系列</a>
+    </nav>
+    <div class="nav-right">
+      <form class="nav-search" role="search" action="articles.html" method="get">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <label class="sr-only" for="nav-search">搜索文章</label>
+        <input id="nav-search" name="q" type="search" placeholder="搜索文章" autocomplete="off">
+      </form>
+      <button class="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">夜</button>
+      <a class="personal-link" href="about.html"><span class="dot" aria-hidden="true">憬</span><span>个人</span></a>
+    </div>
   </div>
 </header>
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <h1>戈壁滩<span class="dot">.</span></h1>
+    </section>
 
-<main class="site-main">
-  <div class="home-grid">
-    <div class="home-feed">
-      <section class="section latest-section" aria-labelledby="latest-title">
-        <div class="section-head">
-          <h2 id="latest-title">最近发布</h2>
-          <a class="section-more" href="archive.html">全部文章 →</a>
+    <section class="section" aria-labelledby="latest-title">
+      <div class="section-head"><h2 id="latest-title">最近更新</h2><span id="latest-count">—</span></div>
+      <div class="latest-shell" id="latest-list"></div>
+    </section>
+  </div>
+
+  <section class="heat-section" aria-labelledby="heat-title">
+    <div class="wrap">
+      <div class="heat-card">
+        <div class="heat-head">
+          <h2 id="heat-title">写作记录</h2>
+          <div class="heat-year">
+            <button class="icon-btn" type="button" id="heat-prev" aria-label="上一年">‹</button>
+            <span class="year-val" id="heat-year">2026</span>
+            <button class="icon-btn" type="button" id="heat-next" aria-label="下一年" disabled>›</button>
+          </div>
         </div>
-        <div class="latest-grid" id="latest-grid"></div>
-        <p class="empty" id="latest-empty" hidden>还没有文章。</p>
-      </section>
-    </div>
-
-    <aside class="home-side" aria-label="发布记录">
-      <section class="calendar-section" id="calendar" aria-label="文章发布记录">
-        <div class="calendar-head">
-          <div class="side-title">发布记录</div>
-          <div class="calendar-nav">
-            <div class="cal-row cal-year">
-              <button type="button" id="cal-year-prev" aria-label="上一年" title="上一年">‹</button>
-              <span id="cal-year">2026</span>
-              <button type="button" id="cal-year-next" aria-label="下一年" title="下一年">›</button>
-            </div>
-            <div class="cal-row cal-month">
-              <button type="button" id="cal-month-prev" aria-label="上个月" title="上个月">‹</button>
-              <span id="cal-month">11月</span>
-              <button type="button" id="cal-month-next" aria-label="下个月" title="下个月">›</button>
+        <div class="heat-scroll">
+          <div class="heat-layout">
+            <div class="heat-dows" aria-hidden="true"><span></span><span>一</span><span></span><span>三</span><span></span><span>五</span><span></span></div>
+            <div class="heat-main">
+              <div class="heat-months" id="heat-months"></div>
+              <div class="heat-grid" id="heatmap" role="grid" aria-label="每日写作记录"></div>
             </div>
           </div>
         </div>
-        <div class="heatmap" id="heatmap" role="grid" aria-label="文章发布日历"></div>
-        <div class="heat-pop" id="heat-pop" hidden></div>
-        <div class="heat-legend"><span>少</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>多</span></div>
-      </section>
-    </aside>
-  </div>
+        <div class="heat-legend" aria-hidden="true"><span>少</span><i class="heat-cell" data-level="0"></i><i class="heat-cell" data-level="1"></i><i class="heat-cell" data-level="2"></i><i class="heat-cell" data-level="3"></i><i class="heat-cell" data-level="4"></i><span>多</span></div>
+        <div class="heat-tip" id="heat-tip" hidden></div>
+      </div>
+    </div>
+  </section>
 </main>
-
 <footer class="site-foot">
-  <span>© 2026 戈壁滩</span>
-  <span class="foot-links">
-    <a href="https://github.com/BAEprial/baeprial.github.io">GitHub</a>
-  </span>
+  <div class="wrap foot-inner">
+    <span>© 2026 戈壁滩</span>
+    <span><a href="articles.html">文章</a> · <a href="about.html">个人</a></span>
+  </div>
 </footer>
-</div>
-<script src="assets/js/theme.js"></script>
-<script src="assets/js/home.js?v=portal"></script>
+<script src="data/posts.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
