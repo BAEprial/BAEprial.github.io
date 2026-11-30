@@ -688,3 +688,8 @@ body.lightbox-open { overflow: hidden; }
 /* 论文正文与长文一致的宋体排版 */
 #post-body.paper-reading p,
 #post-body.paper-reading li { font-family: var(--font-wenyuan); }
+
+.series-block--portal { padding-bottom: 22px; }
+.series-portal-desc { margin: 10px 0 0; max-width: 62ch; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.series-portal-link { display: inline-block; margin-top: 14px; font-family: var(--mono); font-size: 12px; letter-spacing: .04em; color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+.series-portal-link:hover { border-bottom-color: var(--accent); }

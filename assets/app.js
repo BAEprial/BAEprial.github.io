@@ -543,6 +543,14 @@
     document.getElementById('series-count').textContent = names.length + ' 个系列';
     wrap.innerHTML = names.map(function (name) {
       var items = groups[name] || [];
+      var meta = seriesInfo[name] || {};
+      if (meta.page) {
+        return '<section class="series-block series-block--portal">' +
+          '<div class="series-head"><h2>' + esc(name) + '</h2><span class="series-meta"><span class="series-status" data-status="' + seriesStatus(name) + '">' + statusLabel(seriesStatus(name)) + '</span> · ' + items.length + ' 篇</span></div>' +
+          '<p class="series-portal-desc">' + esc(meta.description || '') + '</p>' +
+          '<a class="series-portal-link" href="' + esc(meta.page) + '">进入栏目 →</a>' +
+        '</section>';
+      }
       return '<section class="series-block">' +
         '<div class="series-head"><h2>' + esc(name) + '</h2><span class="series-meta"><span class="series-status" data-status="' + seriesStatus(name) + '">' + statusLabel(seriesStatus(name)) + '</span> · ' + items.length + (seriesInfo[name] && seriesInfo[name].target ? ' / ' + seriesInfo[name].target : '') + ' 篇' + (seriesInfo[name] && seriesInfo[name].page ? ' · <a class="series-page" href="' + esc(seriesInfo[name].page) + '">查看栏目 →</a>' : '') + '</span></div>' +
         (items.length ? '<div class="series-items">' + items.map(function (post) {
