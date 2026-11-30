@@ -545,9 +545,9 @@
     document.getElementById('post-meta').innerHTML =
       '<span class="post-date">' + esc(fmtDate(post.date)) + '</span>' +
       '<span class="post-words">' + fmtCount(countChars(body)) + ' 字</span>' +
-      (post.series ? '<span class="tag tag-series">' + esc(post.series) + '</span>' : '<span class="tag">散篇</span>') +
+      (post.series ? '<a class="tag tag-series" href="articles.html?incSeries=' + encodeURIComponent(post.series) + '">' + esc(post.series) + '</a>' : '<span class="tag">散篇</span>') +
       '<span class="tag tag-status" data-status="' + statusClass(postStatus(post)) + '">' + statusText(postStatus(post)) + '</span>' +
-      (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('');
+      (post.tags || []).map(function (tag) { return '<a class="tag" href="articles.html?incTags=' + encodeURIComponent(tag) + '">' + esc(tag) + '</a>'; }).join('');
     var shareBtn = document.createElement('button');
     shareBtn.type = 'button';
     shareBtn.className = 'share-btn';

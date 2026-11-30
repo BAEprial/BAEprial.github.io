@@ -286,6 +286,8 @@ button, input, select { font: inherit; }
 }
 a.tag:hover { border-color: var(--accent); color: var(--accent); }
 .tag-series { border-color: var(--line-strong); color: var(--ink); }
+a.tag { text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+a.tag:hover { border-color: var(--accent); color: var(--accent); }
 
 /* 热力图 */
 .heat-section { padding: 56px 0 72px; border-top: 1px solid var(--line); }
