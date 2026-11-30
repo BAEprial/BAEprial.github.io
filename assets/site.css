@@ -27,6 +27,20 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "WenYuan Serif SC";
+  src: url("fonts/WenYuanSerifSC-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "WenYuan Serif SC";
+  src: url("fonts/WenYuanSerifSC-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   --paper: #fcfbf7;
   --surface: #ffffff;
@@ -45,6 +59,7 @@
   --body: "Sansita Swashed", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-head: "USMCC Yuanjian", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-content: "Cheese Foam Oolong Song Lite", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-wenyuan: "WenYuan Serif SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
   --mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
   --h0: #e9e2d4;
   --h1: #ddcba9;
@@ -513,3 +528,22 @@ a.tag:hover { border-color: var(--accent); color: var(--accent); }
   font-weight: 700;
 }
 .reading-body h3 { font-size: 20px; letter-spacing: -.02em; }
+
+/* 文章正文标题：文源宋体 Bold */
+.reading h1,
+.reading-body h1,
+.reading-body h2,
+.reading-body h3,
+.reading-body h4,
+.reading-body h5,
+.reading-body h6 {
+  font-family: var(--font-wenyuan);
+  font-weight: 700;
+}
+
+/* 首页卡片：系列名与文章标题改用文源宋体 Medium */
+.latest-cover-name,
+.latest-card h3 {
+  font-family: var(--font-wenyuan);
+  font-weight: 500;
+}
