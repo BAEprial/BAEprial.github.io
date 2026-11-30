@@ -36,6 +36,15 @@
     else if (item && item.name) seriesInfo[item.name] = item;
   });
   var seriesStatus = function (name) { return (name && seriesInfo[name] && seriesInfo[name].status) || 'ongoing'; };
+  var seriesHidden = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].home === false); };
+  var seriesHasPage = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].page); };
+  var listPosts = function () {
+    return publicPosts().filter(function (post) { return !seriesHasPage(post.series) && !post.hideList; });
+  };
+  var issueHref = function (post) {
+    var number = Number(post.edition);
+    return number > 0 ? 'wanbao.html?e=' + number : 'wanbao.html';
+  };
   var statusLabel = function (status) { return status === 'completed' ? '已完结' : '连载中'; };
   var TAG_LIMIT = 24;
   function tagCounts() {
@@ -87,7 +96,7 @@
     var list = document.getElementById('latest-list');
     var count = document.getElementById('latest-count');
     if (!list) return;
-    var latest = publicPosts().slice(0, 3);
+    var latest = publicPosts().filter(function (post) { return !seriesHidden(post.series) && !post.hideHome; }).slice(0, 3);
     if (count) count.textContent = latest.length + ' 篇';
     list.innerHTML = latest.map(function (post, index) {
       var hasSeries = Boolean(post.series);
@@ -249,7 +258,7 @@
 
     function visiblePosts() {
       var terms = normalize(state.q).split(/\s+/).filter(Boolean);
-      var result = publicPosts().filter(function (post) {
+      var result = listPosts().filter(function (post) {
         var haystack = normalize([post.title, post.summary, post.series, (post.tags || []).join(' '), String(post.body || '').replace(/<[^>]*>/g, ' ')].join(' '));
         if (terms.length && !terms.every(function (term) { return haystack.indexOf(term) !== -1; })) return false;
         if (state.includeSeries.length && state.includeSeries.indexOf(post.series) === -1) return false;
@@ -424,7 +433,7 @@
 
     function render() {
       var result = visiblePosts();
-      var total = publicPosts().length;
+      var total = listPosts().length;
       var changed = result.length !== total || state.q.trim() || countFilters();
       resultCount.textContent = changed ? result.length + ' / ' + total + ' 篇' : total + ' 篇';
       list.innerHTML = result.map(function (post) {
@@ -521,13 +530,42 @@
     wrap.innerHTML = names.map(function (name) {
       var items = groups[name] || [];
       return '<section class="series-block">' +
-        '<div class="series-head"><h2>' + esc(name) + '</h2><span class="series-meta"><span class="series-status" data-status="' + seriesStatus(name) + '">' + statusLabel(seriesStatus(name)) + '</span> · ' + items.length + (seriesInfo[name] && seriesInfo[name].target ? ' / ' + seriesInfo[name].target : '') + ' 篇</span></div>' +
+        '<div class="series-head"><h2>' + esc(name) + '</h2><span class="series-meta"><span class="series-status" data-status="' + seriesStatus(name) + '">' + statusLabel(seriesStatus(name)) + '</span> · ' + items.length + (seriesInfo[name] && seriesInfo[name].target ? ' / ' + seriesInfo[name].target : '') + ' 篇' + (seriesInfo[name] && seriesInfo[name].page ? ' · <a class="series-page" href="' + esc(seriesInfo[name].page) + '">查看栏目 →</a>' : '') + '</span></div>' +
         (items.length ? '<div class="series-items">' + items.map(function (post) {
           return '<a class="series-item" href="' + postHref(post) + '">' +
             '<h3>' + esc(post.title) + '</h3>' +
           '</a>';
         }).join('') + '</div>' : '<p class="series-empty">还没有文章。</p>') +
       '</section>';
+    }).join('');
+  }
+
+  /* 论文栏目页 */
+  function renderPapers() {
+    var list = document.getElementById('paper-list');
+    if (!list) return;
+    var seriesName = null;
+    Object.keys(seriesInfo).forEach(function (name) {
+      if (!seriesName && seriesInfo[name] && seriesInfo[name].page === 'papers.html') seriesName = name;
+    });
+    var items = publicPosts().filter(function (post) { return seriesName && post.series === seriesName; })
+      .sort(function (x, y) { return String(y.date).localeCompare(String(x.date)); });
+    var count = document.getElementById('paper-count');
+    if (count) count.textContent = items.length + ' 篇';
+    if (!items.length) {
+      list.innerHTML = '<p class="paper-empty">这个栏目还没有文章。</p>';
+      return;
+    }
+    list.innerHTML = items.map(function (post) {
+      var arxiv = String(post.slug || '').replace(/^paper-/, '').replace('-', '.');
+      return '<a class="paper-row" href="' + postHref(post) + '">' +
+        '<span class="paper-date">' + esc(fmtDate(post.date)) + '</span>' +
+        '<span class="paper-main">' +
+          '<span class="paper-title">' + esc(post.title) + '</span>' +
+          '<span class="paper-desc">' + esc(post.summary) + '</span>' +
+        '</span>' +
+        '<span class="paper-meta">arXiv ' + esc(arxiv) + '</span>' +
+      '</a>';
     }).join('');
   }
 
@@ -543,8 +581,19 @@
     }
     reading.hidden = false;
     document.getElementById('post-title').textContent = post.title;
+    var backLink = document.getElementById('post-back');
+    if (backLink) {
+      if (seriesHasPage(post.series)) {
+        backLink.textContent = '← 返回晚报';
+        backLink.setAttribute('href', issueHref(post));
+      } else {
+        backLink.textContent = '← 返回文章';
+        backLink.setAttribute('href', 'articles.html');
+      }
+    }
     var body = document.getElementById('post-body');
     body.innerHTML = post.body;
+    body.classList.toggle('paper-reading', Boolean(seriesInfo[post.series] && seriesInfo[post.series].page === 'papers.html'));
     document.getElementById('post-meta').innerHTML =
       '<span class="post-date">' + esc(fmtDate(post.date)) + '</span>' +
       '<span class="post-words">' + fmtCount(countChars(body)) + ' 字</span>' +
@@ -883,6 +932,7 @@
   if (page === 'series') renderSeries();
   if (page === 'post') renderPost();
   if (page === 'archive') renderArchive();
+  if (page === 'papers') renderPapers();
   if (page === 'tags') renderTags();
   if (page !== 'articles') initNavSearch();
 })();

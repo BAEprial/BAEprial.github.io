@@ -16,7 +16,8 @@ SITE = 'https://baeprial.github.io'
 
 
 def load_array(name: str) -> list:
-    text = (ROOT / 'data' / 'posts.js').read_text(encoding='utf-8')
+    filename = {'GOBI_POSTS': 'posts.js', 'GOBI_SERIES': 'series.js'}.get(name, 'posts.js')
+    text = (ROOT / 'data' / filename).read_text(encoding='utf-8')
     match = re.search(r'window\.' + re.escape(name) + r'\s*=\s*(\[[\s\S]*?\])\s*;\s*$', text)
     if not match:
         raise SystemExit('cannot parse data/posts.js')
@@ -146,12 +147,34 @@ def build_sitemap(posts: list[dict]) -> str:
         (f'{SITE}/about.html', latest),
         (f'{SITE}/archive.html', latest),
         (f'{SITE}/tags.html', latest),
+        (f'{SITE}/wanbao.html', latest),
     ] + [(post_url(post.get('slug', '')), post.get('date', latest)) for post in posts]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, lastmod in urls:
         lines += ['  <url>', f'    <loc>{xml_escape(url)}</loc>', f'    <lastmod>{lastmod}</lastmod>', '  </url>']
     lines += ['</urlset>', '']
     return '\n'.join(lines)
+
+
+def build_papers_index(posts: list[dict]) -> str:
+    series = load_array('GOBI_SERIES')
+    name = ''
+    for item in series:
+        if isinstance(item, dict) and item.get('page') == 'papers.html':
+            name = item.get('name', '')
+            break
+    items = []
+    count = 0
+    for post in posts:
+        if not name or post.get('series') != name:
+            continue
+        count += 1
+        date = post.get('date', '').replace('-', '.')
+        title = html.escape(post.get('title', ''))
+        href = 'post.html?p=' + urllib.parse.quote(post.get('slug', ''))
+        items.append(f'<a href="{href}">{date} · {title}</a>')
+    return _noscript_box(f'共 {count} 篇，按日期倒序。', items)
+
 
 
 INDEX_START = '<!-- static-index -->'

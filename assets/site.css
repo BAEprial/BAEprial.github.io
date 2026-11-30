@@ -662,3 +662,29 @@ body.lightbox-open { overflow: hidden; }
 .filter-hit mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
 .hit-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
 .hit-count { flex: none; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* 论文栏目页 */
+.paper-count { margin: -8px 0 14px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.paper-list { margin: 0 0 54px; }
+.paper-row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 132px; gap: 16px; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; }
+.paper-row:hover .paper-title { color: var(--accent); }
+.paper-date { font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.paper-main { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.paper-title { font-size: 16.5px; font-weight: 600; line-height: 1.5; transition: color .15s ease; }
+.paper-desc { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.paper-meta { font-family: var(--mono); font-size: 11.5px; color: var(--muted); text-align: right; white-space: nowrap; }
+.paper-empty { margin: 24px 0 54px; color: var(--muted); }
+.series-page { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+.series-page:hover { border-bottom-color: var(--accent); }
+@media (max-width: 720px) {
+  .paper-row { grid-template-columns: 64px minmax(0, 1fr); gap: 12px; }
+  .paper-meta { grid-column: 2; text-align: left; }
+}
+@media (max-width: 720px) {
+  body[data-page="papers"] .page-head { display: block; }
+  body[data-page="papers"] .page-head .lead { margin-top: 10px; max-width: 34em; }
+}
+
+/* 论文正文与长文一致的宋体排版 */
+#post-body.paper-reading p,
+#post-body.paper-reading li { font-family: var(--font-wenyuan); }
