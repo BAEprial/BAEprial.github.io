@@ -663,7 +663,6 @@
     updatePostMeta(post);
     buildToc();
     initLightbox(body);
-    renderRelated(post);
     renderPostNav(post);
   }
 
@@ -803,31 +802,6 @@
       event.preventDefault();
       open(img);
     });
-  }
-
-  /* 相关文章：系列 + 共同标签打分 */
-  function renderRelated(post) {
-    var section = document.getElementById('post-related');
-    var list = document.getElementById('related-list');
-    if (!section || !list) return;
-    var tags = post.tags || [];
-    var scored = publicPosts().filter(function (item) { return item.slug !== post.slug; }).map(function (item) {
-      var score = 0;
-      if (post.series && item.series === post.series) score += 3;
-      score += (item.tags || []).filter(function (tag) { return tags.indexOf(tag) !== -1; }).length * 2;
-      return { post: item, score: score };
-    }).filter(function (entry) { return entry.score > 0; });
-    if (!scored.length) return;
-    scored.sort(function (a, b) { return b.score - a.score || b.post.date.localeCompare(a.post.date); });
-    list.innerHTML = scored.slice(0, 3).map(function (entry) {
-      var item = entry.post;
-      return '<a class="related-card" href="' + postHref(item) + '">' +
-        '<span class="related-meta">' + esc(fmtDate(item.date)) + ' · ' + esc(item.series || '散篇') + '</span>' +
-        '<h3 class="related-title">' + esc(item.title) + '</h3>' +
-        (item.summary ? '<span class="related-summary">' + esc(item.summary) + '</span>' : '') +
-        '</a>';
-    }).join('');
-    section.hidden = false;
   }
 
   /* 上下篇：系列内优先，散篇按全站顺序 */
