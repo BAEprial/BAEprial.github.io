@@ -868,10 +868,11 @@
   function renderArchive() {
     var box = document.getElementById('archive-list');
     if (!box) return;
+    var archivePosts = posts.filter(function (post) { return (post.tags || []).indexOf('ai生成') === -1; });
     var count = document.getElementById('archive-count');
-    if (count) count.textContent = posts.length + ' 篇';
+    if (count) count.textContent = archivePosts.length + ' 篇';
     var years = {};
-    posts.forEach(function (post) {
+    archivePosts.forEach(function (post) {
       var year = post.date.slice(0, 4);
       var month = post.date.slice(5, 7);
       if (!years[year]) years[year] = {};

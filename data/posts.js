@@ -5,7 +5,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "world",
-    "section": "ai",
+    "section": "AI",
     "source": "MIT Technology Review",
     "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
     "edition": 1,
@@ -14,7 +14,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "外网热点",
-      "ai"
+      "AI"
     ],
     "summary": "MIT 科技评论提出的反向问题：通常说 AI 从人类数据里学习，但人类如何理解模型那些反直觉的结论？文章介绍研究者正在做的可解释性工具，试图把模型的判断翻译成人能检验的理由。",
     "body": "<p class=\"article-lead\">AI 的解释不该只是「因为模型这么说」，而要是人能用上的理由。</p><h2>这篇在讲什么</h2><p>文章从「AI 从人类数据中学习」这个常见说法出发，反过来问：人类能不能从 AI 的推理过程中学到东西？记者走访了做可解释性研究的团队，他们的目标不是让模型更会说话，而是让模型的结论可被人类核查。</p><h2>关键信息</h2><ul><li>重点不在「模型说了什么」，而在「凭什么这样说」。</li><li>可解释性工具正在从研究演示走向可用的产品形态。</li><li>文章提醒：解释本身也要被评估，否则容易变成另一种包装。</li></ul><h2>为什么值得看</h2><p>它把「解释」当成工程问题而不是哲学问题，适合关心 AI 可信度、以及人和模型如何协作的人。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/\" target=\"_blank\" rel=\"noopener\">MIT Technology Review</a></li></ul><p class=\"paper-source\">来源：MIT Technology Review · 2026.11.30</p>"
@@ -25,7 +25,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "world",
-    "section": "politics",
+    "section": "政治",
     "source": "Foreign Affairs",
     "url": "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer",
     "edition": 1,
@@ -34,7 +34,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "外网热点",
-      "politics"
+      "政治"
     ],
     "summary": "《外交事务》刊文讨论中美在人工智能上的「终局」：Matt Sheehan 与 Scott Singer 把技术竞争的极端后果摆上桌面，讨论在竞争停不下来的前提下，双方是否可能就风险管控达成某种最低限度的共识。",
     "body": "<p class=\"article-lead\">把「谁赢」换成「会不会一起输」，是这篇文章的起点。</p><h2>这篇在讲什么</h2><p>文章讨论中美 AI 竞争的走向，重点不在芯片或模型参数，而在双方都走到极限之后可能出现的情形：竞赛本身把风险推高，却没有对应的沟通机制。</p><h2>关键信息</h2><ul><li>作者把「技术灾难」当作需要提前讨论的现实选项，而不是科幻假设。</li><li>竞争格局下，风险管控需要双边甚至多边的最低共识。</li><li>这是政策讨论而非预测，读时要区分事实与主张。</li></ul><h2>为什么值得看</h2><p>中文语境里谈 AI 竞争多聚焦产业，这篇补上了「安全与外交」这一面。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer\" target=\"_blank\" rel=\"noopener\">Foreign Affairs</a></li></ul><p class=\"paper-source\">来源：Foreign Affairs · Matt Sheehan、Scott Singer</p>"
@@ -45,7 +45,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "world",
-    "section": "arts",
+    "section": "文化",
     "source": "Artforum",
     "url": "https://www.artforum.com/news/thelma-golden-studio-museum-in-harlems-leader-to-step-down-1234764393/",
     "edition": 1,
@@ -54,7 +54,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "外网热点",
-      "arts"
+      "文化"
     ],
     "summary": "Artforum 报道：执掌纽约哈莱姆工作室博物馆（Studio Museum in Harlem）多年的 Thelma Golden 将于 2027 年卸任。她任内推动新馆建设，也让这家机构成为当代艺术与黑人艺术家研究的重要坐标。",
     "body": "<p class=\"article-lead\">一个把「机构」做成「议题」的馆长，要交棒了。</p><h2>这篇在讲什么</h2><p>报道确认 Thelma Golden 将在 2027 年离开工作室博物馆馆长职位，并回顾她在任期间对机构定位与展览方向的影响。</p><h2>关键信息</h2><ul><li>卸任时间：2027 年。</li><li>她长期担任该馆馆长与首席策展人，是当代艺术界最有影响力的策展人之一。</li><li>继任者与过渡安排尚未在报道中给出完整细节。</li></ul><h2>为什么值得看</h2><p>如果你关心艺术机构的治理与策展如何塑造一座城市的文化地图，这条人事变动值得记一笔。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.artforum.com/news/thelma-golden-studio-museum-in-harlems-leader-to-step-down-1234764393/\" target=\"_blank\" rel=\"noopener\">Artforum</a></li></ul><p class=\"paper-source\">来源：Artforum · 2026.11</p>"
@@ -65,7 +65,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "world",
-    "section": "society",
+    "section": "社会",
     "source": "Aeon",
     "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
     "edition": 1,
@@ -74,7 +74,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "外网热点",
-      "society"
+      "社会"
     ],
     "summary": "Aeon 的长文导读：叔本华在《作为意志和表象的世界》里，把世界的底层看作一股盲目、无休止的求生意志。作者 David Bather Woods 解释这套形而上学如何成立，以及它为何在出版后几十年才真正影响欧洲思想，包括尼采。",
     "body": "<p class=\"article-lead\">「世界是我的表象」之后，叔本华又加了一句更沉的：它也是意志。</p><h2>这篇在讲什么</h2><p>一篇面向普通读者的哲学导读，围绕叔本华的代表作展开：我们经验到的世界是表象，而表象背后是一种没有目的、不断欲求的意志。</p><h2>关键信息</h2><ul><li>叔本华把「意志」放在物自体位置，痛苦与无聊由此推导。</li><li>这本书初版时少人问津，几十年后才获得广泛影响。</li><li>文章也交代了它对尼采等人的作用。</li></ul><h2>为什么值得看</h2><p>不长，但足以把「悲观主义」从标签还原成一套论证。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation\" target=\"_blank\" rel=\"noopener\">Aeon</a></li></ul><p class=\"paper-source\">来源：Aeon · David Bather Woods</p>"
@@ -85,7 +85,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "cn",
-    "section": "politics",
+    "section": "政治",
     "source": "端传媒",
     "url": "https://theinitium.com/20261130-mainlan-cheng-lei-a-memoir-of-freedom/",
     "edition": 1,
@@ -94,7 +94,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "中文热点",
-      "politics"
+      "政治"
     ],
     "summary": "端传媒报道成蕾的回忆录：这位前中国官媒主播 2020 年被以「为境外非法提供国家秘密」带走，关押三年后于 2023 年获释返澳。文章讲她失去的三年、审讯与监禁的细节，以及出狱之后重新学习「自由」的过程。",
     "body": "<p class=\"article-lead\">三年之后，她要重新学习怎么过普通的一天。</p><h2>这篇在讲什么</h2><p>围绕成蕾回忆录的书讯与访谈：从 2020 年被带走，到 2023 年获释返澳，再到出狱后的生活重建。</p><h2>关键信息</h2><ul><li>2020 年被拘留，罪名是「为境外非法提供国家秘密」。</li><li>2023 年获释并返回澳大利亚。</li><li>文章以当事人叙述为主，涉及审讯、监禁与心理状态。</li></ul><h2>为什么值得看</h2><p>它提供的是个体视角的一手材料，读的时候请注意区分叙述与事实认定。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://theinitium.com/20261130-mainlan-cheng-lei-a-memoir-of-freedom/\" target=\"_blank\" rel=\"noopener\">端传媒</a></li></ul><p class=\"paper-source\">来源：端传媒 · 2026.11.30</p>"
@@ -105,7 +105,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "cn",
-    "section": "society",
+    "section": "社会",
     "source": "纽约时报中文网",
     "url": "https://cn.nytimes.com/world/20261130/gold-prices-mining-disease-tuberculosis-malaria-ebola/",
     "edition": 1,
@@ -114,7 +114,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "中文热点",
-      "society"
+      "社会"
     ],
     "summary": "纽约时报的调查：疫情后投资者大量囤金，金价涨到原来的近三倍；为满足需求，三大洲的偏远矿业城镇急速扩张，结核病等传染病随之激增。核心讽刺在于——人们为规避不稳定而买金，却在无意中制造了新的不稳定。",
     "body": "<p class=\"article-lead\">为了躲开风险而买的金子，最后把风险带到了矿上。</p><h2>这篇在讲什么</h2><p>纽时记者走访巴布亚新几内亚等地矿区，追踪金价上涨与当地传染病流行之间的链条。</p><h2>关键信息</h2><ul><li>疫情期间金价升至约三倍，矿业城镇人口快速膨胀。</li><li>结核病是全球致死人数最多的传染病，矿区成为高发地带。</li><li>文章还指出金价高企时行业监管与约束机制出现失效。</li></ul><h2>为什么值得看</h2><p>它把一条宏大叙事——避险资产——落到了具体的人身上，调查方法也值得学。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/world/20261130/gold-prices-mining-disease-tuberculosis-malaria-ebola/\" target=\"_blank\" rel=\"noopener\">纽约时报中文网</a></li></ul><p class=\"paper-source\">来源：纽约时报中文网 · Justin Scheck</p>"
@@ -125,7 +125,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "cn",
-    "section": "tech",
+    "section": "科技",
     "source": "Solidot",
     "url": "https://www.solidot.org/story?sid=86026",
     "edition": 1,
@@ -134,7 +134,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "中文热点",
-      "tech"
+      "科技"
     ],
     "summary": "武汉大学团队在《自然·通讯》发表研究，用卫星遥感估算 2001–2020 年全球天然林净损失 1.77 亿公顷。损失模式因地而异：热带和北方森林以野火为主，林缘地带以砍伐为主，温带则是天然林被人工林取代。",
     "body": "<p class=\"article-lead\">树没有一起消失，而是按地区以不同方式消失。</p><h2>这篇在讲什么</h2><p>一项基于卫星遥感的全球森林核算研究，给出了 20 年尺度的天然林净损失与区域差异。</p><h2>关键信息</h2><ul><li>2001–2020 年天然林净损失约 1.77 亿公顷。</li><li>热带、北方森林主要为野火；林缘为砍伐；温带为人工林替代。</li><li>地上生物量损失：砍伐约 170 亿吨、退化约 50 亿吨。</li></ul><h2>为什么值得看</h2><p>「净损失」比「砍伐面积」更接近真实，区域归因也方便对照政策。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86026\" target=\"_blank\" rel=\"noopener\">Solidot</a></li><li><a href=\"https://www.nature.com/articles/s41467-026-79743-8\" target=\"_blank\" rel=\"noopener\">Nature Communications</a></li></ul><p class=\"paper-source\">来源：Solidot · 武汉大学研究</p>"
@@ -145,7 +145,7 @@ window.GOBI_POSTS = [
     "date": "2026-11-30",
     "series": "戈壁滩晚报汇总",
     "block": "cn",
-    "section": "ai",
+    "section": "AI",
     "source": "少数派",
     "url": "https://sspai.com/post/119669",
     "edition": 1,
@@ -154,7 +154,7 @@ window.GOBI_POSTS = [
     "tags": [
       "ai生成",
       "中文热点",
-      "ai"
+      "AI"
     ],
     "summary": "少数派作者王树义写的工作流：笔记软件里堆了几年的卡片，真正的价值不在存档，而在被调用。文章示范用 AI 卡片工作台把旧笔记检索、重组、再生成，让「收藏」变成「产出」。",
     "body": "<p class=\"article-lead\">笔记的问题从来不是存不下，而是想不起来。</p><h2>这篇在讲什么</h2><p>一篇实操型长文，讲如何用 AI 把已有卡片笔记重新组织成可用的写作与研究素材。</p><h2>关键信息</h2><ul><li>核心思路：把笔记从「档案」变成「可查询的上下文」。</li><li>作者给了完整的工具链与提示词流程。</li><li>适合已经有卡片积累、但很少回看的人。</li></ul><h2>为什么值得看</h2><p>它把「AI 辅助写作」落到具体操作，而不是停留在概念。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/119669\" target=\"_blank\" rel=\"noopener\">少数派</a></li></ul><p class=\"paper-source\">来源：少数派 · 王树义</p>"
