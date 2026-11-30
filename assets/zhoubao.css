@@ -1,4 +1,4 @@
-/* 戈壁滩晚报：报纸版式 */
+/* 戈壁滩周报：报纸版式 */
 .np-main { --np-rule: var(--line-strong); --np-soft: var(--line); max-width: 1200px; margin: 0 auto; padding: 30px 24px 70px; }
 
 .np-masthead { text-align: center; padding: 6px 0 12px; }

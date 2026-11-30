@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var SERIES = '戈壁滩晚报汇总';
+  var SERIES = '戈壁滩周报汇总';
   var BLOCKS = [
     { key: 'paper', name: '论文', note: 'arXiv 与 HF 日榜' },
     { key: 'world', name: '外网', note: '英文媒体选读' },
@@ -47,13 +47,13 @@
   }
 
   var posts = (window.GOBI_POSTS || []).filter(function (p) {
-    return p.series === SERIES && p.status !== 'archived' && Number(p.edition) > 0;
+    return p.series === SERIES && p.status !== 'archived' && p.status !== 'hidden' && Number(p.edition) > 0;
   }).slice().sort(function (a, b) {
     return String(a.date).localeCompare(String(b.date)) || String(a.slug).localeCompare(String(b.slug));
   });
 
   if (!posts.length) {
-    front.innerHTML = '<p class="np-empty">还没有可以排进晚报的稿子。</p>';
+    front.innerHTML = '<p class="np-empty">还没有可以排进周报的稿子。</p>';
     if (issueEl) issueEl.textContent = '未有出版';
     if (dateEl) dateEl.textContent = '—';
     if (countEl) countEl.textContent = '0 篇';
@@ -209,7 +209,7 @@
         var range = first === last ? cnDate(first) : shortDate(first) + '–' + shortDate(last);
         var active = n === current ? ' aria-current="true"' : '';
         var label = '第 ' + String(numbers.indexOf(n) + 1).padStart(3, '0') + ' 期 · ' + range;
-        return '<a href="wanbao.html?e=' + n + '"' + active + '>' + label + '</a>';
+        return '<a href="zhoubao.html?e=' + n + '"' + active + '>' + label + '</a>';
       }).join('');
     }
   }

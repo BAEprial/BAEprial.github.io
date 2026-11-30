@@ -646,7 +646,7 @@ body.lightbox-open { overflow: hidden; }
   .archive-year-title { font-size: 22px; }
 }
 
-.tag-status[data-status="archived"] { color: var(--muted); border-style: dashed; }
+.tag-status[data-status="hidden"], .tag-status[data-status="archived"] { color: var(--muted); border-style: dashed; }
 
 /* 标签/系列内置搜索 */
 .filter-search { position: relative; margin: 0 0 16px; }
@@ -719,3 +719,7 @@ body.lightbox-open { overflow: hidden; }
   .page-head--column .page-tools-links { gap: 14px; }
   .page-head--column .page-count { padding: 0; }
 }
+
+.brand { white-space: nowrap; }
+.lab-chip { margin-left: 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 999px; padding: 1px 6px; vertical-align: 2px; }
+@media (max-width: 760px) { .lab-chip { display: none; } }

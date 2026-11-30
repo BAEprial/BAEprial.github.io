@@ -38,6 +38,15 @@
   var seriesStatus = function (name) { return (name && seriesInfo[name] && seriesInfo[name].status) || 'ongoing'; };
   var seriesHidden = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].home === false); };
   var seriesHasPage = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].page); };
+  /* 周报是独立副刊，不参与常规列表、首页、归档 */
+  var ZHOUBAO_SERIES = '戈壁滩周报汇总';
+  var isZhoubao = function (post) { return post.series === ZHOUBAO_SERIES || post.kind === 'zhoubao'; };
+  /* AI 生成：origin 显式标记，或存量数据的 ai生成 标签 */
+  var isAiPost = function (post) { return post.origin === 'ai' || (post.tags || []).indexOf('ai生成') !== -1; };
+  /* 原创：非周报、非 AI。首页最近更新与编年归档都只收这类 */
+  var isOriginalPost = function (post) { return !isZhoubao(post) && !isAiPost(post); };
+  /* 进编年归档：原创，且没有勾「不进归档」 */
+  var isArchivedPost = function (post) { return isOriginalPost(post) && post.archive !== false; };
   var tagsInList = function () {
     var counts = {};
     listPosts().forEach(function (post) { (post.tags || []).forEach(function (tag) { counts[tag] = (counts[tag] || 0) + 1; }); });
@@ -55,7 +64,7 @@
   };
   var issueHref = function (post) {
     var number = Number(post.edition);
-    return number > 0 ? 'wanbao.html?e=' + number : 'wanbao.html';
+    return number > 0 ? 'zhoubao.html?e=' + number : 'zhoubao.html';
   };
   var statusLabel = function (status) { return status === 'completed' ? '已完结' : '连载中'; };
   var TAG_LIMIT = 24;
@@ -69,18 +78,21 @@
     return allTags.slice().sort(function (a, b) { return (counts[b] || 0) - (counts[a] || 0) || a.localeCompare(b, 'zh-CN'); });
   }
 
+  // status 的旧值 'archived' 语义是「下架不公开」，现在统一叫 'hidden'，读取时兼容旧值。
+  var normalizeStatus = function (status) { return status === 'archived' ? 'hidden' : status; };
   var postStatus = function (post) {
-    if (post.status === 'serial' || post.status === 'done' || post.status === 'archived') return post.status;
+    var own = normalizeStatus(post.status);
+    if (own === 'serial' || own === 'done' || own === 'hidden') return own;
     return post.series && seriesStatus(post.series) === 'completed' ? 'done' : 'serial';
   };
   var statusText = function (status) {
-    return status === 'done' ? '已完结' : (status === 'archived' ? '归档' : '连载中');
+    return status === 'done' ? '已完结' : (status === 'hidden' ? '下架' : '连载中');
   };
   var statusClass = function (status) {
-    return status === 'done' ? 'completed' : (status === 'archived' ? 'archived' : 'ongoing');
+    return status === 'done' ? 'completed' : (status === 'hidden' ? 'hidden' : 'ongoing');
   };
   var publicPosts = function () {
-    return posts.filter(function (post) { return postStatus(post) !== 'archived'; });
+    return posts.filter(function (post) { return postStatus(post) !== 'hidden'; });
   };
 
   function initNavSearch(onInput) {
@@ -108,7 +120,7 @@
     var list = document.getElementById('latest-list');
     var count = document.getElementById('latest-count');
     if (!list) return;
-    var latest = publicPosts().filter(function (post) { return !seriesHidden(post.series) && !post.hideHome; }).slice(0, 3);
+    var latest = publicPosts().filter(function (post) { return isOriginalPost(post) && !seriesHidden(post.series) && !post.hideHome; }).slice(0, 3);
     if (count) count.textContent = latest.length + ' 篇';
     list.innerHTML = latest.map(function (post, index) {
       var hasSeries = Boolean(post.series);
@@ -606,7 +618,7 @@
     var backLink = document.getElementById('post-back');
     if (backLink) {
       if (seriesHasPage(post.series)) {
-        backLink.textContent = '← 返回晚报';
+        backLink.textContent = '← 返回周报';
         backLink.setAttribute('href', issueHref(post));
       } else {
         backLink.textContent = '← 返回文章';
@@ -868,7 +880,7 @@
   function renderArchive() {
     var box = document.getElementById('archive-list');
     if (!box) return;
-    var archivePosts = posts.filter(function (post) { return (post.tags || []).indexOf('ai生成') === -1; });
+    var archivePosts = publicPosts().filter(isArchivedPost);
     var count = document.getElementById('archive-count');
     if (count) count.textContent = archivePosts.length + ' 篇';
     var years = {};

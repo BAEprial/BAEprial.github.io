@@ -14,6 +14,33 @@ from xml.sax.saxutils import escape as xml_escape
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://baeprial.github.io'
 
+# 周报属于「副刊」，单独一条 RSS；判断方式暂时沿用 series 名（kind 字段落地后换成 post['kind']）
+ZHOUBAO_SERIES = '戈壁滩周报汇总'
+AI_TAG = 'ai生成'
+
+
+# status 的旧值 'archived' 语义是「下架不公开」，现在统一叫 'hidden'，读取时兼容旧值。
+HIDDEN_STATUSES = ('archived', 'hidden')
+
+
+def is_hidden(post: dict) -> bool:
+    return post.get('status') in HIDDEN_STATUSES
+
+
+def is_zhoubao(post: dict) -> bool:
+    return post.get('series') == ZHOUBAO_SERIES or post.get('kind') == 'zhoubao'
+
+def is_ai_post(post: dict) -> bool:
+    return post.get('origin') == 'ai' or AI_TAG in (post.get('tags') or [])
+
+def is_original(post: dict) -> bool:
+    """与 assets/app.js 的 isOriginalPost 一致：非周报、非 AI、非下架。"""
+    return not is_hidden(post) and not is_zhoubao(post) and not is_ai_post(post)
+
+def is_archived_post(post: dict) -> bool:
+    """与 assets/app.js 的 isArchivedPost 一致：原创，且没有显式勾「不进归档」。"""
+    return is_original(post) and post.get('archive') is not False
+
 
 def load_array(name: str) -> list:
     filename = {'GOBI_POSTS': 'posts.js', 'GOBI_SERIES': 'series.js'}.get(name, 'posts.js')
@@ -63,19 +90,22 @@ def post_url(slug: str) -> str:
     return f'{SITE}/post.html?p={urllib.parse.quote(slug)}'
 
 
-def build_feed(posts: list[dict]) -> str:
-    posts = [post for post in posts if post.get('status') != 'archived']
+def build_feed(posts: list[dict], *, title: str, description: str, link: str, feed_name: str) -> str:
+    posts = sorted(
+        [post for post in posts if not is_hidden(post)],
+        key=lambda item: item.get('date', ''), reverse=True,
+    )
     latest = posts[0]['date'] if posts else dt.date.today().isoformat()
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">',
         '<channel>',
-        '<title>戈壁滩</title>',
-        f'<link>{SITE}/</link>',
-        '<description>写点东西，学点 Python。</description>',
+        f'<title>{xml_escape(title)}</title>',
+        f'<link>{link}</link>',
+        f'<description>{xml_escape(description)}</description>',
         '<language>zh-CN</language>',
         f'<lastBuildDate>{rfc822(latest)}</lastBuildDate>',
-        f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>',
+        f'<atom:link href="{SITE}/{feed_name}" rel="self" type="application/rss+xml"/>',
     ]
     for post in posts[:30]:
         body = absolute_assets(post.get('body', '')).replace(']]>', ']]]]><![CDATA[>')
@@ -147,7 +177,7 @@ def build_sitemap(posts: list[dict]) -> str:
         (f'{SITE}/about.html', latest),
         (f'{SITE}/archive.html', latest),
         (f'{SITE}/tags.html', latest),
-        (f'{SITE}/wanbao.html', latest),
+        (f'{SITE}/zhoubao.html', latest),
     ] + [(post_url(post.get('slug', '')), post.get('date', latest)) for post in posts]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, lastmod in urls:
@@ -189,6 +219,7 @@ def _noscript_box(lead: str, items: list[str]) -> str:
 
 
 def build_archive_index(posts: list[dict]) -> str:
+    posts = [post for post in posts if is_archived_post(post)]
     items = []
     for post in posts:
         date = post.get('date', '').replace('-', '.')
@@ -201,6 +232,12 @@ def build_archive_index(posts: list[dict]) -> str:
 
 
 def build_tag_index(posts: list[dict]) -> str:
+    # 与 assets/app.js 的 listPosts() 保持一致：带 page 的系列（周报）和 hideList 不进标签目录
+    series = {item.get('name'): item for item in load_array('GOBI_SERIES') if isinstance(item, dict)}
+    posts = [
+        post for post in posts
+        if not (series.get(post.get('series')) or {}).get('page') and not post.get('hideList')
+    ]
     counts: dict[str, int] = {}
     for post in posts:
         for tag in post.get('tags', []):
@@ -226,7 +263,20 @@ def inject_index(name: str, block: str) -> None:
 def main() -> None:
     posts = load_array('GOBI_POSTS')
     posts.sort(key=lambda item: item.get('date', ''), reverse=True)
-    (ROOT / 'feed.xml').write_text(build_feed(posts), encoding='utf-8')
+    (ROOT / 'feed.xml').write_text(build_feed(
+        [post for post in posts if not is_zhoubao(post)],
+        title='戈壁滩',
+        description='写点东西，学点 Python。',
+        link=SITE + '/',
+        feed_name='feed.xml',
+    ), encoding='utf-8')
+    (ROOT / 'zhoubao.xml').write_text(build_feed(
+        [post for post in posts if is_zhoubao(post)],
+        title='戈壁滩周报',
+        description='把值得看的论文、外网与中文报道，印成一期报纸。',
+        link=SITE + '/zhoubao.html',
+        feed_name='zhoubao.xml',
+    ), encoding='utf-8')
     (ROOT / 'sitemap.xml').write_text(build_sitemap(posts), encoding='utf-8')
     (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE + '/sitemap.xml\n', encoding='utf-8')
     share_dir = ROOT / 'share'
@@ -239,7 +289,7 @@ def main() -> None:
         (share_dir / (post.get('slug', '') + '.html')).write_text(build_share(post), encoding='utf-8')
     inject_index('archive.html', build_archive_index(posts))
     inject_index('tags.html', build_tag_index(posts))
-    print(f'built feed.xml, sitemap.xml, robots.txt, {len(posts)} share pages')
+    print(f'built feed.xml, zhoubao.xml, sitemap.xml, robots.txt, {len(posts)} share pages')
     print('built static indexes for archive.html and tags.html')
 
 

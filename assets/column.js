@@ -15,7 +15,7 @@
   var seriesList = window.GOBI_SERIES || [];
   var meta = seriesList.filter(function (s) { return s.name === param; })[0] || { name: param || '栏目' };
   var posts = (window.GOBI_POSTS || []).filter(function (p) {
-    return p.series === meta.name && p.status !== 'archived';
+    return p.series === meta.name && p.status !== 'archived' && p.status !== 'hidden';
   }).slice().sort(function (a, b) {
     return String(a.date).localeCompare(String(b.date)) || String(a.slug).localeCompare(String(b.slug));
   });
@@ -34,11 +34,12 @@
     return Math.floor(pos / EDITION_SIZE) + 1;
   };
 
-  var state = { edition: 0, tags: [], sort: 'newest' };
+  // 有独立页面的系列（周报）默认按期号排，方便翻往期。
+  var state = { edition: 0, tags: [], sort: meta.page ? 'edition' : 'newest' };
 
   document.getElementById('column-title').textContent = meta.name;
   document.getElementById('column-desc').textContent = meta.description || '';
-  document.getElementById('column-kicker').textContent = meta.page ? '系列 · 有独立栏目' : '系列';
+  document.getElementById('column-kicker').textContent = meta.page === 'zhoubao.html' ? '周报 · 往期全部稿件' : (meta.page ? '系列 · 有独立栏目' : '系列');
   var issueLink = document.getElementById('column-issue');
   if (meta.page) issueLink.setAttribute('href', meta.page); else issueLink.hidden = true;
 
@@ -109,7 +110,9 @@
   document.getElementById('col-clear').addEventListener('click', function () {
     state.edition = 0; state.tags = []; rerender();
   });
-  document.getElementById('col-sort').addEventListener('change', function (event) {
+  var sortSelect = document.getElementById('col-sort');
+  sortSelect.value = state.sort;
+  sortSelect.addEventListener('change', function (event) {
     state.sort = event.target.value; renderList();
   });
   panel.addEventListener('click', function (event) {
