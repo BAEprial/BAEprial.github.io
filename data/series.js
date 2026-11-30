@@ -20,5 +20,10 @@ window.GOBI_SERIES = [
     "name": "无尽行途",
     "description": "OC小说",
     "status": "ongoing"
+  },
+  {
+    "name": "诗歌",
+    "description": "",
+    "status": "ongoing"
   }
 ];
