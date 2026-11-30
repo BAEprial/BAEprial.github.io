@@ -55,8 +55,7 @@ window.GOBI_POSTS = [
       "随笔",
       "日记"
     ],
-    "summary": "1234567",
-    "body": "<p class=\"article-lead\">1234567</p><p>今天，我设计了我的blog网站，目前仍然是半成品。</p>\n<aside class=\"author-note\"><p><strong>作者的话</strong></p><p>看看成不成</p></aside>"
+    "body": "<p>今天，我设计了我的blog网站，目前仍然是半成品。</p>\n<aside class=\"author-note\"><p><strong>作者的话</strong></p><p>看看成不成</p></aside>"
   },
   {
     "slug": "post-20261129-rk0j",

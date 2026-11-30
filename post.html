@@ -49,13 +49,27 @@
   </div>
 </header>
 <main class="wrap">
-  <article class="reading" id="reading" hidden>
-    <a class="back-link" href="articles.html">← 返回文章</a>
-    <h1 id="post-title"></h1>
-    <div class="post-meta" id="post-meta"></div>
-    <div class="reading-body" id="post-body"></div>
-    <nav class="post-nav" id="post-nav" aria-label="上一篇和下一篇"></nav>
-  </article>
+  <div class="reading-shell" id="reading-shell">
+    <article class="reading" id="reading" hidden>
+      <a class="back-link" href="articles.html">← 返回文章</a>
+      <h1 id="post-title"></h1>
+      <div class="post-meta" id="post-meta"></div>
+      <details class="toc-inline" id="post-toc-inline" hidden>
+        <summary>目录</summary>
+        <nav class="toc-list" id="post-toc-inline-list" aria-label="文章目录"></nav>
+      </details>
+      <div class="reading-body" id="post-body"></div>
+      <section class="related" id="post-related" hidden aria-labelledby="related-title">
+        <h2 id="related-title">相关文章</h2>
+        <div class="related-list" id="related-list"></div>
+      </section>
+      <nav class="post-nav" id="post-nav" hidden aria-label="上一篇和下一篇"></nav>
+    </article>
+    <aside class="toc" id="post-toc" hidden aria-label="文章目录">
+      <p class="toc-title">目录</p>
+      <nav class="toc-list" id="post-toc-list"></nav>
+    </aside>
+  </div>
   <p class="empty-state" id="post-empty" hidden>没有找到这篇文章。<a href="articles.html">回到文章总览</a></p>
 </main>
 <footer class="site-foot">
