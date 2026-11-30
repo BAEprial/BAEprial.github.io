@@ -428,12 +428,15 @@
       var changed = result.length !== total || state.q.trim() || countFilters();
       resultCount.textContent = changed ? result.length + ' / ' + total + ' 篇' : total + ' 篇';
       list.innerHTML = result.map(function (post) {
-        return '<a class="article-card" href="' + postHref(post) + '">' +
-          '<div class="card-line"><span>' + esc(fmtDate(post.date)) + '</span><span class="sep">/</span><span>' + esc(post.series || '散篇') + '</span></div>' +
-          '<h2>' + esc(post.title) + '</h2>' +
+        var seriesCell = post.series
+          ? '<a class="card-series" href="articles.html?incSeries=' + encodeURIComponent(post.series) + '">' + esc(post.series) + '</a>'
+          : '<span>散篇</span>';
+        return '<article class="article-card">' +
+          '<div class="card-line"><span>' + esc(fmtDate(post.date)) + '</span><span class="sep">/</span>' + seriesCell + '</div>' +
+          '<h2><a class="card-title" href="' + postHref(post) + '">' + esc(post.title) + '</a></h2>' +
           '<p>' + esc(post.summary) + '</p>' +
-          '<div class="tags">' + (post.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + '</span>'; }).join('') + '</div>' +
-        '</a>';
+          '<div class="tags">' + (post.tags || []).map(function (tag) { return '<a class="tag" href="articles.html?incTags=' + encodeURIComponent(tag) + '">' + esc(tag) + '</a>'; }).join('') + '</div>' +
+        '</article>';
       }).join('');
       document.getElementById('empty-state').hidden = result.length !== 0;
       renderFilters();
