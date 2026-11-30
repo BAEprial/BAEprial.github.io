@@ -908,8 +908,11 @@
   function renderTags() {
     var box = document.getElementById('tag-index');
     if (!box) return;
-    var counts = tagCounts();
-    var list = tagsByCount();
+    var counts = {};
+    listPosts().forEach(function (post) { (post.tags || []).forEach(function (tag) { counts[tag] = (counts[tag] || 0) + 1; }); });
+    var list = Object.keys(counts).sort(function (x, y) {
+      return counts[y] - counts[x] || x.localeCompare(y, 'zh-CN');
+    });
     var head = document.getElementById('tag-count');
     if (head) head.textContent = list.length + ' 个标签';
     box.innerHTML = list.map(function (tag) {
