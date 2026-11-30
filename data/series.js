@@ -15,5 +15,10 @@ window.GOBI_SERIES = [
     "status": "ongoing",
     "home": false,
     "page": "zhoubao.html"
+  },
+  {
+    "name": "无尽行途",
+    "description": "OC小说",
+    "status": "ongoing"
   }
 ];
