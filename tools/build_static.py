@@ -63,6 +63,7 @@ def post_url(slug: str) -> str:
 
 
 def build_feed(posts: list[dict]) -> str:
+    posts = [post for post in posts if post.get('status') != 'archived']
     latest = posts[0]['date'] if posts else dt.date.today().isoformat()
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -143,12 +144,60 @@ def build_sitemap(posts: list[dict]) -> str:
         (f'{SITE}/articles.html', latest),
         (f'{SITE}/series.html', latest),
         (f'{SITE}/about.html', latest),
+        (f'{SITE}/archive.html', latest),
+        (f'{SITE}/tags.html', latest),
     ] + [(post_url(post.get('slug', '')), post.get('date', latest)) for post in posts]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, lastmod in urls:
         lines += ['  <url>', f'    <loc>{xml_escape(url)}</loc>', f'    <lastmod>{lastmod}</lastmod>', '  </url>']
     lines += ['</urlset>', '']
     return '\n'.join(lines)
+
+
+INDEX_START = '<!-- static-index -->'
+INDEX_END = '<!-- /static-index -->'
+
+
+def _noscript_box(lead: str, items: list[str]) -> str:
+    rows = ''.join(f'<li>{item}</li>' for item in items)
+    return ('<noscript><div class="static-index">'
+            f'<p class="static-note">{html.escape(lead)}</p>'
+            f'<ul>{rows}</ul></div></noscript>')
+
+
+def build_archive_index(posts: list[dict]) -> str:
+    items = []
+    for post in posts:
+        date = post.get('date', '').replace('-', '.')
+        title = html.escape(post.get('title', ''))
+        href = 'post.html?p=' + urllib.parse.quote(post.get('slug', ''))
+        extra = [post.get('series') or '散篇'] + list(post.get('tags', []))
+        meta = ' / '.join(html.escape(value) for value in extra if value)
+        items.append(f'<a href="{href}">{html.escape(date)} · {title}</a> <span class="static-tags">{meta}</span>')
+    return _noscript_box(f'共 {len(posts)} 篇，按日期倒序，下面是不需要 JavaScript 的目录。', items)
+
+
+def build_tag_index(posts: list[dict]) -> str:
+    counts: dict[str, int] = {}
+    for post in posts:
+        for tag in post.get('tags', []):
+            counts[tag] = counts.get(tag, 0) + 1
+    ordered = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    items = [
+        f'<a href="articles.html?incTags={urllib.parse.quote(tag)}">{html.escape(tag)}</a> <span class="static-tags">{count} 篇</span>'
+        for tag, count in ordered
+    ]
+    return _noscript_box(f'共 {len(ordered)} 个标签，按篇数倒序，下面是不需要 JavaScript 的目录。', items)
+
+
+def inject_index(name: str, block: str) -> None:
+    path = ROOT / name
+    text = path.read_text(encoding='utf-8')
+    pattern = re.compile(re.escape(INDEX_START) + r'[\s\S]*?' + re.escape(INDEX_END))
+    if not pattern.search(text):
+        return
+    text = pattern.sub(lambda _: INDEX_START + block + INDEX_END, text, count=1)
+    path.write_text(text, encoding='utf-8')
 
 
 def main() -> None:
@@ -165,7 +214,10 @@ def main() -> None:
             old.unlink()
     for post in posts:
         (share_dir / (post.get('slug', '') + '.html')).write_text(build_share(post), encoding='utf-8')
+    inject_index('archive.html', build_archive_index(posts))
+    inject_index('tags.html', build_tag_index(posts))
     print(f'built feed.xml, sitemap.xml, robots.txt, {len(posts)} share pages')
+    print('built static indexes for archive.html and tags.html')
 
 
 if __name__ == '__main__':
