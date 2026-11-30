@@ -38,6 +38,18 @@
   var seriesStatus = function (name) { return (name && seriesInfo[name] && seriesInfo[name].status) || 'ongoing'; };
   var seriesHidden = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].home === false); };
   var seriesHasPage = function (name) { return Boolean(name && seriesInfo[name] && seriesInfo[name].page); };
+  var tagsInList = function () {
+    var counts = {};
+    listPosts().forEach(function (post) { (post.tags || []).forEach(function (tag) { counts[tag] = (counts[tag] || 0) + 1; }); });
+    return Object.keys(counts).sort(function (x, y) { return counts[y] - counts[x] || x.localeCompare(y, 'zh-CN'); });
+  };
+  var visibleSeries = function () {
+    var names = [];
+    listPosts().forEach(function (post) {
+      if (post.series && names.indexOf(post.series) === -1) names.push(post.series);
+    });
+    return names;
+  };
   var listPosts = function () {
     return publicPosts().filter(function (post) { return !seriesHasPage(post.series) && !post.hideList; });
   };
@@ -284,7 +296,7 @@
         var key = box.getAttribute('data-chips');
         var kind = key.indexOf('series') !== -1 ? 'Series' : 'Tags';
         var mode = key.indexOf('include') === 0 ? 'include' : 'exclude';
-        var source = kind === 'Series' ? allSeries : tagsByCount();
+        var source = kind === 'Series' ? visibleSeries() : tagsInList();
         var shown = kind === 'Tags' ? source.slice(0, TAG_LIMIT) : source;
         if (kind === 'Tags') {
           state.includeTags.concat(state.excludeTags).forEach(function (tag) {
@@ -304,9 +316,11 @@
     function suggestData(query) {
       var q = String(query || '').trim().toLowerCase();
       if (!q) return { series: [], tags: [] };
-      var counts = tagCounts();
-      var posts = publicPosts();
-      var series = registeredSeries.filter(function (name, index, arr) { return arr.indexOf(name) === index; })
+      var counts = {};
+      listPosts().forEach(function (post) { (post.tags || []).forEach(function (tag) { counts[tag] = (counts[tag] || 0) + 1; }); });
+      var posts = listPosts();
+      var shownSeries = visibleSeries();
+      var series = registeredSeries.filter(function (name, index, arr) { return arr.indexOf(name) === index && shownSeries.indexOf(name) !== -1; })
         .filter(function (name) { return name.toLowerCase().indexOf(q) !== -1; })
         .map(function (name) {
           return { name: name, count: posts.filter(function (post) { return post.series === name; }).length };
