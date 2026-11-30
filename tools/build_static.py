@@ -136,12 +136,14 @@ def build_share(post: dict) -> str:
 
 
 def build_sitemap(posts: list[dict]) -> str:
+    # 固定页的 lastmod 取最新文章日期，避免写死日期后不再更新
+    latest = max((post.get('date', '') for post in posts), default='') or '2026-11-30'
     urls = [
-        (f'{SITE}/', '2026-11-30'),
-        (f'{SITE}/articles.html', '2026-11-30'),
-        (f'{SITE}/series.html', '2026-11-30'),
-        (f'{SITE}/about.html', '2026-11-30'),
-    ] + [(post_url(post.get('slug', '')), post.get('date', '2026-11-30')) for post in posts]
+        (f'{SITE}/', latest),
+        (f'{SITE}/articles.html', latest),
+        (f'{SITE}/series.html', latest),
+        (f'{SITE}/about.html', latest),
+    ] + [(post_url(post.get('slug', '')), post.get('date', latest)) for post in posts]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, lastmod in urls:
         lines += ['  <url>', f'    <loc>{xml_escape(url)}</loc>', f'    <lastmod>{lastmod}</lastmod>', '  </url>']
