@@ -25,5 +25,10 @@ window.GOBI_SERIES = [
     "name": "诗歌",
     "description": "",
     "status": "ongoing"
+  },
+  {
+    "name": "日记",
+    "description": "",
+    "status": "ongoing"
   }
 ];
