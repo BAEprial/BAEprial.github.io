@@ -214,6 +214,8 @@
     }
   }
 
+  var columnLink = document.getElementById('np-column');
+  if (columnLink) columnLink.setAttribute('href', 'column.html?s=' + encodeURIComponent(SERIES));
   var printBtn = document.getElementById('np-print');
   if (printBtn) { printBtn.addEventListener('click', function () { window.print(); }); }
 

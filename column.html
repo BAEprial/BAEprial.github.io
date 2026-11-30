@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栏目 · 戈壁滩</title>
+<meta name="description" content="戈壁滩某个系列的全部文章，可按期号与标签筛选。">
+<meta name="theme-color" content="#fcfbf7">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<!-- og-share -->
+<meta property="og:site_name" content="戈壁滩">
+<meta property="og:type" content="website">
+<meta property="og:title" content="栏目 · 戈壁滩">
+<meta property="og:description" content="按时间排列的戈壁滩文章。">
+<meta property="og:url" content="https://baeprial.github.io/column.html">
+<meta property="og:image" content="https://baeprial.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="文章 · 戈壁滩">
+<meta name="twitter:description" content="按时间排列的戈壁滩文章。">
+<meta name="twitter:image" content="https://baeprial.github.io/assets/og-image.png">
+<link rel="canonical" href="https://baeprial.github.io/column.html">
+<link rel="alternate" type="application/rss+xml" title="戈壁滩 RSS" href="https://baeprial.github.io/feed.xml">
+<!-- /og-share -->
+</head>
+<body data-page="column">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">戈</span><span>戈壁滩</span></a>
+    <nav class="nav-left" aria-label="站点导航">
+      <a href="index.html">首页</a>
+      <a href="articles.html">文章</a>
+      <a href="series.html">系列</a>
+      <a href="wanbao.html">晚报</a>
+    </nav>
+    <div class="nav-right">
+      <form class="nav-search" role="search" action="articles.html" method="get">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+        <label class="sr-only" for="nav-search">搜索文章</label>
+        <input id="nav-search" name="q" type="search" placeholder="搜索文章" autocomplete="off">
+      </form>
+      <button class="theme-toggle" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">夜</button>
+      <a class="personal-link" href="about.html"><span class="dot" aria-hidden="true">憬</span><span>个人</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-head page-head--column">
+      <div>
+        <p class="column-kicker" id="column-kicker">系列</p>
+        <h1 id="column-title">—</h1>
+        <p class="column-lead" id="column-desc"></p>
+      </div>
+      <div class="page-tools">
+        <nav class="page-tools-links" aria-label="相关入口"><a href="series.html">全部系列</a><a id="column-issue" href="wanbao.html">看本期报纸 →</a></nav>
+        <span class="page-count" id="column-count">—</span>
+      </div>
+    </header>
+
+    <div class="articles-layout">
+      <section class="filter-shell" aria-label="筛选">
+        <div class="filter-bar">
+          <button class="filter-toggle" type="button" id="col-toggle" aria-expanded="false" aria-controls="col-panel">筛选<span class="count" id="col-filter-count" hidden></span></button>
+          <span class="filter-hint">按期号或标签收窄</span>
+        </div>
+        <div class="filter-panel" id="col-panel" hidden>
+          <div class="filter-columns">
+            <section class="filter-column include">
+              <h2>期号</h2>
+              <p class="filter-note">选择某一期，或「全部」。</p>
+              <div class="filter-group"><div class="filter-chips" id="edition-chips"></div></div>
+            </section>
+            <section class="filter-column">
+              <h2>标签</h2>
+              <p class="filter-note">只列出本系列文章用到的标签。</p>
+              <div class="filter-group"><div class="filter-chips" id="tag-chips"></div></div>
+            </section>
+          </div>
+          <div class="filter-foot">
+            <label class="sort">排序
+              <select id="col-sort">
+                <option value="newest">最新发布</option>
+                <option value="oldest">最早发布</option>
+                <option value="edition">按期号</option>
+              </select>
+            </label>
+            <div><button class="text-btn" type="button" id="col-clear">清除全部</button>　<button class="text-btn" type="button" id="col-close">收起</button></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="column-list" id="column-list"></div>
+      <p class="empty-state" id="empty-state" hidden>这一条筛选下没有文章。</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 戈壁滩</span>
+    <span><a href="articles.html">文章</a> · <a href="about.html">个人</a> · <a href="feed.xml">RSS</a></span>
+  </div>
+</footer>
+<script src="data/series.js"></script>
+<script src="data/posts.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/column.js"></script>
+</body>
+</html>

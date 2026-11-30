@@ -548,7 +548,7 @@
         return '<section class="series-block series-block--portal">' +
           '<div class="series-head"><h2>' + esc(name) + '</h2><span class="series-meta"><span class="series-status" data-status="' + seriesStatus(name) + '">' + statusLabel(seriesStatus(name)) + '</span> · ' + items.length + ' 篇</span></div>' +
           '<p class="series-portal-desc">' + esc(meta.description || '') + '</p>' +
-          '<a class="series-portal-link" href="' + esc(meta.page) + '">进入栏目 →</a>' +
+          '<a class="series-portal-link" href="column.html?s=' + encodeURIComponent(name) + '">进入栏目 →</a>' +
         '</section>';
       }
       return '<section class="series-block">' +
