@@ -1,12 +1,11 @@
 ---
-title: "（AI）中国女性的地位在世界范围内究竟处于什么水平？"
+title: "中国女性的地位在世界范围内究竟处于什么水平？"
 date: "2026-11-30"
 series: "阅读"
 tags: ["读后感","ai生成"]
 summary: ""
 authorNote: ""
 ---
-# 中国女性的地位在世界范围内究竟处于什么水平？
 
 > 来源：知乎 · 答主：季节燃起花朵 · 赞同：403
 > 链接：[https://www.zhihu.com/question/1476525185/answer/2043366755368702440](https://www.zhihu.com/question/1476525185/answer/2043366755368702440)
