@@ -3,7 +3,7 @@
 ## 一、节奏
 
 - **每天 21:00**：外网、中文两个采集器各跑一次，把候选写进 Obsidian 同一仓库，供 AI 筛选。
-- **每天 23:30**：兜底任务把当天写好的素材同步进实验站（`zhoubao_sync.py --push` + 重建静态产物），稿子一入库就能在页面上看到。
+- **每天 23:30**：兜底任务把当天写好的素材同步进实验站（`zhoubao_sync.py --push` + 重建静态产物），接着同步进 blog 并推送线上站（`zhoubao_publish_online.py --push`）。
 - **每周二 21:30**：出刊任务重跑同步并提交；本周（周二起算）的稿子归入当期，目标 12 条：论文 4 + 外网 4 + 中文 4。
 - 期号：第 001 期 = 2026-11-26–11-30（12 篇，已冻结，不再追加）；此后每 7 天一期，第 002 期从 2026-12-01 起算、2026-12-08 出刊。`edition_of(day) = (day − 2026-12-01) // 7 + 2`，与 `zhoubao.html?e=N` 对应。
 - 论文推送同步改成每周 4 篇，与外网、中文同一批出刊。
@@ -67,7 +67,9 @@ score: 7
    拉取上表来源，按栏目关键词打分、去重，写 `data/zhoubao-candidates-<source>.json`（每边约 40 条）。
 2. AI 读取候选 JSON，按栏目平衡挑 4 条，写素材 md（含摘要）。
 3. `tools/zhoubao_sync.py --push`
-   读素材 md + 论文笔记，生成 `posts/*.md`、`data/posts.js`、`data/zhoubao-editions.js`，期号 JSON 写回备份仓库；`--push` 时提交推送博客与备份仓库。
+   读素材 md + 论文笔记，生成 `posts/*.md`、`data/posts.js`、`data/zhoubao-editions.js`，期号 JSON 写回备份仓库；`--push` 时提交推送实验站与备份仓库。
+4. `tools/zhoubao_publish_online.py --push`
+   把周报正文（`paper-` / `w-` / `c-` 前缀的 `posts/*.md`）与 `data/zhoubao-editions.js` 同步进 blog 仓库，重建静态产物（feed / sitemap / share / zhoubao.xml）后提交推送线上站；blog 自有文章与系列不受影响，无改动时跳过提交。
 
 ## 五、页面
 
@@ -78,8 +80,8 @@ score: 7
 ## 六、发布与备份
 
 - 备份仓库：<https://github.com/BAEprial/zhoubao>（`latest.json` + `editions/NNN.json` + `candidates/YYYY-MM-DD-*.json`）。
-- 发布链路只到实验站：`BAEprial/gobi-lab`（8772）与备份仓库；本地 blog（8768）与线上 `baeprial.github.io` 不参与周报发布。
-- 计划任务：采集 每天 21:00；出刊 每周二 21:30（首次 2026-12-08）；兜底 每天 23:30。
+- 发布链路三处：实验站 `BAEprial/gobi-lab`（8772）、备份仓库 `BAEprial/zhoubao`、线上站 `baeprial.github.io`（由 blog 仓库推送；本地不再起 8768 预览）。
+- 计划任务：采集 每天 21:00；出刊 每周二 21:30（首次 2026-12-08）；兜底 每天 23:30。出刊与兜底都会把本期推到线上站。
 
 ## 七、内容口径
 
