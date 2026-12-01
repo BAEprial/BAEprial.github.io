@@ -1,5 +1,233 @@
 window.GOBI_POSTS = [
   {
+    "slug": "w-2612-wiregrass",
+    "title": "一部南方哥特式的非虚构，和它背后的二十年悬案",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 2,
+    "section": "文化",
+    "source": "Artforum",
+    "url": "https://www.artforum.com/columns/chris-kraus-matt-kessler-1234764557/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "书评",
+      "美国南方"
+    ],
+    "summary": "Chris Kraus 为 Matt Kessler 的新书《The Wiregrass》写的评论。",
+    "body": "<p class=\"article-lead\">评论里最锋利的一句是「这里没有完全可靠的证人」。</p><h2>这篇在做什么</h2><p>Chris Kraus 为 Matt Kessler 的新书《The Wiregrass》写的评论。书追踪的是 1999 年两名少女被杀、二十年后靠 DNA 找到嫌疑人的案子，以及一个阿拉巴马小镇如何在真相、偏见与程序之间打转。</p><h2>关键结论</h2><ul><li>2019 年，45 岁的黑人卡车司机 Coley McCraney 因新的 DNA 证据被捕，被控在 1999 年杀害两名白人少女。</li><li>两名少女 Tracie Hawlett 与 J.B. Beasley 当晚在为 17 岁生日开车赴约，次日被发现死在车后备箱，后脑中枪。</li><li>四年后 McCraney 被判四项一级谋杀罪成立，终身监禁、不得假释。</li><li>Kraus 说 Kessler 用克制和南方说书人的狡黠，讲完了这场「陀思妥耶夫斯基式的噩梦」。</li></ul><h2>为什么值得看</h2><p>评论里最锋利的一句是「这里没有完全可靠的证人」。技术给出了名字，但故事仍然由小镇的口供、律师的失手和陪审团的想象拼成。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.artforum.com/columns/chris-kraus-matt-kessler-1234764557/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-nvidia-congress",
+    "title": "国会想知道黄仁勋知道什么，以及什么时候知道的",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 2,
+    "section": "政治",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "芯片",
+      "出口管制"
+    ],
+    "summary": "黄仁勋本周将在众议院外交委员会与中共特别委员会作证，这是他第一次因 Megaspeed 风波被国会直接质询。",
+    "body": "<p class=\"article-lead\">这件事的结构值得记下来：一家公司的私人关系、一条出口管制的技术条款、一个国会听证的日程，被绑在同一张时间表上。</p><h2>这篇在做什么</h2><p>黄仁勋本周将在众议院外交委员会与中共特别委员会作证，这是他第一次因 Megaspeed 风波被国会直接质询。调查的焦点是：英伟达是否在知道疑虑之后，仍然把受管制的芯片送到了可能转运中国的地方。</p><h2>关键结论</h2><ul><li>质询线索包括英伟达是否对新加坡公司 Megaspeed 可能向中国转运芯片「睁一只眼闭一只眼」，背景是他与 Megaspeed 前高管 Alice Huang 的恋情。</li><li>2025 年 5 月更新的出口管制要求芯片商核实客户与股权结构，「刻意失明」不能免责。</li><li>《纽约时报》此前报道，2025 年 10 月至 2026 年 2 月间约有 8 亿美元的 Blackwell 与 H200 芯片流入 Megaspeed 的马来西亚子公司。</li><li>英伟达总法律顾问 Tim Teter 将于次日作证，商务部工业与安全局对 Megaspeed 的调查也在问询范围内。</li></ul><h2>为什么值得看</h2><p>这件事的结构值得记下来：一家公司的私人关系、一条出口管制的技术条款、一个国会听证的日程，被绑在同一张时间表上。芯片政策的执行已经细到公司治理的层面。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-math-riemann",
+    "title": "数学家说 AI 攻下了最大的猜想，然后呢",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 2,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "数学",
+      "大模型"
+    ],
+    "summary": "MIT 科技评论 11 月 30 日的报道：Anthropic 的研究者用 Claude 协助攻破了黎曼猜想。",
+    "body": "<p class=\"article-lead\">值得看的是数学家面对工具时的语气：既不否认，也不兴奋，只关心边界在哪里。</p><h2>这篇在做什么</h2><p>MIT 科技评论 11 月 30 日的报道：Anthropic 的研究者用 Claude 协助攻破了黎曼猜想。数学界先是震动，随后开始争论「下一个问题该问什么」。作者关心的不是某个猜想，而是当验证答案比提出问题更便宜之后，数学的日常会变成什么样。</p><h2>关键结论</h2><ul><li>消息由 Anthropic 一方公布，数学家 Gowers 称这是「数学史上的惊人时刻」，同时说自己「有点麻木」。</li><li>作者认为真正的位移发生在分工上：提出猜想、验证证明、判断价值，这三件事的相对成本被重新排列。</li><li>报道把下一个目标指向疾病研究，作者对此保留：数学的形式化程度远高于生物学。</li><li>报道的重心不是谁赢了，而是数学家如何在一周之内调整自己的语言。</li></ul><h2>为什么值得看</h2><p>值得看的是数学家面对工具时的语气：既不否认，也不兴奋，只关心边界在哪里。这种语气比结论本身更能说明学科的气候。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/11/30/1150179/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-coding-after-ai",
+    "title": "编程在代码之前就存在，AI 之后也会存在",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 2,
+    "section": "社会",
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "编程",
+      "劳动"
+    ],
+    "summary": "三分之二的开发者已经在工作中使用 AI 编程助手，作者在《The Magic of Code》之后重新追问：如果具体语法不再重要，编程还剩下什么。",
+    "body": "<p class=\"article-lead\">这篇的好处是没有把 AI 当成断代事件。</p><h2>这篇在做什么</h2><p>三分之二的开发者已经在工作中使用 AI 编程助手，作者在《The Magic of Code》之后重新追问：如果具体语法不再重要，编程还剩下什么。他的回答是，编程一直是一种更古老的活动，而不是某门语言的写法。</p><h2>关键结论</h2><ul><li>作者说，精通 Python 或 JavaScript 正在变成类似「19 世纪排字机操作技巧」的知识。</li><li>编程被重新描述为把意图拆成可执行步骤的活动，这一步没有被 AI 取消，只是换了介质。</li><li>他记录了从业者的情绪光谱：从兴奋到绝望再到担忧，有时同一个人身上同时出现。</li><li>结论不是「不必学了」，而是「学的东西要换一层」。</li></ul><h2>为什么值得看</h2><p>这篇的好处是没有把 AI 当成断代事件。手工排字、汇编、框架，每一次都有人宣布手艺死了，手艺只是往上挪了一层。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "paper-2611-37432",
+    "title": "Native Scalable Memory Models with Transformers",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "视觉记忆",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.37432",
+    "tags": [
+      "ai生成",
+      "论文",
+      "视觉记忆",
+      "架构"
+    ],
+    "summary": "给视觉 Transformer 加一条可持续更新的层级记忆，把「记得住」变成可以单独加宽的维度，而不只是把网络堆深。",
+    "body": "<p class=\"article-lead\">给视觉 Transformer 加一条可持续更新的层级记忆，把「记得住」变成可以单独加宽的维度，而不只是把网络堆深。</p><h2>这篇在做什么</h2><p>We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory capacity independently of backbone width and depth, while the retained state remains bounded as the input sequence grows. MeT reveals two complementary scaling trends: increasing memory capacity consistently improves accuracy at a fixed spatial backbone, and larger models deliver further gains at matched memory widths. Studies spanning three model sizes and fifteen capacity configurations demonstrate these gains with compact states and low computational overhead relative to same-size ViTs; per-frame latency remains nearly unchanged during memory scaling. On THUMOS14 and SSv2, MeT-Large outperforms state-of-the-art methods in accuracy, improving mAP and Top-1 accuracy over same-size ViTs by 6.69 and 26.91, respectively, with comparable parameter counts, GFLOPs, and GPU peak. Compared with TRecViT-Large, MeT-Large uses 92.7% less persistent state and provides approximately 3.0times faster causal framewise inference. MeT establishes native visual memory as an independently scalable architectural resource, opening a direct route to stronger visual models. Project page at https://hustvl.github.io/MeT.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.37432\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.37432\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/hustvl/MeT\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://hustvl.github.io/MeT\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang<br>发布于 2026-11-27 · 推荐于 2026-12-01 · 123 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-36464",
+    "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "具身评测",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.36464",
+    "tags": [
+      "ai生成",
+      "论文",
+      "具身智能",
+      "评测"
+    ],
+    "summary": "基于 UnrealZoo 的可配置三维环境，307 个任务把探索、取信息、做决定串在同一条执行接口上。",
+    "body": "<p class=\"article-lead\">基于 UnrealZoo 的可配置三维环境，307 个任务把探索、取信息、做决定串在同一条执行接口上。</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.36464\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.36464\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/NJU-LINK/EmbodiedExploreGym\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://nju-link.github.io/EmbodiedExploreGym.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, wang jingbo, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li<br>发布于 2026-11-26 · 推荐于 2026-12-01 · 61 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-34821",
+    "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "混合专家",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.34821",
+    "tags": [
+      "ai生成",
+      "论文",
+      "混合专家",
+      "参数复用"
+    ],
+    "summary": "用匹配的对照组把「参数复用」从网络形状、残差尺度里剥出来：它本身几乎不带来收益，收益来自用专家换层数的自由。",
+    "body": "<p class=\"article-lead\">用匹配的对照组把「参数复用」从网络形状、残差尺度里剥出来：它本身几乎不带来收益，收益来自用专家换层数的自由。</p><h2>这篇在做什么</h2><p>Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.34821\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.34821\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/datamllab/LoopTitan\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://datamllab.github.io/LoopTitan/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun<br>发布于 2026-11-25 · 推荐于 2026-12-01 · 82 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-28878",
+    "title": "Eidetic Code World Model",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "世界模型",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.28878",
+    "tags": [
+      "ai生成",
+      "论文",
+      "世界模型",
+      "三维重建"
+    ],
+    "summary": "用可执行几何代理加 3D 高斯外观记忆，让镜头离开过的地方不再被渲染器悄悄改写。",
+    "body": "<p class=\"article-lead\">用可执行几何代理加 3D 高斯外观记忆，让镜头离开过的地方不再被渲染器悄悄改写。</p><h2>这篇在做什么</h2><p>Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized during a shared prefix and scored against each system's own first visit at matched return cameras. Across ten systems (1,650 videos), Paintress achieves 0.1220 ROI-LPIPS, 0.0613 MAE, and 52.12% detail retention (vs. 0.2731, 0.1401, and 10.91% for CWM), with lower discrepancy at 60 s (0.1630) than CWM, AgentGarten, and Lyra 2.0 achieve at 15 s.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.28878\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.28878\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Gabrielinger/Eidetic-Code-World-Model\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://gabrielinger.github.io/Eidetic-Code-World-Model/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang<br>发布于 2026-11-21 · 推荐于 2026-12-01 · 75 ↑</p>"
+  },
+  {
+    "slug": "c-2612-taiwan-chips",
+    "title": "台湾「造芯」奇迹：商业眼光与政府扶持的四十年",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 2,
+    "section": "科技",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "半导体",
+      "产业政策"
+    ],
+    "summary": "1982 年，记者 Steve Lohr 在新竹看到农田边上的工地；四十多年后他重返当地，追问台湾是怎么变成全球芯片制造中心的。",
+    "body": "<p class=\"article-lead\">「技术官僚不是贬义词」这句话，可能是全文最要紧的一句。</p><h2>这篇在做什么</h2><p>1982 年，记者 Steve Lohr 在新竹看到农田边上的工地；四十多年后他重返当地，追问台湾是怎么变成全球芯片制造中心的。他的答案是商业眼光、政府扶持，以及一个愿意容忍失败的官僚体系。</p><h2>关键结论</h2><ul><li>新竹园区从 1982 年的 22 家企业、约 1400 名员工，扩张到如今近 600 家企业、18 万名员工。</li><li>工研院 1976 年从 RCA 取得集成电路技术，1987 年孵出台积电，累计孵化约 300 家公司，成功率约一成。</li><li>台积电成立时政府持股略低于一半，但坚持引入飞利浦等国际投资者；如今政府仍持股约 6%，价值近 1300 亿美元。</li><li>代价在分配：台积电今年新聘工程师年薪约 6.7 万美元，而全台劳动者平均年收入约 2.4 万美元。</li></ul><h2>为什么值得看</h2><p>「技术官僚不是贬义词」这句话，可能是全文最要紧的一句。产业政策能不能成，最后落在这句话背后的社会评价上。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-puyi-johnston",
+    "title": "溥仪与庄士敦：紫禁城里的那段师徒关系",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 2,
+    "section": "文化",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "书评",
+      "民国"
+    ],
+    "summary": "保罗·弗伦奇的新书《中国末代皇帝：紫禁城的黄昏》把镜头对准 1922 至 1924 年，溥仪与苏格兰人庄士敦在宫墙内的那段师徒关系。",
+    "body": "<p class=\"article-lead\">「选择」和「培养」的差别，是这本传记最容易被忽略的立场问题。</p><h2>这篇在做什么</h2><p>保罗·弗伦奇的新书《中国末代皇帝：紫禁城的黄昏》把镜头对准 1922 至 1924 年，溥仪与苏格兰人庄士敦在宫墙内的那段师徒关系。书评认为这是理解溥仪后来投向日本的关键伏笔，但也批评作者把这段亲英写成溥仪自己的「选择」。</p><h2>关键结论</h2><ul><li>庄士敦 1919 年进宫，是溥仪唯一的外国师傅，教英文，也把外面世界的东西带进封闭的宫廷。</li><li>1924 年冯玉祥驱逐溥仪出宫，这段关系随之终止，溥仪此后投靠日本。</li><li>书评的批评集中在「选择」一词：一个被圈在宫墙里的少年，很难说得上自由选择。</li><li>评论认为这本书的价值，在于还原北洋时期宫廷与外国顾问之间的日常政治。</li></ul><h2>为什么值得看</h2><p>「选择」和「培养」的差别，是这本传记最容易被忽略的立场问题。写一个人怎么变成后来那个样子，用词就已经是判断。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-mars-garnet",
+    "title": "火星陨石里第一次找到石榴石",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 2,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86035",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "火星",
+      "行星科学"
+    ],
+    "summary": "研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。",
+    "body": "<p class=\"article-lead\">行星科学里最有意思的进展常常是「一块石头里的一个矿物」。</p><h2>这篇在做什么</h2><p>研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。石榴石的形成需要高温高压，这为火星早期壳层经历过强烈热事件提供了新线索。</p><h2>关键结论</h2><ul><li>NWA 8171 是一块火星陨石，此次分析在其矿物组合中确认了石榴石晶粒。</li><li>石榴石通常形成于高温高压的变质环境，而不是岩浆缓慢冷却的过程。</li><li>研究者保留了另一种可能：这些晶粒或许来自撞击体，而不是火星本身。</li><li>若确认来自火星，意味着火星早期壳层比此前设想经历过更强的热与压力。</li></ul><h2>为什么值得看</h2><p>行星科学里最有意思的进展常常是「一块石头里的一个矿物」。它不解释火星，但会逼着模型改一个参数，然后整条时间线都要跟着动。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86035\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-argentina-evs",
+    "title": "中国电动车如何在一年内改写阿根廷车市",
+    "date": "2026-12-01",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 2,
+    "section": "社会",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "电动车",
+      "贸易"
+    ],
+    "summary": "阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。",
+    "body": "<p class=\"article-lead\">值得留意的是政策顺序：先放开额度，再让市场自己选。</p><h2>这篇在做什么</h2><p>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。</p><h2>关键结论</h2><ul><li>今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。</li><li>比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。</li><li>米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。</li><li>本地汽车业警告就业受冲击，而消费者用订单投票。</li></ul><h2>为什么值得看</h2><p>值得留意的是政策顺序：先放开额度，再让市场自己选。关税在这里不是产业政策工具，而是物价工具——代价落在谁的就业上，报道没有回避。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
     "slug": "w-2611-us-china-ai",
     "title": "中美 AI 竞赛的终局，可能不是谁赢",
     "date": "2026-11-30",
@@ -80,44 +308,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">AI 的解释不该只是「因为模型这么说」，而要是人能用上的理由。</p><h2>这篇在讲什么</h2><p>文章从「AI 从人类数据中学习」这个常见说法出发，反过来问：人类能不能从 AI 的推理过程中学到东西？记者走访了做可解释性研究的团队，他们的目标不是让模型更会说话，而是让模型的结论可被人类核查。</p><h2>关键信息</h2><ul><li>重点不在「模型说了什么」，而在「凭什么这样说」。</li><li>可解释性工具正在从研究演示走向可用的产品形态。</li><li>文章提醒：解释本身也要被评估，否则容易变成另一种包装。</li></ul><h2>为什么值得看</h2><p>它把「解释」当成工程问题而不是哲学问题，适合关心 AI 可信度、以及人和模型如何协作的人。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/\" target=\"_blank\" rel=\"noopener\">MIT Technology Review</a></li></ul><p class=\"paper-source\">来源：MIT Technology Review · 2026.11.30</p>"
   },
   {
-    "slug": "post-20261130-vh6k",
-    "title": "炼金术学术论文",
-    "date": "2026-11-30",
-    "series": "写作散文",
-    "tags": [
-      "炼金术",
-      "原创",
-      "设定",
-      "ai生成"
-    ],
-    "summary": "这个只是故事设定。",
-    "body": "<p class=\"article-lead\">这个只是故事设定。</p><p><strong>摘要：</strong> 炼金术长期被误读为&quot;失败的化学&quot;。本文以炼金术文献中干之路径（via sicca）与湿之路径（via humida）的传统分野为线索，梳理两条路径各自的技艺谱系与科学亲缘：干法以火与金属为核心，连接冶金、机械与物理学；湿法以水与药剂为核心，连接蒸馏、发酵与化学、生物学。在此基础上，本文论证：近代自然科学继承了炼金术的&quot;手&quot;——操作技艺，却未继承其&quot;心&quot;——转化的形而上学；炼金术的神秘学意义，即对转化本身的信仰、万物交感的宇宙观、操作者与物质之间的道德契约，恰恰构成它未被科学吸收、也未被科学消解的遗产。在魔法界与无魔法世界紧密相连、共享同一部思想史的前提下，这一遗产使炼金术成为两界之间最持久的对话通道。</p>\n<p><strong>关键词：</strong> 炼金术；干之路径；湿之路径；神秘学；转化</p>\n<h2>一、引言</h2>\n<p>炼金术在学术史上的位置是奇特的：它被嘲笑的时间，几乎与它被研究的时间一样长。18世纪的启蒙作家把它写作理性时代的反面教材；19世纪的神秘学复兴者则把它奉为被科学压抑的古老智慧。两种叙事针锋相对，却共享同一个前提——炼金术与科学是对立的。20世纪中期的严肃学术工作动摇了这一前提，但直到1990年代，以纽曼、普林西比为代表的科学史家才以系统证据表明：炼金术不是科学的敌人，而是科学的亲属<sup><a href=\"#fn-1\">[1]</a></sup>[2]^。</p>\n<p>然而，修正史学的成功也带来了新的遮蔽：当炼金术被证明&quot;其实很科学&quot;之后，它&quot;其实很神秘&quot;的一面反而失去了正当的讨论位置。本文试图把这一面放回中央。本文的基本判断是：炼金术的双重性不是需要消除的杂质，而是它的本质——它同时是一门实验技艺和一种灵性修行；而这一双重性最清晰的表达，就是文献中干之路径与湿之路径的分野。</p>\n<p>本文的考察按以下顺序展开：第二节回顾研究史，说明本文在其中的位置；第三节与第四节分别处理干法、湿法的技艺谱系及其与物理学、化学、生物学的亲缘；第五节论证两条路径共享的神秘学核心——转化的形而上学；第六节讨论炼金术在魔法界与无魔法世界之间的位置；第七节为结论。</p>\n<p>需要先行说明本文的设定前提：本文写作于一个魔法与无魔法并存且紧密相连的世界。两界共享同一部自然史与思想史，因此本文引用的全部文献——从《翠玉录》到牛顿手稿——在两界的图书馆中同样真实、同样可查证。本文的论证不依赖任何魔法实务，只依赖文献与史实。</p>\n<h2>二、研究回顾：从&quot;伪科学&quot;到&quot;他者科学&quot;</h2>\n<p>炼金术研究史的第一次转折发生在化学自身的制度化过程中。18世纪末，拉瓦锡以定量实验推翻燃素说<sup><a href=\"#fn-2\">[2]</a></sup>^，新化学需要一个&quot;失败的前身&quot;来确立自己的身份，炼金术被选中了：四元素、哲人石与点石成金的传说被捆在一起，成为&quot;化学之前的愚昧&quot;的象征。这一启蒙叙事的影响至今未绝。</p>\n<p>第二次转折来自19世纪的神秘学复兴。利维（Éliphas Lévis）及其后继者——如1888年成立的金色曙光——把炼金术重新解释为精神修行的象征语言，宣称炼金术士说的从来不是金属，而是灵魂。这一反叙事挽救了炼金术的文化地位，却以牺牲其物质实践为代价：炼金术的坩埚被解释掉了。</p>\n<p>第三次转折是20世纪中期的学术化。荣格在《心理学与炼金术》（1944）中把炼金术文献读作个体化过程的投射：炼金术士在物质中看见的，是从自身无意识中涌出的心灵内容<sup><a href=\"#fn-3\">[3]</a></sup>^。伊利亚德在《熔炉与坩埚》（1956）中则从宗教学角度提出&quot;救赎物质&quot;论：炼金术士相信自己的工作加速了自然对物质的完成，从而参与了宇宙的救赎<sup><a href=\"#fn-4\">[4]</a></sup>^。两人的解释路径不同，但共同把炼金术从&quot;伪科学&quot;的审判席上请了下来。同一时期，科学史界也开始系统整理炼金术文献：霍姆亚德1957年的《Alchemy》至今仍是标准参考书<sup><a href=\"#fn-5\">[5]</a></sup>^，舒特的《寻求哲人石》则提供了文化史视角的通览<sup><a href=\"#fn-6\">[6]</a></sup>^。神秘学研究同样开始建制化：哈内赫拉夫指出，&quot;西方神秘学&quot;作为独立研究领域的建立，本身就是对启蒙叙事的长期抵制<sup><a href=\"#fn-7\">[7]</a></sup>^。此外，耶茨1964年的《乔尔达诺·布鲁诺与赫尔墨斯传统》把赫尔墨斯主义重新放回科学革命的思想语境<sup><a href=\"#fn-8\">[8]</a></sup>^，斯蒂尔与辛格1928年的论文则奠定了《翠玉录》的文本学基础<sup><a href=\"#fn-9\">[9]</a></sup>^。</p>\n<p>第四次转折是1990年代以后的修正史学。纽曼的《Gehennical Fire》（1994）以斯塔基（George Starkey）的传记证明，17世纪最严肃的实验化学家同时也是最虔诚的炼金术士<sup><a href=\"#fn-10\">[10]</a></sup>^；纽曼与普林西比合著的《Alchemy Tried in the Fire》（2002）进一步论证，&quot;炼金术&quot;与&quot;化学&quot;在17世纪本是同一个词——chymistry——所指的同一门技艺<sup><a href=\"#fn-11\">[11]</a></sup>^。普林西比的通史著作《炼金术的秘密》（2013）为这一立场提供了普及版<sup><a href=\"#fn-12\">[12]</a></sup>^。</p>\n<p>本文受益于上述全部工作，但立场略有不同。修正史学致力于证明炼金术&quot;值得认真对待&quot;，本文则接受这一结论并向前追问：炼金术中最不能被科学吸收的部分——它的神秘学意义——究竟是什么？换言之，本文不是要&quot;洗白&quot;炼金术，而是要正面研究它。</p>\n<h2>三、干之路径：火、金属与物理学</h2>\n<h3>3.1 干法的界定与技艺谱系</h3>\n<p>干法（via sicca）以猛火、熔融、煅烧、升华与金属操作为核心。它的文献谱系可以上溯至希腊化时期：佐西摩斯的著作中已有对煅烧与合金的详细记载；13世纪托名格伯的拉丁文著作《完美大全》则是干法传统的集大成者，其中对煅烧、升华、灰吹与以硝酸分离金银的记载，与现代冶金教科书的高度一致早已被反复指出<sup><a href=\"#fn-13\">[13]</a></sup>[6]^。林登编纂的《炼金术读本》（2003）以原始文献证明了这一谱系的连续性<sup><a href=\"#fn-14\">[14]</a></sup>^。</p>\n<p>干法的核心工序可以概括为三类。其一是分解类：煅烧（calcination）与升华（sublimation），以强热使物质分解或直接气化。其二是提纯类：灰吹法（cupellation），将含杂质的金银与铅同置于骨灰皿中强热，铅氧化渗入灰皿，留下纯金属——这项技术沿用数千年，是冶金史上最悠久的定量操作之一。其三是合成类：熔合与合金化，以及后世所称的&quot;投射&quot;（projection）。干法的器物谱系同样古老：坩埚、风箱、熔炉，以及最富象征意味的阿塔诺恒温炉（athanor）——一种以稳定火候著称的塔式炉，文献中尊称其火为&quot;哲人之火&quot;。</p>\n<h3>3.2 干法与物理学的亲缘</h3>\n<p>干法与物理学的亲缘体现在三个层面。</p>\n<p>第一，物态操控。干法全程是固、液、气三相之间的转换：熔化、凝固、蒸发、升华。炼金术士未必有相变理论，但对相变条件的控制——温度、密闭、火候的稳定——积累了系统而可重复的实践经验。阿塔诺炉对恒温的追求，事实上是温度控制技术的早期形态。</p>\n<p>第二，封闭系统。蒸馏与升华要求容器密闭，赫尔墨斯式密封（hermetic seal）由此得名；&quot;密闭容器中的变化&quot;正是两个世纪后热力学以&quot;封闭系统&quot;概念处理的对象。从操作直觉到理论概念之间有漫长的距离，但方向是连续的。</p>\n<p>第三，奠基者的双重身份。波义耳以空气泵实验确立气体定律，其《怀疑的化学家》（1661）是对炼金术语言的一次实验主义清洗，然而波义耳毕生相信金属转化，其私人笔记中充满为制备&quot;哲人水银&quot;而设计的实验<sup><a href=\"#fn-15\">[15]</a></sup>牛顿的炼金术手稿约一百万词，与他的光学、力学笔记交错写就，多布斯的研究证明，牛顿关于微粒与&quot;活性原理&quot;的自然哲学构想与他的炼金术实验密不可分。换言之，近代物理学的两位奠基人都生活在干法传统的延长线上。</p>\n<p>尤为值得注意的是质量守恒定律的谱系。炼金术传统中流传着一条古老公理：&quot;无中不能生有&quot;（nihil ex nihilo fit）。炼金术士据此坚持：转化只能改变物质的形式与状态，不能凭空产生或消灭物质。拉瓦锡把这条公理放上天平，质量守恒遂成为近代化学的第一定律<sup><a href=\"#fn-16\">[16]</a></sup>^。启蒙叙事把拉瓦锡塑造成炼金术的终结者，但就这条定律而言，他是炼金术公理的定量完成者。</p>\n<h3>3.3 干法的神秘学内涵</h3>\n<p>干法的神秘学内涵集中在&quot;火&quot;的象征上。火是转化的执行者：矿石在火中&quot;死去&quot;，又在火中&quot;复活&quot;为贵金属。火是审判者：灰吹法把真金从杂质中&quot;审判&quot;出来——提纯即审判，这在宗教语言中几乎是同义反复。火还是净化的媒介：干法文献反复强调，被火带走的杂质与操作者身上需要被带走的德性杂质是同一件事。</p>\n<p>在行星—金属对应中，金对应太阳。因此干法的高潮——灰皿中现出纯金——被读作&quot;太阳的诞生&quot;：坩埚里升起的是天上的秩序。文献中干法以猛烈著称：它快，但危险，稍有失度便前功尽弃。这一技术特征被道德化了：走干法者须有铁的耐心与精确的手；火候即德性。技术风险与道德要求在此完全重合——这正是炼金术&quot;把伦理内置于方法论&quot;的典型例证。</p>\n<h2>四、湿之路径：水、药剂与化学和生物学</h2>\n<h3>4.1 湿法的界定与技艺谱系</h3>\n<p>湿法（via humida）以溶剂、浸渍、溶解、发酵与液体蒸馏为核心。其谱系的起点同样在希腊化时期：传说中犹太女人玛利亚发明的水浴加热法以她的名字存世（法语 bain-marie）<sup><a href=\"#fn-17\">[17]</a></sup>^。阿拉伯时期是湿法的系统化阶段：贾比尔名下的著作群详细记载了蒸馏、结晶与多种装置，&quot;蒸馏器&quot;（alembic）一词即出自阿拉伯语 al-anbīq<sup><a href=\"#fn-18\">[18]</a></sup>^。12世纪起，欧洲人用蒸馏技术分离出高浓度酒精，称为 aqua vitae——&quot;生命之水&quot;；矿物酸的制备与纯化同样依赖湿法工序<sup><a href=\"#fn-19\">[19]</a></sup>^。</p>\n<p>湿法的核心工序也可以概括为三类。其一是溶解类：溶解（solutio）与浸渍（maceratio），以溶剂打开物质。其二是转化类：消化（digestio）——在温和持久的温度下让反应缓慢进行，如胃之消化食物——与发酵（fermentatio），让有机物在腐败与新生之间转化。其三是分离类：蒸馏（distillatio）与凝结（coagulatio），先分后合，恰是 solve et coagula 的操作形式。</p>\n<h3>4.2 湿法与化学</h3>\n<p>湿法与化学的亲缘几乎是血缘关系：词源学给出了最简明的证词——化学（chemistry）与炼金术（alchemy）共享同一个阿拉伯语词根 al-kīmiyā<sup><a href=\"#fn-20\">[20]</a></sup>^。更深层的亲缘在操作层面：蒸馏、结晶、溶解、沉淀，这些近代化学的基本单元操作全部出自湿法实验室；纽曼与普林西比因此主张，17世纪根本没有&quot;化学&quot;与&quot;炼金术&quot;的界限，只有一门 chymistry<sup><a href=\"#fn-21\">[21]</a></sup>^。</p>\n<h3>4.3 湿法与生物学</h3>\n<p>湿法与生物学的亲缘经由医药炼金（iatrochemistry）建立，枢纽人物是帕拉塞尔苏斯（1493—1541）。他对医学的改造有三项与本文主题直接相关。第一，斯帕吉利亚（spagyria）：以&quot;分离—纯化—重组&quot;三步从天然药物中提取有效成分，使制药从药剂师的手艺转向实验室的工艺<sup><a href=\"#fn-22\">[22]</a></sup>^。第二，阿凯乌斯（archeus）：他提出生命体由内在的生命原理组织，疾病是这一原理的失衡——这是近代活力论（vitalism）的直接源头，而活力论与机械论之争至今仍在生命科学哲学中回响<sup><a href=\"#fn-23\">[23]</a></sup>^。第三，剂量原则：他在《七重防御》（1538）中写下&quot;一切物质皆毒，没有无毒的；唯剂量使之不成其为毒&quot;<sup><a href=\"#fn-24\">[24]</a></sup>^。这句话如今悬挂在毒理学的门口，但它原本是一个炼金术命题：毒与药不是两类物质，而是同一种物质在转化阶梯上的两个位置。</p>\n<p>帕拉塞尔苏斯的极端例子更能说明湿法的生物学执念。他在《论事物的本性》（约1537）中留下制造&quot;小人&quot;（homunculus）的配方：以人血入瓶，经长时间消化与温和加热而成<sup><a href=\"#fn-25\">[25]</a></sup>^。这个配方从未被证实可行，但它在思想史上的意义重大：它把发酵——湿法的核心工序——直接等同于生命的生成。同一执念在范·海尔蒙特那里获得了定量形式：他以柳树实验（盆栽柳树数年，只浇水，增重远多于土壤减少）论证水是物质之本，并创造了&quot;gas&quot;（气体）一词；其《医学的起源》（1648）是医化学传统的集大成之作<sup><a href=\"#fn-26\">[26]</a></sup>^。从发酵到生命，从生命到气体，湿法传统始终围绕&quot;生&quot;展开。</p>\n<h3>4.4 湿法的神秘学内涵</h3>\n<p>湿法的神秘学内涵集中在&quot;水&quot;的象征上。水是溶解与净化的执行者：物质先被&quot;杀死&quot;——溶解、腐烂——再以更纯的形态&quot;复活&quot;。在行星—金属对应中，银对应月亮，因此白化阶段属于湿法；湿法的终点是&quot;白色石头&quot;，月亮般的银白光泽。文献中湿法以温和著称：它慢，但稳，如同孕育。传统因此教导：走湿法者须有母亲的耐心——与干法&quot;铁的耐心&quot;恰成一对。</p>\n<p>湿法最深的象征是发酵：腐烂与新生一体两面，黑化即死亡，发酵即复活。湿法因此天然带有&quot;生命技艺&quot;的色彩——它不仅在制造药物，也在模拟生命，甚至试图在瓶中创造生命。帕拉塞尔苏斯的小人配方是这一象征的极端化，也是它的诚实暴露：湿法的野心从来不止于化学。</p>\n<h2>五、两种路径之上：转化的形而上学</h2>\n<h3>5.1 路径分野的相对性</h3>\n<p>必须先作一个限定：干湿之分是哲学风格的分野，而非严格的实践界线。历史上的从业者大多混合使用两法；文献中的&quot;干法&quot;&quot;湿法&quot;表述，更多标识的是对&quot;转化靠什么发生&quot;的不同回答——靠火，还是靠水。因此，两法的对立是辩证的：它们共享同一个目标（哲人石）、同一套阶段（四阶段）、同一句格言（solve et coagula），只是各自强调了转化的一个极。</p>\n<h3>5.2 四阶段与溶解—凝结</h3>\n<p>两条路径共享的语法，是黑化—白化—黄化—红化四阶段。黑化是死亡与腐烂，白化是洗涤与净化，黄化是黎明，红化是完成<sup><a href=\"#fn-27\">[27]</a></sup>[4]^。四阶段贯穿全程的节奏是 solve et coagula：溶解与凝结。先打开，再合拢；先杀死，再复活；先分析，再综合。值得注意的是，这套语法在两条路径中分配了不同的&quot;主角&quot;：干法把重心放在凝结（煅烧、熔合、结晶），湿法把重心放在溶解（浸渍、消化、发酵）。两法合看，恰好构成一个完整的呼吸：一呼一吸之间，转化发生。</p>\n<h3>5.3 贤者之石的双重性</h3>\n<p>大功的完成物是贤者之石（lapis philosophorum）。它的双重身份——金属转化剂与灵魂完满的象征——是炼金术神秘学的核心事实。荣格的贡献在于为这一双重性提供了心理学机制：炼金术士在物质中&quot;看见&quot;的过程，是从自身无意识中投射出的个体化过程；石头的诞生与自性（Self）的整合互为镜像<sup><a href=\"#fn-28\">[28]</a></sup>^。荣格的解释是否穷尽了历史事实，可以争论；但它的确解释了双重性为什么如此顽固——因为投射的双方（物质与心灵）本就是同一过程的两面。伊利亚德则从宗教学角度补充：炼金术士相信自己参与了宇宙的完成，物质在坩埚中被&quot;救赎&quot;，正如灵魂在修行中被救赎；对炼金术士而言，这是同一个事件<sup><a href=\"#fn-29\">[29]</a></sup>^。</p>\n<h3>5.4 转化的三个层次</h3>\n<p>综合以上，转化的概念在炼金术中有三个层次，且三者同构。第一层是物质转化：贱金属化为贵金属，矿石化为纯金。第二层是生命转化：药物化去疾病——治愈是小型转化，药剂师是小型炼金术士。第三层是灵魂转化：操作者在工作中净化自身——大功完成之日，操作者与石头同样&quot;完成&quot;。三个层次的同构，是大宇宙—小宇宙原理的必然推论：如其上，如其下<sup><a href=\"#fn-30\">[30]</a></sup>^。这正是炼金术神秘学意义的完整结构：它不是一个关于金属的迷信，而是一套关于&quot;转化&quot;的形而上学，物质、生命与灵魂在其中占据对应位置。这一结构与中国的金丹术传统形成有意义的对照：外丹与内丹之分，同样是同一套操作在物质与灵魂两个层面上的两种读法<sup><a href=\"#fn-31\">[31]</a></sup>^，葛洪《抱朴子内篇》对丹房、器具与药金技艺的系统记载可为佐证<sup><a href=\"#fn-32\">[32]</a></sup>^。</p>\n<h2>六、两界之间：炼金术在魔法世界中的位置</h2>\n<h3>6.1 共享文献与两界承认</h3>\n<p>本文的设定前提在此获得实质内容。炼金术是魔法界与无魔法世界共享文献最多的学科：《翠玉录》的抄本、帕拉塞尔苏斯的著作、牛顿的手稿<sup><a href=\"#fn-33\">[33]</a></sup>^，在两界的图书馆里同样真实。无魔法世界的学者研究它们以理解科学史；魔法界的学者研究它们以理解技艺。同一批文献、两种读法——这不是巧合，而是炼金术天性的结果：它研究的是转化本身，而转化是两界共同面对的事实。</p>\n<h3>6.2 炼金术与魔法的关系</h3>\n<p>在魔法谱系中，炼金术的位置是明确的。阿格里帕《神秘哲学三书》（1533）把魔法分为三层：自然魔法（元素世界）、天体魔法（星辰世界）、仪式魔法（理智世界）<sup><a href=\"#fn-34\">[34]</a></sup>^。炼金术自居于第一层：它是最接近自然的魔法，是魔法技艺中对自然最少暴力的一支。中世纪的魔法手册传统——如阿拉伯著作《贤者的目标》（Picatrix，拉丁译本1256年）——同样把炼金术安置在&quot;以自然手段影响自然&quot;的层次<sup><a href=\"#fn-35\">[35]</a></sup>^。这解释了炼金术在魔女审判年代的谨慎处境：炼金术士很少被当作巫师起诉，因为他们从不宣称支配灵体，只宣称理解物质。</p>\n<p>在魔法实践中，炼金术承担&quot;物质基础&quot;的角色：魔药需要湿法的制剂工艺，魔导器具需要干法的金属基底，仪式需要物质象征的精确对应——行星金属、四元素、颜色序列。炼金术不承诺奇迹，只承诺转化：把一种东西，经火或水，变成另一种东西。就此而言，它是魔法技艺中最诚实的成员。</p>\n<h3>6.3 &quot;如何&quot;与&quot;为何&quot;</h3>\n<p>最后一个问题需要在两界的视野中提出。无魔法世界的科学已经接管了&quot;如何&quot;：反应如何发生，物质如何变化，生命如何运作。那么，&quot;为何&quot;还剩什么——转化意味着什么？操作者是谁？对自然而言，这算什么？本文的回答是：这些问题的存活空间，恰好是魔法界存在的理由之一。科学解释机制，魔法处理意义；而炼金术，是两者之间最古老的翻译者。它的神秘学意义没有被科学消解，因为在科学的世界图景里，这些问题从未被回答——只是不再被提出。</p>\n<h2>七、结论</h2>\n<p>本文的论证可以归结为三点。</p>\n<p>第一，干湿二路径的划分不是修辞，而是两条真实的技艺谱系：干法连接冶金、机械与物理学，湿法连接蒸馏、发酵与化学、生物学。三大科学继承了炼金术的手、尺与生。</p>\n<p>第二，三大科学没有继承炼金术的核心关切。转化的形而上学——对转化本身的信仰、万物交感的宇宙观、操作者与物质之间的道德契约——始终留在炼金术内部。这是炼金术在科学胜利之后没有消失的原因：它的问题没有被科学回答，只是被科学放弃了。</p>\n<p>第三，在一个魔法与无魔法两界紧密相连的世界里，这一未被继承的遗产构成了炼金术的两界身份：它是魔法中最接近科学的技艺，也是科学史中最接近魔法的章节；它是两界之间最持久的对话通道。</p>\n<p>炼金术从未许诺点石成金。它许诺的是理解转化——并让自己配得上参与其中。</p>\n<h2>参考文献</h2>\n<p>[1] NEWMAN W R. Gehennical Fire: The Lives of George Starkey, an American Alchemist in the Scientific Revolution[M]. Cambridge, MA: Harvard University Press, 1994.</p>\n<p>[2] NEWMAN W R, PRINCIPE L M. Alchemy Tried in the Fire: Starkey, Boyle, and the Fate of Helmontian Chymistry[M]. Chicago: University of Chicago Press, 2002.</p>\n<p>[3] LAVOISIER A L. Traité élémentaire de chimie[Z]. Paris, 1789.</p>\n<p>[4] 荣格. 心理学与炼金术[M]. 杨韶刚, 译. 南京: 译林出版社, 2020.</p>\n<p>[5] 伊利亚德. 熔炉与坩埚: 炼金术的起源和结构[M]. 王伟, 译. 西安: 陕西师范大学出版总社, 2019.</p>\n<p>[6] HOLMYARD E J. Alchemy[M]. Harmondsworth: Penguin Books, 1957.</p>\n<p>[7] 舒特. 寻求哲人石: 炼金术文化史[M]. 李文潮, 萧培生, 译. 上海: 上海科技教育出版社, 2006.</p>\n<p>[8] 哈内赫拉夫. 西方神秘学指津[M]. 张卜天, 译. 北京: 商务印书馆, 2018.</p>\n<p>[9] YATES F A. Giordano Bruno and the Hermetic Tradition[M]. London: Routledge and Kegan Paul, 1964.</p>\n<p>[10] STEELE R, SINGER D W. The Emerald Table[J]. Proceedings of the Royal Society of Medicine, 1928, 21(3): 485-501.</p>\n<p>[11] 普林西比. 炼金术的秘密[M]. 张卜天, 译. 北京: 商务印书馆, 2018.</p>\n<p>[12] GEBER. Summa perfectionis magisterii[Z]. 13世纪.</p>\n<p>[13] LINDEN S J. The Alchemy Reader: From Hermes Trismegistus to Isaac Newton[M]. Cambridge: Cambridge University Press, 2003.</p>\n<p>[14] BOYLE R. The Sceptical Chymist[Z]. London, 1661.</p>\n<p>[15] DOBBS B J T. The Janus Faces of Genius: The Role of Alchemy in Newton's Thought[M]. Cambridge: Cambridge University Press, 1991.</p>\n<p>[16] READ J. Prelude to Chemistry: An Outline of Alchemy[M]. London: G. Bell and Sons, 1936.</p>\n<p>[17] PAGEL W. Paracelsus: An Introduction to Philosophical Medicine in the Era of the Renaissance[M]. 2nd ed. Basel: Karger, 1982.</p>\n<p>[18] PARACELSUS. Septem Defensiones[Z]. Basel, 1538.</p>\n<p>[19] PARACELSUS. De natura rerum[Z]. 约1537年.</p>\n<p>[20] VAN HELMONT J B. Ortus medicinae[Z]. Amsterdam, 1648.</p>\n<p>[21] 佚名. 翠玉录[Z]. 约公元6—8世纪.</p>\n<p>[22] 蒙绍荣, 张兴强. 历史上的炼丹术[M]. 上海: 上海科技教育出版社, 1995.</p>\n<p>[23] 葛洪. 抱朴子内篇校释[M]. 王明, 校释. 北京: 中华书局, 1985.</p>\n<p>[24] AGRIPPA H C. De occulta philosophia libri tres[Z]. Coloniae, 1533.</p>\n<p>[25] PINGREE D. Picatrix: The Latin Version of the Ghāyat al-Ḥakīm[M]. London: The Warburg Institute, 1986.</p>\n<hr />\n<ol>\n<li>1<a href=\"#fnref-1\">↩︎</a></li>\n<li>3<a href=\"#fnref-2\">↩︎</a></li>\n<li>4<a href=\"#fnref-3\">↩︎</a></li>\n<li>5<a href=\"#fnref-4\">↩︎</a></li>\n<li>6<a href=\"#fnref-5\">↩︎</a></li>\n<li>7<a href=\"#fnref-6\">↩︎</a></li>\n<li>8<a href=\"#fnref-7\">↩︎</a></li>\n<li>9<a href=\"#fnref-8\">↩︎</a></li>\n<li>10<a href=\"#fnref-9\">↩︎</a></li>\n<li>1<a href=\"#fnref-10\">↩︎</a></li>\n<li>2<a href=\"#fnref-11\">↩︎</a></li>\n<li>11<a href=\"#fnref-12\">↩︎</a></li>\n<li>12<a href=\"#fnref-13\">↩︎</a></li>\n<li>13<a href=\"#fnref-14\">↩︎</a></li>\n<li>14<a href=\"#fnref-15\">↩︎</a></li>\n<li>3<a href=\"#fnref-16\">↩︎</a></li>\n<li>6<a href=\"#fnref-17\">↩︎</a></li>\n<li>6<a href=\"#fnref-18\">↩︎</a></li>\n<li>16<a href=\"#fnref-19\">↩︎</a></li>\n<li>6<a href=\"#fnref-20\">↩︎</a></li>\n<li>2<a href=\"#fnref-21\">↩︎</a></li>\n<li>17<a href=\"#fnref-22\">↩︎</a></li>\n<li>17<a href=\"#fnref-23\">↩︎</a></li>\n<li>18<a href=\"#fnref-24\">↩︎</a></li>\n<li>19<a href=\"#fnref-25\">↩︎</a></li>\n<li>20<a href=\"#fnref-26\">↩︎</a></li>\n<li>7<a href=\"#fnref-27\">↩︎</a></li>\n<li>4<a href=\"#fnref-28\">↩︎</a></li>\n<li>5<a href=\"#fnref-29\">↩︎</a></li>\n<li>21<a href=\"#fnref-30\">↩︎</a></li>\n<li>22<a href=\"#fnref-31\">↩︎</a></li>\n<li>23<a href=\"#fnref-32\">↩︎</a></li>\n<li>21<a href=\"#fnref-33\">↩︎</a></li>\n<li>24<a href=\"#fnref-34\">↩︎</a></li>\n<li>25<a href=\"#fnref-35\">↩︎</a></li>\n</ol>\n",
-    "hideHome": true,
-    "archive": false
-  },
-  {
-    "slug": "post-20261130-fxbu",
-    "title": "花名册",
-    "date": "2026-11-30",
-    "series": "",
-    "tags": [],
-    "summary": "",
-    "body": "<p>Iamus 伊阿摩斯 紫罗兰<br />\nHyacinthus 海辛瑟斯 风信子<br />\nIanthis 伊安忒 蓝色紫罗兰<br />\nCrimnon 克里姆农 金盏花<br />\nAdonis 阿多尼斯 银莲花/风信子<br />\nAnemone 阿尼莫尼 银莲花<br />\nCrocus 克罗库斯 番红花<br />\nNardus 纳德斯 薰衣草<br />\nIris 伊里斯 鸢尾花<br />\nMekon 莫孔 虞美人<br />\nClytie 克吕提厄 向日葵<br />\nLycoris 莱柯里斯 曼珠沙华<br />\nNarcissus 纳西瑟斯 水仙花<br />\nPoppy 罂粟<br />\nLotus 睡莲<br />\nNymph 宁芙 睡莲<br />\nViolet 紫罗兰<br />\nMentha 密斯 薄荷<br />\nDaphne 达芙妮 月桂<br />\nPaeon 派翁 芍药<br />\nChiron 喀戎 矢车菊<br />\nMyrrha 密耳拉 没药树<br />\nCyparissus 库帕里索斯 柏树<br />\nVenus 维纳斯 雏菊<br />\nCaltha 卡尔塔 万寿菊</p>\n"
-  },
-  {
-    "slug": "post-20261130-exjn",
-    "title": "之前的接龙写作内容",
-    "date": "2026-11-30",
-    "series": "写作散文",
-    "tags": [
-      "随笔",
-      "写作接龙",
-      "短打"
-    ],
-    "summary": "",
-    "body": "<p>年约四十岁的叶卡捷琳娜·德米特里耶芙娜·沃尔科娃即将迎来她此生最“英雄”的时刻，在过去十个月里她无时无刻不期盼着今天。产房内，她从推车上被搬到产床，正庄严地迎接灵魂飞升。彼时，生育总是件令女性感到恐惧的事情。但不同于待产室普遍的悲伤和慌乱，她的神情严肃，僵直得如同刚吞下一只巨型老鼠的蛇，无人不惊恐于她形如枯槁的身躯与其硕大肚腩，难以相信这是一个即将临盆的活人。</p>\n<p>叶卡捷琳娜和她的丈夫在四十年代时还是令人艳羡的恩爱夫妻。婚后，她最大的愿望，便是尽快生下一个儿子，以应苏联政府所鼓励的生育精神。但偏偏她要经历生育上的不幸。十九年间她从未怀孕，像她这样的女人到1960年就会遭受无数歧视。丈夫去年因结核逝世后，她的生活状况便愈发糟糕。在社会气氛逐渐弥漫着对生育的怀疑氛围之时，叶卡捷琳娜仍旧相信执念，不接受自己的人生没有一个孩子。</p>\n<p>她半坐在产床，双腿都架在支架上，背后撑起，正前方的灯直直照在她双腿之间。现在，每个人都神色凝重。叶卡捷琳娜被告知要时刻睁着眼，否则之后她会越发剧痛，因此，哪怕她困意浓重，眼睛发酸，也一眨不眨地盯着墙壁。</p>\n<p>她先感觉自己会阴处有一丝冰凉，接着，助产士坐到她两腿间，一只手托着她的会阴，另一只手压着正下降的胎头，喊“用力！”，她一下用力过度，又被命令“别用力了，张嘴呼吸！”。</p>\n<p>之前听别的女人聊到生产多么令人恐惧多么疼痛时，她一脸不屑，现在她也很快恐惧地感受到下处撕裂的痛苦。干哑的嗓子发不出尖叫，因而疼痛得像是被撕开。她很快便失了神智。生产的欲念超越自我后，彻底占据躯体，医生、助产士、护士与卫生员惊忙中升起了彻骨寒意，没过几秒就冷静了下来。这事屡见不鲜。</p>\n<p>有一种医学现象被称为“死后分娩”，相当罕见，但最近出现的频率愈来愈高了。他们刚默认产床上已经一尸两命，但很快就发现并非如此。这种情况几近奇迹，场面更加紧迫。叶卡捷琳娜或许献祭了她最后全部的力量，让自己的儿子出生，若是此时此刻有记者在场，毫无意外又会是一篇“英雄母亲”的经典文章，足以洗刷过去所有叶卡捷琳娜所受的谣言和侮辱。分娩不知多久，他们努力把叶卡捷琳娜的头转向一边，最后，鲜活的男孩终于滑了出来。他们身心俱疲，庆幸自己听到了男孩哇哇大哭。护士走了出去，叫人来处理叶卡捷琳娜的尸体。</p>\n<p>《苏维埃妇女》     1960年3月8日                            记者顾云舟##### 从母亲尸体里出生的男婴？于今年的1月13日发生了一件令人伤痛的事情。一位名叫叶卡捷琳娜的孕妇于乌斯宾卡第三产院死于分娩，但她的儿子竟然奇迹般地存活了下来。这个幸运的男孩现已被送往乳婴之家抚养。而这位伟大的女士，名为叶卡捷琳娜·德米特里耶芙娜·沃尔科娃，逝世后被苏维埃政府追授了“英雄母亲”荣誉。</p>\n<p>……</p>\n<hr />\n<p>[1]参考资料：<a href=\"https://www.reddit.com/r/AskHistorians/comments/190b5ok/how_did_the_disproportionately_high_number_of/?tl=zh-hans\">https://www.reddit.com/r/AskHistorians/comments/190b5ok/how_did_the_disproportionately_high_number_of/?tl=zh-hans</a></p>\n<p>[2]乌斯宾卡第三产院、《苏维埃妇女》为虚构名</p>\n"
-  },
-  {
     "slug": "c-2611-natural-forest",
     "title": "20 年间，全球天然林净减少 1.77 亿公顷",
     "date": "2026-11-30",
@@ -196,6 +386,44 @@ window.GOBI_POSTS = [
     ],
     "summary": "少数派作者王树义写的工作流：笔记软件里堆了几年的卡片，真正的价值不在存档，而在被调用。文章示范用 AI 卡片工作台把旧笔记检索、重组、再生成，让「收藏」变成「产出」。",
     "body": "<p class=\"article-lead\">笔记的问题从来不是存不下，而是想不起来。</p><h2>这篇在讲什么</h2><p>一篇实操型长文，讲如何用 AI 把已有卡片笔记重新组织成可用的写作与研究素材。</p><h2>关键信息</h2><ul><li>核心思路：把笔记从「档案」变成「可查询的上下文」。</li><li>作者给了完整的工具链与提示词流程。</li><li>适合已经有卡片积累、但很少回看的人。</li></ul><h2>为什么值得看</h2><p>它把「AI 辅助写作」落到具体操作，而不是停留在概念。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/119669\" target=\"_blank\" rel=\"noopener\">少数派</a></li></ul><p class=\"paper-source\">来源：少数派 · 王树义</p>"
+  },
+  {
+    "slug": "post-20261130-vh6k",
+    "title": "炼金术学术论文",
+    "date": "2026-11-30",
+    "series": "写作散文",
+    "tags": [
+      "炼金术",
+      "原创",
+      "设定",
+      "ai生成"
+    ],
+    "summary": "这个只是故事设定。",
+    "body": "<p class=\"article-lead\">这个只是故事设定。</p><p><strong>摘要：</strong> 炼金术长期被误读为&quot;失败的化学&quot;。本文以炼金术文献中干之路径（via sicca）与湿之路径（via humida）的传统分野为线索，梳理两条路径各自的技艺谱系与科学亲缘：干法以火与金属为核心，连接冶金、机械与物理学；湿法以水与药剂为核心，连接蒸馏、发酵与化学、生物学。在此基础上，本文论证：近代自然科学继承了炼金术的&quot;手&quot;——操作技艺，却未继承其&quot;心&quot;——转化的形而上学；炼金术的神秘学意义，即对转化本身的信仰、万物交感的宇宙观、操作者与物质之间的道德契约，恰恰构成它未被科学吸收、也未被科学消解的遗产。在魔法界与无魔法世界紧密相连、共享同一部思想史的前提下，这一遗产使炼金术成为两界之间最持久的对话通道。</p>\n<p><strong>关键词：</strong> 炼金术；干之路径；湿之路径；神秘学；转化</p>\n<h2>一、引言</h2>\n<p>炼金术在学术史上的位置是奇特的：它被嘲笑的时间，几乎与它被研究的时间一样长。18世纪的启蒙作家把它写作理性时代的反面教材；19世纪的神秘学复兴者则把它奉为被科学压抑的古老智慧。两种叙事针锋相对，却共享同一个前提——炼金术与科学是对立的。20世纪中期的严肃学术工作动摇了这一前提，但直到1990年代，以纽曼、普林西比为代表的科学史家才以系统证据表明：炼金术不是科学的敌人，而是科学的亲属<sup><a href=\"#fn-1\">[1]</a></sup>[2]^。</p>\n<p>然而，修正史学的成功也带来了新的遮蔽：当炼金术被证明&quot;其实很科学&quot;之后，它&quot;其实很神秘&quot;的一面反而失去了正当的讨论位置。本文试图把这一面放回中央。本文的基本判断是：炼金术的双重性不是需要消除的杂质，而是它的本质——它同时是一门实验技艺和一种灵性修行；而这一双重性最清晰的表达，就是文献中干之路径与湿之路径的分野。</p>\n<p>本文的考察按以下顺序展开：第二节回顾研究史，说明本文在其中的位置；第三节与第四节分别处理干法、湿法的技艺谱系及其与物理学、化学、生物学的亲缘；第五节论证两条路径共享的神秘学核心——转化的形而上学；第六节讨论炼金术在魔法界与无魔法世界之间的位置；第七节为结论。</p>\n<p>需要先行说明本文的设定前提：本文写作于一个魔法与无魔法并存且紧密相连的世界。两界共享同一部自然史与思想史，因此本文引用的全部文献——从《翠玉录》到牛顿手稿——在两界的图书馆中同样真实、同样可查证。本文的论证不依赖任何魔法实务，只依赖文献与史实。</p>\n<h2>二、研究回顾：从&quot;伪科学&quot;到&quot;他者科学&quot;</h2>\n<p>炼金术研究史的第一次转折发生在化学自身的制度化过程中。18世纪末，拉瓦锡以定量实验推翻燃素说<sup><a href=\"#fn-2\">[2]</a></sup>^，新化学需要一个&quot;失败的前身&quot;来确立自己的身份，炼金术被选中了：四元素、哲人石与点石成金的传说被捆在一起，成为&quot;化学之前的愚昧&quot;的象征。这一启蒙叙事的影响至今未绝。</p>\n<p>第二次转折来自19世纪的神秘学复兴。利维（Éliphas Lévis）及其后继者——如1888年成立的金色曙光——把炼金术重新解释为精神修行的象征语言，宣称炼金术士说的从来不是金属，而是灵魂。这一反叙事挽救了炼金术的文化地位，却以牺牲其物质实践为代价：炼金术的坩埚被解释掉了。</p>\n<p>第三次转折是20世纪中期的学术化。荣格在《心理学与炼金术》（1944）中把炼金术文献读作个体化过程的投射：炼金术士在物质中看见的，是从自身无意识中涌出的心灵内容<sup><a href=\"#fn-3\">[3]</a></sup>^。伊利亚德在《熔炉与坩埚》（1956）中则从宗教学角度提出&quot;救赎物质&quot;论：炼金术士相信自己的工作加速了自然对物质的完成，从而参与了宇宙的救赎<sup><a href=\"#fn-4\">[4]</a></sup>^。两人的解释路径不同，但共同把炼金术从&quot;伪科学&quot;的审判席上请了下来。同一时期，科学史界也开始系统整理炼金术文献：霍姆亚德1957年的《Alchemy》至今仍是标准参考书<sup><a href=\"#fn-5\">[5]</a></sup>^，舒特的《寻求哲人石》则提供了文化史视角的通览<sup><a href=\"#fn-6\">[6]</a></sup>^。神秘学研究同样开始建制化：哈内赫拉夫指出，&quot;西方神秘学&quot;作为独立研究领域的建立，本身就是对启蒙叙事的长期抵制<sup><a href=\"#fn-7\">[7]</a></sup>^。此外，耶茨1964年的《乔尔达诺·布鲁诺与赫尔墨斯传统》把赫尔墨斯主义重新放回科学革命的思想语境<sup><a href=\"#fn-8\">[8]</a></sup>^，斯蒂尔与辛格1928年的论文则奠定了《翠玉录》的文本学基础<sup><a href=\"#fn-9\">[9]</a></sup>^。</p>\n<p>第四次转折是1990年代以后的修正史学。纽曼的《Gehennical Fire》（1994）以斯塔基（George Starkey）的传记证明，17世纪最严肃的实验化学家同时也是最虔诚的炼金术士<sup><a href=\"#fn-10\">[10]</a></sup>^；纽曼与普林西比合著的《Alchemy Tried in the Fire》（2002）进一步论证，&quot;炼金术&quot;与&quot;化学&quot;在17世纪本是同一个词——chymistry——所指的同一门技艺<sup><a href=\"#fn-11\">[11]</a></sup>^。普林西比的通史著作《炼金术的秘密》（2013）为这一立场提供了普及版<sup><a href=\"#fn-12\">[12]</a></sup>^。</p>\n<p>本文受益于上述全部工作，但立场略有不同。修正史学致力于证明炼金术&quot;值得认真对待&quot;，本文则接受这一结论并向前追问：炼金术中最不能被科学吸收的部分——它的神秘学意义——究竟是什么？换言之，本文不是要&quot;洗白&quot;炼金术，而是要正面研究它。</p>\n<h2>三、干之路径：火、金属与物理学</h2>\n<h3>3.1 干法的界定与技艺谱系</h3>\n<p>干法（via sicca）以猛火、熔融、煅烧、升华与金属操作为核心。它的文献谱系可以上溯至希腊化时期：佐西摩斯的著作中已有对煅烧与合金的详细记载；13世纪托名格伯的拉丁文著作《完美大全》则是干法传统的集大成者，其中对煅烧、升华、灰吹与以硝酸分离金银的记载，与现代冶金教科书的高度一致早已被反复指出<sup><a href=\"#fn-13\">[13]</a></sup>[6]^。林登编纂的《炼金术读本》（2003）以原始文献证明了这一谱系的连续性<sup><a href=\"#fn-14\">[14]</a></sup>^。</p>\n<p>干法的核心工序可以概括为三类。其一是分解类：煅烧（calcination）与升华（sublimation），以强热使物质分解或直接气化。其二是提纯类：灰吹法（cupellation），将含杂质的金银与铅同置于骨灰皿中强热，铅氧化渗入灰皿，留下纯金属——这项技术沿用数千年，是冶金史上最悠久的定量操作之一。其三是合成类：熔合与合金化，以及后世所称的&quot;投射&quot;（projection）。干法的器物谱系同样古老：坩埚、风箱、熔炉，以及最富象征意味的阿塔诺恒温炉（athanor）——一种以稳定火候著称的塔式炉，文献中尊称其火为&quot;哲人之火&quot;。</p>\n<h3>3.2 干法与物理学的亲缘</h3>\n<p>干法与物理学的亲缘体现在三个层面。</p>\n<p>第一，物态操控。干法全程是固、液、气三相之间的转换：熔化、凝固、蒸发、升华。炼金术士未必有相变理论，但对相变条件的控制——温度、密闭、火候的稳定——积累了系统而可重复的实践经验。阿塔诺炉对恒温的追求，事实上是温度控制技术的早期形态。</p>\n<p>第二，封闭系统。蒸馏与升华要求容器密闭，赫尔墨斯式密封（hermetic seal）由此得名；&quot;密闭容器中的变化&quot;正是两个世纪后热力学以&quot;封闭系统&quot;概念处理的对象。从操作直觉到理论概念之间有漫长的距离，但方向是连续的。</p>\n<p>第三，奠基者的双重身份。波义耳以空气泵实验确立气体定律，其《怀疑的化学家》（1661）是对炼金术语言的一次实验主义清洗，然而波义耳毕生相信金属转化，其私人笔记中充满为制备&quot;哲人水银&quot;而设计的实验<sup><a href=\"#fn-15\">[15]</a></sup>牛顿的炼金术手稿约一百万词，与他的光学、力学笔记交错写就，多布斯的研究证明，牛顿关于微粒与&quot;活性原理&quot;的自然哲学构想与他的炼金术实验密不可分。换言之，近代物理学的两位奠基人都生活在干法传统的延长线上。</p>\n<p>尤为值得注意的是质量守恒定律的谱系。炼金术传统中流传着一条古老公理：&quot;无中不能生有&quot;（nihil ex nihilo fit）。炼金术士据此坚持：转化只能改变物质的形式与状态，不能凭空产生或消灭物质。拉瓦锡把这条公理放上天平，质量守恒遂成为近代化学的第一定律<sup><a href=\"#fn-16\">[16]</a></sup>^。启蒙叙事把拉瓦锡塑造成炼金术的终结者，但就这条定律而言，他是炼金术公理的定量完成者。</p>\n<h3>3.3 干法的神秘学内涵</h3>\n<p>干法的神秘学内涵集中在&quot;火&quot;的象征上。火是转化的执行者：矿石在火中&quot;死去&quot;，又在火中&quot;复活&quot;为贵金属。火是审判者：灰吹法把真金从杂质中&quot;审判&quot;出来——提纯即审判，这在宗教语言中几乎是同义反复。火还是净化的媒介：干法文献反复强调，被火带走的杂质与操作者身上需要被带走的德性杂质是同一件事。</p>\n<p>在行星—金属对应中，金对应太阳。因此干法的高潮——灰皿中现出纯金——被读作&quot;太阳的诞生&quot;：坩埚里升起的是天上的秩序。文献中干法以猛烈著称：它快，但危险，稍有失度便前功尽弃。这一技术特征被道德化了：走干法者须有铁的耐心与精确的手；火候即德性。技术风险与道德要求在此完全重合——这正是炼金术&quot;把伦理内置于方法论&quot;的典型例证。</p>\n<h2>四、湿之路径：水、药剂与化学和生物学</h2>\n<h3>4.1 湿法的界定与技艺谱系</h3>\n<p>湿法（via humida）以溶剂、浸渍、溶解、发酵与液体蒸馏为核心。其谱系的起点同样在希腊化时期：传说中犹太女人玛利亚发明的水浴加热法以她的名字存世（法语 bain-marie）<sup><a href=\"#fn-17\">[17]</a></sup>^。阿拉伯时期是湿法的系统化阶段：贾比尔名下的著作群详细记载了蒸馏、结晶与多种装置，&quot;蒸馏器&quot;（alembic）一词即出自阿拉伯语 al-anbīq<sup><a href=\"#fn-18\">[18]</a></sup>^。12世纪起，欧洲人用蒸馏技术分离出高浓度酒精，称为 aqua vitae——&quot;生命之水&quot;；矿物酸的制备与纯化同样依赖湿法工序<sup><a href=\"#fn-19\">[19]</a></sup>^。</p>\n<p>湿法的核心工序也可以概括为三类。其一是溶解类：溶解（solutio）与浸渍（maceratio），以溶剂打开物质。其二是转化类：消化（digestio）——在温和持久的温度下让反应缓慢进行，如胃之消化食物——与发酵（fermentatio），让有机物在腐败与新生之间转化。其三是分离类：蒸馏（distillatio）与凝结（coagulatio），先分后合，恰是 solve et coagula 的操作形式。</p>\n<h3>4.2 湿法与化学</h3>\n<p>湿法与化学的亲缘几乎是血缘关系：词源学给出了最简明的证词——化学（chemistry）与炼金术（alchemy）共享同一个阿拉伯语词根 al-kīmiyā<sup><a href=\"#fn-20\">[20]</a></sup>^。更深层的亲缘在操作层面：蒸馏、结晶、溶解、沉淀，这些近代化学的基本单元操作全部出自湿法实验室；纽曼与普林西比因此主张，17世纪根本没有&quot;化学&quot;与&quot;炼金术&quot;的界限，只有一门 chymistry<sup><a href=\"#fn-21\">[21]</a></sup>^。</p>\n<h3>4.3 湿法与生物学</h3>\n<p>湿法与生物学的亲缘经由医药炼金（iatrochemistry）建立，枢纽人物是帕拉塞尔苏斯（1493—1541）。他对医学的改造有三项与本文主题直接相关。第一，斯帕吉利亚（spagyria）：以&quot;分离—纯化—重组&quot;三步从天然药物中提取有效成分，使制药从药剂师的手艺转向实验室的工艺<sup><a href=\"#fn-22\">[22]</a></sup>^。第二，阿凯乌斯（archeus）：他提出生命体由内在的生命原理组织，疾病是这一原理的失衡——这是近代活力论（vitalism）的直接源头，而活力论与机械论之争至今仍在生命科学哲学中回响<sup><a href=\"#fn-23\">[23]</a></sup>^。第三，剂量原则：他在《七重防御》（1538）中写下&quot;一切物质皆毒，没有无毒的；唯剂量使之不成其为毒&quot;<sup><a href=\"#fn-24\">[24]</a></sup>^。这句话如今悬挂在毒理学的门口，但它原本是一个炼金术命题：毒与药不是两类物质，而是同一种物质在转化阶梯上的两个位置。</p>\n<p>帕拉塞尔苏斯的极端例子更能说明湿法的生物学执念。他在《论事物的本性》（约1537）中留下制造&quot;小人&quot;（homunculus）的配方：以人血入瓶，经长时间消化与温和加热而成<sup><a href=\"#fn-25\">[25]</a></sup>^。这个配方从未被证实可行，但它在思想史上的意义重大：它把发酵——湿法的核心工序——直接等同于生命的生成。同一执念在范·海尔蒙特那里获得了定量形式：他以柳树实验（盆栽柳树数年，只浇水，增重远多于土壤减少）论证水是物质之本，并创造了&quot;gas&quot;（气体）一词；其《医学的起源》（1648）是医化学传统的集大成之作<sup><a href=\"#fn-26\">[26]</a></sup>^。从发酵到生命，从生命到气体，湿法传统始终围绕&quot;生&quot;展开。</p>\n<h3>4.4 湿法的神秘学内涵</h3>\n<p>湿法的神秘学内涵集中在&quot;水&quot;的象征上。水是溶解与净化的执行者：物质先被&quot;杀死&quot;——溶解、腐烂——再以更纯的形态&quot;复活&quot;。在行星—金属对应中，银对应月亮，因此白化阶段属于湿法；湿法的终点是&quot;白色石头&quot;，月亮般的银白光泽。文献中湿法以温和著称：它慢，但稳，如同孕育。传统因此教导：走湿法者须有母亲的耐心——与干法&quot;铁的耐心&quot;恰成一对。</p>\n<p>湿法最深的象征是发酵：腐烂与新生一体两面，黑化即死亡，发酵即复活。湿法因此天然带有&quot;生命技艺&quot;的色彩——它不仅在制造药物，也在模拟生命，甚至试图在瓶中创造生命。帕拉塞尔苏斯的小人配方是这一象征的极端化，也是它的诚实暴露：湿法的野心从来不止于化学。</p>\n<h2>五、两种路径之上：转化的形而上学</h2>\n<h3>5.1 路径分野的相对性</h3>\n<p>必须先作一个限定：干湿之分是哲学风格的分野，而非严格的实践界线。历史上的从业者大多混合使用两法；文献中的&quot;干法&quot;&quot;湿法&quot;表述，更多标识的是对&quot;转化靠什么发生&quot;的不同回答——靠火，还是靠水。因此，两法的对立是辩证的：它们共享同一个目标（哲人石）、同一套阶段（四阶段）、同一句格言（solve et coagula），只是各自强调了转化的一个极。</p>\n<h3>5.2 四阶段与溶解—凝结</h3>\n<p>两条路径共享的语法，是黑化—白化—黄化—红化四阶段。黑化是死亡与腐烂，白化是洗涤与净化，黄化是黎明，红化是完成<sup><a href=\"#fn-27\">[27]</a></sup>[4]^。四阶段贯穿全程的节奏是 solve et coagula：溶解与凝结。先打开，再合拢；先杀死，再复活；先分析，再综合。值得注意的是，这套语法在两条路径中分配了不同的&quot;主角&quot;：干法把重心放在凝结（煅烧、熔合、结晶），湿法把重心放在溶解（浸渍、消化、发酵）。两法合看，恰好构成一个完整的呼吸：一呼一吸之间，转化发生。</p>\n<h3>5.3 贤者之石的双重性</h3>\n<p>大功的完成物是贤者之石（lapis philosophorum）。它的双重身份——金属转化剂与灵魂完满的象征——是炼金术神秘学的核心事实。荣格的贡献在于为这一双重性提供了心理学机制：炼金术士在物质中&quot;看见&quot;的过程，是从自身无意识中投射出的个体化过程；石头的诞生与自性（Self）的整合互为镜像<sup><a href=\"#fn-28\">[28]</a></sup>^。荣格的解释是否穷尽了历史事实，可以争论；但它的确解释了双重性为什么如此顽固——因为投射的双方（物质与心灵）本就是同一过程的两面。伊利亚德则从宗教学角度补充：炼金术士相信自己参与了宇宙的完成，物质在坩埚中被&quot;救赎&quot;，正如灵魂在修行中被救赎；对炼金术士而言，这是同一个事件<sup><a href=\"#fn-29\">[29]</a></sup>^。</p>\n<h3>5.4 转化的三个层次</h3>\n<p>综合以上，转化的概念在炼金术中有三个层次，且三者同构。第一层是物质转化：贱金属化为贵金属，矿石化为纯金。第二层是生命转化：药物化去疾病——治愈是小型转化，药剂师是小型炼金术士。第三层是灵魂转化：操作者在工作中净化自身——大功完成之日，操作者与石头同样&quot;完成&quot;。三个层次的同构，是大宇宙—小宇宙原理的必然推论：如其上，如其下<sup><a href=\"#fn-30\">[30]</a></sup>^。这正是炼金术神秘学意义的完整结构：它不是一个关于金属的迷信，而是一套关于&quot;转化&quot;的形而上学，物质、生命与灵魂在其中占据对应位置。这一结构与中国的金丹术传统形成有意义的对照：外丹与内丹之分，同样是同一套操作在物质与灵魂两个层面上的两种读法<sup><a href=\"#fn-31\">[31]</a></sup>^，葛洪《抱朴子内篇》对丹房、器具与药金技艺的系统记载可为佐证<sup><a href=\"#fn-32\">[32]</a></sup>^。</p>\n<h2>六、两界之间：炼金术在魔法世界中的位置</h2>\n<h3>6.1 共享文献与两界承认</h3>\n<p>本文的设定前提在此获得实质内容。炼金术是魔法界与无魔法世界共享文献最多的学科：《翠玉录》的抄本、帕拉塞尔苏斯的著作、牛顿的手稿<sup><a href=\"#fn-33\">[33]</a></sup>^，在两界的图书馆里同样真实。无魔法世界的学者研究它们以理解科学史；魔法界的学者研究它们以理解技艺。同一批文献、两种读法——这不是巧合，而是炼金术天性的结果：它研究的是转化本身，而转化是两界共同面对的事实。</p>\n<h3>6.2 炼金术与魔法的关系</h3>\n<p>在魔法谱系中，炼金术的位置是明确的。阿格里帕《神秘哲学三书》（1533）把魔法分为三层：自然魔法（元素世界）、天体魔法（星辰世界）、仪式魔法（理智世界）<sup><a href=\"#fn-34\">[34]</a></sup>^。炼金术自居于第一层：它是最接近自然的魔法，是魔法技艺中对自然最少暴力的一支。中世纪的魔法手册传统——如阿拉伯著作《贤者的目标》（Picatrix，拉丁译本1256年）——同样把炼金术安置在&quot;以自然手段影响自然&quot;的层次<sup><a href=\"#fn-35\">[35]</a></sup>^。这解释了炼金术在魔女审判年代的谨慎处境：炼金术士很少被当作巫师起诉，因为他们从不宣称支配灵体，只宣称理解物质。</p>\n<p>在魔法实践中，炼金术承担&quot;物质基础&quot;的角色：魔药需要湿法的制剂工艺，魔导器具需要干法的金属基底，仪式需要物质象征的精确对应——行星金属、四元素、颜色序列。炼金术不承诺奇迹，只承诺转化：把一种东西，经火或水，变成另一种东西。就此而言，它是魔法技艺中最诚实的成员。</p>\n<h3>6.3 &quot;如何&quot;与&quot;为何&quot;</h3>\n<p>最后一个问题需要在两界的视野中提出。无魔法世界的科学已经接管了&quot;如何&quot;：反应如何发生，物质如何变化，生命如何运作。那么，&quot;为何&quot;还剩什么——转化意味着什么？操作者是谁？对自然而言，这算什么？本文的回答是：这些问题的存活空间，恰好是魔法界存在的理由之一。科学解释机制，魔法处理意义；而炼金术，是两者之间最古老的翻译者。它的神秘学意义没有被科学消解，因为在科学的世界图景里，这些问题从未被回答——只是不再被提出。</p>\n<h2>七、结论</h2>\n<p>本文的论证可以归结为三点。</p>\n<p>第一，干湿二路径的划分不是修辞，而是两条真实的技艺谱系：干法连接冶金、机械与物理学，湿法连接蒸馏、发酵与化学、生物学。三大科学继承了炼金术的手、尺与生。</p>\n<p>第二，三大科学没有继承炼金术的核心关切。转化的形而上学——对转化本身的信仰、万物交感的宇宙观、操作者与物质之间的道德契约——始终留在炼金术内部。这是炼金术在科学胜利之后没有消失的原因：它的问题没有被科学回答，只是被科学放弃了。</p>\n<p>第三，在一个魔法与无魔法两界紧密相连的世界里，这一未被继承的遗产构成了炼金术的两界身份：它是魔法中最接近科学的技艺，也是科学史中最接近魔法的章节；它是两界之间最持久的对话通道。</p>\n<p>炼金术从未许诺点石成金。它许诺的是理解转化——并让自己配得上参与其中。</p>\n<h2>参考文献</h2>\n<p>[1] NEWMAN W R. Gehennical Fire: The Lives of George Starkey, an American Alchemist in the Scientific Revolution[M]. Cambridge, MA: Harvard University Press, 1994.</p>\n<p>[2] NEWMAN W R, PRINCIPE L M. Alchemy Tried in the Fire: Starkey, Boyle, and the Fate of Helmontian Chymistry[M]. Chicago: University of Chicago Press, 2002.</p>\n<p>[3] LAVOISIER A L. Traité élémentaire de chimie[Z]. Paris, 1789.</p>\n<p>[4] 荣格. 心理学与炼金术[M]. 杨韶刚, 译. 南京: 译林出版社, 2020.</p>\n<p>[5] 伊利亚德. 熔炉与坩埚: 炼金术的起源和结构[M]. 王伟, 译. 西安: 陕西师范大学出版总社, 2019.</p>\n<p>[6] HOLMYARD E J. Alchemy[M]. Harmondsworth: Penguin Books, 1957.</p>\n<p>[7] 舒特. 寻求哲人石: 炼金术文化史[M]. 李文潮, 萧培生, 译. 上海: 上海科技教育出版社, 2006.</p>\n<p>[8] 哈内赫拉夫. 西方神秘学指津[M]. 张卜天, 译. 北京: 商务印书馆, 2018.</p>\n<p>[9] YATES F A. Giordano Bruno and the Hermetic Tradition[M]. London: Routledge and Kegan Paul, 1964.</p>\n<p>[10] STEELE R, SINGER D W. The Emerald Table[J]. Proceedings of the Royal Society of Medicine, 1928, 21(3): 485-501.</p>\n<p>[11] 普林西比. 炼金术的秘密[M]. 张卜天, 译. 北京: 商务印书馆, 2018.</p>\n<p>[12] GEBER. Summa perfectionis magisterii[Z]. 13世纪.</p>\n<p>[13] LINDEN S J. The Alchemy Reader: From Hermes Trismegistus to Isaac Newton[M]. Cambridge: Cambridge University Press, 2003.</p>\n<p>[14] BOYLE R. The Sceptical Chymist[Z]. London, 1661.</p>\n<p>[15] DOBBS B J T. The Janus Faces of Genius: The Role of Alchemy in Newton's Thought[M]. Cambridge: Cambridge University Press, 1991.</p>\n<p>[16] READ J. Prelude to Chemistry: An Outline of Alchemy[M]. London: G. Bell and Sons, 1936.</p>\n<p>[17] PAGEL W. Paracelsus: An Introduction to Philosophical Medicine in the Era of the Renaissance[M]. 2nd ed. Basel: Karger, 1982.</p>\n<p>[18] PARACELSUS. Septem Defensiones[Z]. Basel, 1538.</p>\n<p>[19] PARACELSUS. De natura rerum[Z]. 约1537年.</p>\n<p>[20] VAN HELMONT J B. Ortus medicinae[Z]. Amsterdam, 1648.</p>\n<p>[21] 佚名. 翠玉录[Z]. 约公元6—8世纪.</p>\n<p>[22] 蒙绍荣, 张兴强. 历史上的炼丹术[M]. 上海: 上海科技教育出版社, 1995.</p>\n<p>[23] 葛洪. 抱朴子内篇校释[M]. 王明, 校释. 北京: 中华书局, 1985.</p>\n<p>[24] AGRIPPA H C. De occulta philosophia libri tres[Z]. Coloniae, 1533.</p>\n<p>[25] PINGREE D. Picatrix: The Latin Version of the Ghāyat al-Ḥakīm[M]. London: The Warburg Institute, 1986.</p>\n<hr />\n<ol>\n<li>1<a href=\"#fnref-1\">↩︎</a></li>\n<li>3<a href=\"#fnref-2\">↩︎</a></li>\n<li>4<a href=\"#fnref-3\">↩︎</a></li>\n<li>5<a href=\"#fnref-4\">↩︎</a></li>\n<li>6<a href=\"#fnref-5\">↩︎</a></li>\n<li>7<a href=\"#fnref-6\">↩︎</a></li>\n<li>8<a href=\"#fnref-7\">↩︎</a></li>\n<li>9<a href=\"#fnref-8\">↩︎</a></li>\n<li>10<a href=\"#fnref-9\">↩︎</a></li>\n<li>1<a href=\"#fnref-10\">↩︎</a></li>\n<li>2<a href=\"#fnref-11\">↩︎</a></li>\n<li>11<a href=\"#fnref-12\">↩︎</a></li>\n<li>12<a href=\"#fnref-13\">↩︎</a></li>\n<li>13<a href=\"#fnref-14\">↩︎</a></li>\n<li>14<a href=\"#fnref-15\">↩︎</a></li>\n<li>3<a href=\"#fnref-16\">↩︎</a></li>\n<li>6<a href=\"#fnref-17\">↩︎</a></li>\n<li>6<a href=\"#fnref-18\">↩︎</a></li>\n<li>16<a href=\"#fnref-19\">↩︎</a></li>\n<li>6<a href=\"#fnref-20\">↩︎</a></li>\n<li>2<a href=\"#fnref-21\">↩︎</a></li>\n<li>17<a href=\"#fnref-22\">↩︎</a></li>\n<li>17<a href=\"#fnref-23\">↩︎</a></li>\n<li>18<a href=\"#fnref-24\">↩︎</a></li>\n<li>19<a href=\"#fnref-25\">↩︎</a></li>\n<li>20<a href=\"#fnref-26\">↩︎</a></li>\n<li>7<a href=\"#fnref-27\">↩︎</a></li>\n<li>4<a href=\"#fnref-28\">↩︎</a></li>\n<li>5<a href=\"#fnref-29\">↩︎</a></li>\n<li>21<a href=\"#fnref-30\">↩︎</a></li>\n<li>22<a href=\"#fnref-31\">↩︎</a></li>\n<li>23<a href=\"#fnref-32\">↩︎</a></li>\n<li>21<a href=\"#fnref-33\">↩︎</a></li>\n<li>24<a href=\"#fnref-34\">↩︎</a></li>\n<li>25<a href=\"#fnref-35\">↩︎</a></li>\n</ol>\n",
+    "hideHome": true,
+    "archive": false
+  },
+  {
+    "slug": "post-20261130-fxbu",
+    "title": "花名册",
+    "date": "2026-11-30",
+    "series": "",
+    "tags": [],
+    "summary": "",
+    "body": "<p>Iamus 伊阿摩斯 紫罗兰<br />\nHyacinthus 海辛瑟斯 风信子<br />\nIanthis 伊安忒 蓝色紫罗兰<br />\nCrimnon 克里姆农 金盏花<br />\nAdonis 阿多尼斯 银莲花/风信子<br />\nAnemone 阿尼莫尼 银莲花<br />\nCrocus 克罗库斯 番红花<br />\nNardus 纳德斯 薰衣草<br />\nIris 伊里斯 鸢尾花<br />\nMekon 莫孔 虞美人<br />\nClytie 克吕提厄 向日葵<br />\nLycoris 莱柯里斯 曼珠沙华<br />\nNarcissus 纳西瑟斯 水仙花<br />\nPoppy 罂粟<br />\nLotus 睡莲<br />\nNymph 宁芙 睡莲<br />\nViolet 紫罗兰<br />\nMentha 密斯 薄荷<br />\nDaphne 达芙妮 月桂<br />\nPaeon 派翁 芍药<br />\nChiron 喀戎 矢车菊<br />\nMyrrha 密耳拉 没药树<br />\nCyparissus 库帕里索斯 柏树<br />\nVenus 维纳斯 雏菊<br />\nCaltha 卡尔塔 万寿菊</p>\n"
+  },
+  {
+    "slug": "post-20261130-exjn",
+    "title": "之前的接龙写作内容",
+    "date": "2026-11-30",
+    "series": "写作散文",
+    "tags": [
+      "随笔",
+      "写作接龙",
+      "短打"
+    ],
+    "summary": "",
+    "body": "<p>年约四十岁的叶卡捷琳娜·德米特里耶芙娜·沃尔科娃即将迎来她此生最“英雄”的时刻，在过去十个月里她无时无刻不期盼着今天。产房内，她从推车上被搬到产床，正庄严地迎接灵魂飞升。彼时，生育总是件令女性感到恐惧的事情。但不同于待产室普遍的悲伤和慌乱，她的神情严肃，僵直得如同刚吞下一只巨型老鼠的蛇，无人不惊恐于她形如枯槁的身躯与其硕大肚腩，难以相信这是一个即将临盆的活人。</p>\n<p>叶卡捷琳娜和她的丈夫在四十年代时还是令人艳羡的恩爱夫妻。婚后，她最大的愿望，便是尽快生下一个儿子，以应苏联政府所鼓励的生育精神。但偏偏她要经历生育上的不幸。十九年间她从未怀孕，像她这样的女人到1960年就会遭受无数歧视。丈夫去年因结核逝世后，她的生活状况便愈发糟糕。在社会气氛逐渐弥漫着对生育的怀疑氛围之时，叶卡捷琳娜仍旧相信执念，不接受自己的人生没有一个孩子。</p>\n<p>她半坐在产床，双腿都架在支架上，背后撑起，正前方的灯直直照在她双腿之间。现在，每个人都神色凝重。叶卡捷琳娜被告知要时刻睁着眼，否则之后她会越发剧痛，因此，哪怕她困意浓重，眼睛发酸，也一眨不眨地盯着墙壁。</p>\n<p>她先感觉自己会阴处有一丝冰凉，接着，助产士坐到她两腿间，一只手托着她的会阴，另一只手压着正下降的胎头，喊“用力！”，她一下用力过度，又被命令“别用力了，张嘴呼吸！”。</p>\n<p>之前听别的女人聊到生产多么令人恐惧多么疼痛时，她一脸不屑，现在她也很快恐惧地感受到下处撕裂的痛苦。干哑的嗓子发不出尖叫，因而疼痛得像是被撕开。她很快便失了神智。生产的欲念超越自我后，彻底占据躯体，医生、助产士、护士与卫生员惊忙中升起了彻骨寒意，没过几秒就冷静了下来。这事屡见不鲜。</p>\n<p>有一种医学现象被称为“死后分娩”，相当罕见，但最近出现的频率愈来愈高了。他们刚默认产床上已经一尸两命，但很快就发现并非如此。这种情况几近奇迹，场面更加紧迫。叶卡捷琳娜或许献祭了她最后全部的力量，让自己的儿子出生，若是此时此刻有记者在场，毫无意外又会是一篇“英雄母亲”的经典文章，足以洗刷过去所有叶卡捷琳娜所受的谣言和侮辱。分娩不知多久，他们努力把叶卡捷琳娜的头转向一边，最后，鲜活的男孩终于滑了出来。他们身心俱疲，庆幸自己听到了男孩哇哇大哭。护士走了出去，叫人来处理叶卡捷琳娜的尸体。</p>\n<p>《苏维埃妇女》     1960年3月8日                            记者顾云舟##### 从母亲尸体里出生的男婴？于今年的1月13日发生了一件令人伤痛的事情。一位名叫叶卡捷琳娜的孕妇于乌斯宾卡第三产院死于分娩，但她的儿子竟然奇迹般地存活了下来。这个幸运的男孩现已被送往乳婴之家抚养。而这位伟大的女士，名为叶卡捷琳娜·德米特里耶芙娜·沃尔科娃，逝世后被苏维埃政府追授了“英雄母亲”荣誉。</p>\n<p>……</p>\n<hr />\n<p>[1]参考资料：<a href=\"https://www.reddit.com/r/AskHistorians/comments/190b5ok/how_did_the_disproportionately_high_number_of/?tl=zh-hans\">https://www.reddit.com/r/AskHistorians/comments/190b5ok/how_did_the_disproportionately_high_number_of/?tl=zh-hans</a></p>\n<p>[2]乌斯宾卡第三产院、《苏维埃妇女》为虚构名</p>\n"
   },
   {
     "slug": "ai",

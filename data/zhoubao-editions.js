@@ -73,7 +73,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "笔记的问题从来不是存不下，而是想不起来。",
         "excerpt": "这篇在讲什么 一篇实操型长文，讲如何用 AI 把已有卡片笔记重新组织成可用的写作与研究素材。 关键信息 核心思路：把笔记从「档案」变成「可查询的上下文」。 作者给了完整的工具链与提示词流程。 适合已经有卡片积累、但很少回看的人。 为什么值得看 它把「AI 辅助写作」落到具体操作，而不是停留在概念。",
         "date": "2026-11-30",
-        "section": "中文热点",
+        "section": "AI",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -87,7 +87,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "三年之后，她要重新学习怎么过普通的一天。",
         "excerpt": "这篇在讲什么 围绕成蕾回忆录的书讯与访谈：从 2020 年被带走，到 2023 年获释返澳，再到出狱后的生活重建。 关键信息 2020 年被拘留，罪名是「为境外非法提供国家秘密」。 2023 年获释并返回澳大利亚。 文章以当事人叙述为主，涉及审讯、监禁与心理状态。 为什么值得看 它提供的是个体视角的一手材料，读的时候请注意区分叙述与事实认定。",
         "date": "2026-11-30",
-        "section": "中文热点",
+        "section": "政治",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -101,7 +101,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "为了躲开风险而买的金子，最后把风险带到了矿上。",
         "excerpt": "这篇在讲什么 纽时记者走访巴布亚新几内亚等地矿区，追踪金价上涨与当地传染病流行之间的链条。 关键信息 疫情期间金价升至约三倍，矿业城镇人口快速膨胀。 结核病是全球致死人数最多的传染病，矿区成为高发地带。 文章还指出金价高企时行业监管与约束机制出现失效。 为什么值得看 它把一条宏大叙事——避险资产——落到了具体的人身上，调查方法也值得学。",
         "date": "2026-11-30",
-        "section": "中文热点",
+        "section": "社会",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -115,7 +115,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "树没有一起消失，而是按地区以不同方式消失。",
         "excerpt": "这篇在讲什么 一项基于卫星遥感的全球森林核算研究，给出了 20 年尺度的天然林净损失与区域差异。 关键信息 2001–2020 年天然林净损失约 1.77 亿公顷。 热带、北方森林主要为野火；林缘为砍伐；温带为人工林替代。 地上生物量损失：砍伐约 170 亿吨、退化约 50 亿吨。 为什么值得看 「净损失」比「砍伐面积」更接近真实，区域归因也方便对照政策。",
         "date": "2026-11-30",
-        "section": "中文热点",
+        "section": "科技",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -124,139 +124,12 @@ window.GOBI_ZHOUBAO = [
         ]
       },
       {
-        "slug": "paper-2611-24578",
-        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-        "dek": "摘要（arXiv 原文） Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outs",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.24578",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐",
-          "论文/recursive-self-improvement",
-          "论文/recursive-harness-internalization",
-          "论文/basersi"
-        ]
-      },
-      {
-        "slug": "paper-2611-32172",
-        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
-        "dek": "摘要（arXiv 原文） MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset d…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), ",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.32172",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐"
-        ]
-      },
-      {
-        "slug": "paper-2611-34043",
-        "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-        "dek": "摘要（arXiv 原文） A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.34043",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐"
-        ]
-      },
-      {
-        "slug": "paper-2611-34703",
-        "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-        "dek": "摘要（arXiv 原文） Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually ex…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite i",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.34703",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐",
-          "论文/mixed-task-reinforcement-learning",
-          "论文/mixrl",
-          "论文/unified-policy"
-        ]
-      },
-      {
-        "slug": "paper-2611-35081",
-        "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-        "dek": "摘要（arXiv 原文） World-action models promise to turn predictive scene representations directly into driving decisions.",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the ",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.35081",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐"
-        ]
-      },
-      {
-        "slug": "paper-2611-36088",
-        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-        "dek": "摘要（arXiv 原文） Short-term visual quality and action following offer limited evidence of whether an interactive world model…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout du",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.36088",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐",
-          "论文/interactive-world-models",
-          "论文/longwm-bench",
-          "论文/target-rollout-durations"
-        ]
-      },
-      {
-        "slug": "paper-2611-36826",
-        "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-        "dek": "摘要（arXiv 原文） On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated resp…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expecta",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.36826",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐",
-          "论文/on-policy-distillation",
-          "论文/privileged-opd",
-          "论文/supervised-fine-tuning"
-        ]
-      },
-      {
-        "slug": "paper-2611-37375",
-        "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-        "dek": "摘要（arXiv 原文） A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded deci…",
-        "excerpt": "这篇在做什么 摘要（arXiv 原文） A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused ",
-        "date": "2026-11-30",
-        "section": "论文/每日推荐",
-        "arxiv": "2611.37375",
-        "tags": [
-          "ai生成",
-          "论文",
-          "论文/每日推荐",
-          "论文/open-vocabulary-multimodal-system-1-decision-models",
-          "论文/probability-distribution-over-natural-language-options",
-          "论文/single-forward-pass"
-        ]
-      },
-      {
         "slug": "w-2611-ai-learns",
         "title": "AI 从我们身上学习，那我们怎么向 AI 学习？",
         "dek": "AI 的解释不该只是「因为模型这么说」，而要是人能用上的理由。",
         "excerpt": "这篇在讲什么 文章从「AI 从人类数据中学习」这个常见说法出发，反过来问：人类能不能从 AI 的推理过程中学到东西？记者走访了做可解释性研究的团队，他们的目标不是让模型更会说话，而是让模型的结论可被人类核查。 关键信息 重点不在「模型说了什么」，而在「凭什么这样说」。 可解释性工具正在从研究演示走向可用的产品形态。 文章提醒：解释本身也要被评估，否则容易变成另一种包装。 为什么值得看 它把「解释」当成工程问题而不是哲学问题，适合关心 AI 可信度、以及人和模型如何协作的人。",
         "date": "2026-11-30",
-        "section": "外网热点",
+        "section": "AI",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -270,7 +143,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "「世界是我的表象」之后，叔本华又加了一句更沉的：它也是意志。",
         "excerpt": "这篇在讲什么 一篇面向普通读者的哲学导读，围绕叔本华的代表作展开：我们经验到的世界是表象，而表象背后是一种没有目的、不断欲求的意志。 关键信息 叔本华把「意志」放在物自体位置，痛苦与无聊由此推导。 这本书初版时少人问津，几十年后才获得广泛影响。 文章也交代了它对尼采等人的作用。 为什么值得看 不长，但足以把「悲观主义」从标签还原成一套论证。",
         "date": "2026-11-30",
-        "section": "外网热点",
+        "section": "社会",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -284,7 +157,7 @@ window.GOBI_ZHOUBAO = [
         "dek": "一个把「机构」做成「议题」的馆长，要交棒了。",
         "excerpt": "这篇在讲什么 报道确认 Thelma Golden 将在 2027 年离开工作室博物馆馆长职位，并回顾她在任期间对机构定位与展览方向的影响。 关键信息 卸任时间：2027 年。 她长期担任该馆馆长与首席策展人，是当代艺术界最有影响力的策展人之一。 继任者与过渡安排尚未在报道中给出完整细节。 为什么值得看 如果你关心艺术机构的治理与策展如何塑造一座城市的文化地图，这条人事变动值得记一笔。",
         "date": "2026-11-30",
-        "section": "外网热点",
+        "section": "文化",
         "arxiv": "",
         "tags": [
           "ai生成",
@@ -298,12 +171,202 @@ window.GOBI_ZHOUBAO = [
         "dek": "把「谁赢」换成「会不会一起输」，是这篇文章的起点。",
         "excerpt": "这篇在讲什么 文章讨论中美 AI 竞争的走向，重点不在芯片或模型参数，而在双方都走到极限之后可能出现的情形：竞赛本身把风险推高，却没有对应的沟通机制。 关键信息 作者把「技术灾难」当作需要提前讨论的现实选项，而不是科幻假设。 竞争格局下，风险管控需要双边甚至多边的最低共识。 这是政策讨论而非预测，读时要区分事实与主张。 为什么值得看 中文语境里谈 AI 竞争多聚焦产业，这篇补上了「安全与外交」这一面。",
         "date": "2026-11-30",
-        "section": "外网热点",
+        "section": "政治",
         "arxiv": "",
         "tags": [
           "ai生成",
           "外网热点",
           "政治"
+        ]
+      }
+    ]
+  },
+  {
+    "issue": 2,
+    "date": "2026-12-01",
+    "range": [
+      "2026-12-01",
+      "2026-12-01"
+    ],
+    "stories": [
+      {
+        "slug": "c-2612-argentina-evs",
+        "title": "中国电动车如何在一年内改写阿根廷车市",
+        "dek": "值得留意的是政策顺序：先放开额度，再让市场自己选。",
+        "excerpt": "这篇在做什么 阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。 关键结论 今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。 比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。 米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。 本地汽车业警告就业受冲击，而消费者用订单投票。",
+        "date": "2026-12-01",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "电动车",
+          "贸易"
+        ]
+      },
+      {
+        "slug": "c-2612-mars-garnet",
+        "title": "火星陨石里第一次找到石榴石",
+        "dek": "行星科学里最有意思的进展常常是「一块石头里的一个矿物」。",
+        "excerpt": "这篇在做什么 研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。石榴石的形成需要高温高压，这为火星早期壳层经历过强烈热事件提供了新线索。 关键结论 NWA 8171 是一块火星陨石，此次分析在其矿物组合中确认了石榴石晶粒。 石榴石通常形成于高温高压的变质环境，而不是岩浆缓慢冷却的过程。 研究者保留了另一种可能：这些晶粒或许来自撞击体，而不是火星本身。 若确认来自火星，意味着火星早期壳层比此前设想经历过更强的热与压力。",
+        "date": "2026-12-01",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "火星",
+          "行星科学"
+        ]
+      },
+      {
+        "slug": "c-2612-puyi-johnston",
+        "title": "溥仪与庄士敦：紫禁城里的那段师徒关系",
+        "dek": "「选择」和「培养」的差别，是这本传记最容易被忽略的立场问题。",
+        "excerpt": "这篇在做什么 保罗·弗伦奇的新书《中国末代皇帝：紫禁城的黄昏》把镜头对准 1922 至 1924 年，溥仪与苏格兰人庄士敦在宫墙内的那段师徒关系。书评认为这是理解溥仪后来投向日本的关键伏笔，但也批评作者把这段亲英写成溥仪自己的「选择」。 关键结论 庄士敦 1919 年进宫，是溥仪唯一的外国师傅，教英文，也把外面世界的东西带进封闭的宫廷。 1924 年冯玉祥驱逐溥仪出宫，这段关系随之终止，溥仪此后投靠日本。",
+        "date": "2026-12-01",
+        "section": "文化",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "书评",
+          "民国"
+        ]
+      },
+      {
+        "slug": "c-2612-taiwan-chips",
+        "title": "台湾「造芯」奇迹：商业眼光与政府扶持的四十年",
+        "dek": "「技术官僚不是贬义词」这句话，可能是全文最要紧的一句。",
+        "excerpt": "这篇在做什么 1982 年，记者 Steve Lohr 在新竹看到农田边上的工地；四十多年后他重返当地，追问台湾是怎么变成全球芯片制造中心的。他的答案是商业眼光、政府扶持，以及一个愿意容忍失败的官僚体系。 关键结论 新竹园区从 1982 年的 22 家企业、约 1400 名员工，扩张到如今近 600 家企业、18 万名员工。 工研院 1976 年从 RCA 取得集成电路技术，1987 年孵出台积电，累计孵化约 300 家公司，成功率约一成。",
+        "date": "2026-12-01",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "半导体",
+          "产业政策"
+        ]
+      },
+      {
+        "slug": "paper-2611-28878",
+        "title": "Eidetic Code World Model",
+        "dek": "用可执行几何代理加 3D 高斯外观记忆，让镜头离开过的地方不再被渲染器悄悄改写。",
+        "excerpt": "这篇在做什么 Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that cou",
+        "date": "2026-12-01",
+        "section": "世界模型",
+        "arxiv": "2611.28878",
+        "tags": [
+          "ai生成",
+          "论文",
+          "世界模型",
+          "三维重建"
+        ]
+      },
+      {
+        "slug": "paper-2611-34821",
+        "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+        "dek": "用匹配的对照组把「参数复用」从网络形状、残差尺度里剥出来：它本身几乎不带来收益，收益来自用专家换层数的自由。",
+        "excerpt": "这篇在做什么 Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matche",
+        "date": "2026-12-01",
+        "section": "混合专家",
+        "arxiv": "2611.34821",
+        "tags": [
+          "ai生成",
+          "论文",
+          "混合专家",
+          "参数复用"
+        ]
+      },
+      {
+        "slug": "paper-2611-36464",
+        "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+        "dek": "基于 UnrealZoo 的可配置三维环境，307 个任务把探索、取信息、做决定串在同一条执行接口上。",
+        "excerpt": "这篇在做什么 Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisitio",
+        "date": "2026-12-01",
+        "section": "具身评测",
+        "arxiv": "2611.36464",
+        "tags": [
+          "ai生成",
+          "论文",
+          "具身智能",
+          "评测"
+        ]
+      },
+      {
+        "slug": "paper-2611-37432",
+        "title": "Native Scalable Memory Models with Transformers",
+        "dek": "给视觉 Transformer 加一条可持续更新的层级记忆，把「记得住」变成可以单独加宽的维度，而不只是把网络堆深。",
+        "excerpt": "这篇在做什么 We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and ",
+        "date": "2026-12-01",
+        "section": "视觉记忆",
+        "arxiv": "2611.37432",
+        "tags": [
+          "ai生成",
+          "论文",
+          "视觉记忆",
+          "架构"
+        ]
+      },
+      {
+        "slug": "w-2612-coding-after-ai",
+        "title": "编程在代码之前就存在，AI 之后也会存在",
+        "dek": "这篇的好处是没有把 AI 当成断代事件。",
+        "excerpt": "这篇在做什么 三分之二的开发者已经在工作中使用 AI 编程助手，作者在《The Magic of Code》之后重新追问：如果具体语法不再重要，编程还剩下什么。他的回答是，编程一直是一种更古老的活动，而不是某门语言的写法。 关键结论 作者说，精通 Python 或 JavaScript 正在变成类似「19 世纪排字机操作技巧」的知识。 编程被重新描述为把意图拆成可执行步骤的活动，这一步没有被 AI 取消，只是换了介质。",
+        "date": "2026-12-01",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "编程",
+          "劳动"
+        ]
+      },
+      {
+        "slug": "w-2612-math-riemann",
+        "title": "数学家说 AI 攻下了最大的猜想，然后呢",
+        "dek": "值得看的是数学家面对工具时的语气：既不否认，也不兴奋，只关心边界在哪里。",
+        "excerpt": "这篇在做什么 MIT 科技评论 11 月 30 日的报道：Anthropic 的研究者用 Claude 协助攻破了黎曼猜想。数学界先是震动，随后开始争论「下一个问题该问什么」。作者关心的不是某个猜想，而是当验证答案比提出问题更便宜之后，数学的日常会变成什么样。 关键结论 消息由 Anthropic 一方公布，数学家 Gowers 称这是「数学史上的惊人时刻」，同时说自己「有点麻木」。 作者认为真正的位移发生在分工上：提出猜想、验证证明、判断价值，这三件事的相对成本被重新排列。",
+        "date": "2026-12-01",
+        "section": "AI",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "数学",
+          "大模型"
+        ]
+      },
+      {
+        "slug": "w-2612-nvidia-congress",
+        "title": "国会想知道黄仁勋知道什么，以及什么时候知道的",
+        "dek": "这件事的结构值得记下来：一家公司的私人关系、一条出口管制的技术条款、一个国会听证的日程，被绑在同一张时间表上。",
+        "excerpt": "这篇在做什么 黄仁勋本周将在众议院外交委员会与中共特别委员会作证，这是他第一次因 Megaspeed 风波被国会直接质询。调查的焦点是：英伟达是否在知道疑虑之后，仍然把受管制的芯片送到了可能转运中国的地方。 关键结论 质询线索包括英伟达是否对新加坡公司 Megaspeed 可能向中国转运芯片「睁一只眼闭一只眼」，背景是他与 Megaspeed 前高管 Alice Huang 的恋情。 2025 年 5 月更新的出口管制要求芯片商核实客户与股权结构，「刻意失明」不能免责。",
+        "date": "2026-12-01",
+        "section": "政治",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "芯片",
+          "出口管制"
+        ]
+      },
+      {
+        "slug": "w-2612-wiregrass",
+        "title": "一部南方哥特式的非虚构，和它背后的二十年悬案",
+        "dek": "评论里最锋利的一句是「这里没有完全可靠的证人」。",
+        "excerpt": "这篇在做什么 Chris Kraus 为 Matt Kessler 的新书《The Wiregrass》写的评论。书追踪的是 1999 年两名少女被杀、二十年后靠 DNA 找到嫌疑人的案子，以及一个阿拉巴马小镇如何在真相、偏见与程序之间打转。 关键结论 2019 年，45 岁的黑人卡车司机 Coley McCraney 因新的 DNA 证据被捕，被控在 1999 年杀害两名白人少女。",
+        "date": "2026-12-01",
+        "section": "文化",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "书评",
+          "美国南方"
         ]
       }
     ]

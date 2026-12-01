@@ -5,8 +5,164 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>一部南方哥特式的非虚构，和它背后的二十年悬案</title>
+<link>https://baeprial.github.io/post.html?p=w-2612-wiregrass</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-wiregrass</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>Chris Kraus 为 Matt Kessler 的新书《The Wiregrass》写的评论。</description>
+<content:encoded><![CDATA[<p class="article-lead">评论里最锋利的一句是「这里没有完全可靠的证人」。</p><h2>这篇在做什么</h2><p>Chris Kraus 为 Matt Kessler 的新书《The Wiregrass》写的评论。书追踪的是 1999 年两名少女被杀、二十年后靠 DNA 找到嫌疑人的案子，以及一个阿拉巴马小镇如何在真相、偏见与程序之间打转。</p><h2>关键结论</h2><ul><li>2019 年，45 岁的黑人卡车司机 Coley McCraney 因新的 DNA 证据被捕，被控在 1999 年杀害两名白人少女。</li><li>两名少女 Tracie Hawlett 与 J.B. Beasley 当晚在为 17 岁生日开车赴约，次日被发现死在车后备箱，后脑中枪。</li><li>四年后 McCraney 被判四项一级谋杀罪成立，终身监禁、不得假释。</li><li>Kraus 说 Kessler 用克制和南方说书人的狡黠，讲完了这场「陀思妥耶夫斯基式的噩梦」。</li></ul><h2>为什么值得看</h2><p>评论里最锋利的一句是「这里没有完全可靠的证人」。技术给出了名字，但故事仍然由小镇的口供、律师的失手和陪审团的想象拼成。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.artforum.com/columns/chris-kraus-matt-kessler-1234764557/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>书评</category>
+<category>美国南方</category>
+</item>
+<item>
+<title>国会想知道黄仁勋知道什么，以及什么时候知道的</title>
+<link>https://baeprial.github.io/post.html?p=w-2612-nvidia-congress</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-nvidia-congress</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>黄仁勋本周将在众议院外交委员会与中共特别委员会作证，这是他第一次因 Megaspeed 风波被国会直接质询。</description>
+<content:encoded><![CDATA[<p class="article-lead">这件事的结构值得记下来：一家公司的私人关系、一条出口管制的技术条款、一个国会听证的日程，被绑在同一张时间表上。</p><h2>这篇在做什么</h2><p>黄仁勋本周将在众议院外交委员会与中共特别委员会作证，这是他第一次因 Megaspeed 风波被国会直接质询。调查的焦点是：英伟达是否在知道疑虑之后，仍然把受管制的芯片送到了可能转运中国的地方。</p><h2>关键结论</h2><ul><li>质询线索包括英伟达是否对新加坡公司 Megaspeed 可能向中国转运芯片「睁一只眼闭一只眼」，背景是他与 Megaspeed 前高管 Alice Huang 的恋情。</li><li>2025 年 5 月更新的出口管制要求芯片商核实客户与股权结构，「刻意失明」不能免责。</li><li>《纽约时报》此前报道，2025 年 10 月至 2026 年 2 月间约有 8 亿美元的 Blackwell 与 H200 芯片流入 Megaspeed 的马来西亚子公司。</li><li>英伟达总法律顾问 Tim Teter 将于次日作证，商务部工业与安全局对 Megaspeed 的调查也在问询范围内。</li></ul><h2>为什么值得看</h2><p>这件事的结构值得记下来：一家公司的私人关系、一条出口管制的技术条款、一个国会听证的日程，被绑在同一张时间表上。芯片政策的执行已经细到公司治理的层面。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>芯片</category>
+<category>出口管制</category>
+</item>
+<item>
+<title>数学家说 AI 攻下了最大的猜想，然后呢</title>
+<link>https://baeprial.github.io/post.html?p=w-2612-math-riemann</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-math-riemann</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>MIT 科技评论 11 月 30 日的报道：Anthropic 的研究者用 Claude 协助攻破了黎曼猜想。</description>
+<content:encoded><![CDATA[<p class="article-lead">值得看的是数学家面对工具时的语气：既不否认，也不兴奋，只关心边界在哪里。</p><h2>这篇在做什么</h2><p>MIT 科技评论 11 月 30 日的报道：Anthropic 的研究者用 Claude 协助攻破了黎曼猜想。数学界先是震动，随后开始争论「下一个问题该问什么」。作者关心的不是某个猜想，而是当验证答案比提出问题更便宜之后，数学的日常会变成什么样。</p><h2>关键结论</h2><ul><li>消息由 Anthropic 一方公布，数学家 Gowers 称这是「数学史上的惊人时刻」，同时说自己「有点麻木」。</li><li>作者认为真正的位移发生在分工上：提出猜想、验证证明、判断价值，这三件事的相对成本被重新排列。</li><li>报道把下一个目标指向疾病研究，作者对此保留：数学的形式化程度远高于生物学。</li><li>报道的重心不是谁赢了，而是数学家如何在一周之内调整自己的语言。</li></ul><h2>为什么值得看</h2><p>值得看的是数学家面对工具时的语气：既不否认，也不兴奋，只关心边界在哪里。这种语气比结论本身更能说明学科的气候。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/11/30/1150179/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>数学</category>
+<category>大模型</category>
+</item>
+<item>
+<title>编程在代码之前就存在，AI 之后也会存在</title>
+<link>https://baeprial.github.io/post.html?p=w-2612-coding-after-ai</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-coding-after-ai</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>三分之二的开发者已经在工作中使用 AI 编程助手，作者在《The Magic of Code》之后重新追问：如果具体语法不再重要，编程还剩下什么。</description>
+<content:encoded><![CDATA[<p class="article-lead">这篇的好处是没有把 AI 当成断代事件。</p><h2>这篇在做什么</h2><p>三分之二的开发者已经在工作中使用 AI 编程助手，作者在《The Magic of Code》之后重新追问：如果具体语法不再重要，编程还剩下什么。他的回答是，编程一直是一种更古老的活动，而不是某门语言的写法。</p><h2>关键结论</h2><ul><li>作者说，精通 Python 或 JavaScript 正在变成类似「19 世纪排字机操作技巧」的知识。</li><li>编程被重新描述为把意图拆成可执行步骤的活动，这一步没有被 AI 取消，只是换了介质。</li><li>他记录了从业者的情绪光谱：从兴奋到绝望再到担忧，有时同一个人身上同时出现。</li><li>结论不是「不必学了」，而是「学的东西要换一层」。</li></ul><h2>为什么值得看</h2><p>这篇的好处是没有把 AI 当成断代事件。手工排字、汇编、框架，每一次都有人宣布手艺死了，手艺只是往上挪了一层。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>编程</category>
+<category>劳动</category>
+</item>
+<item>
+<title>Native Scalable Memory Models with Transformers</title>
+<link>https://baeprial.github.io/post.html?p=paper-2611-37432</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-37432</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>给视觉 Transformer 加一条可持续更新的层级记忆，把「记得住」变成可以单独加宽的维度，而不只是把网络堆深。</description>
+<content:encoded><![CDATA[<p class="article-lead">给视觉 Transformer 加一条可持续更新的层级记忆，把「记得住」变成可以单独加宽的维度，而不只是把网络堆深。</p><h2>这篇在做什么</h2><p>We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory capacity independently of backbone width and depth, while the retained state remains bounded as the input sequence grows. MeT reveals two complementary scaling trends: increasing memory capacity consistently improves accuracy at a fixed spatial backbone, and larger models deliver further gains at matched memory widths. Studies spanning three model sizes and fifteen capacity configurations demonstrate these gains with compact states and low computational overhead relative to same-size ViTs; per-frame latency remains nearly unchanged during memory scaling. On THUMOS14 and SSv2, MeT-Large outperforms state-of-the-art methods in accuracy, improving mAP and Top-1 accuracy over same-size ViTs by 6.69 and 26.91, respectively, with comparable parameter counts, GFLOPs, and GPU peak. Compared with TRecViT-Large, MeT-Large uses 92.7% less persistent state and provides approximately 3.0times faster causal framewise inference. MeT establishes native visual memory as an independently scalable architectural resource, opening a direct route to stronger visual models. Project page at https://hustvl.github.io/MeT.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.37432" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2611.37432" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/hustvl/MeT" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://hustvl.github.io/MeT" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang<br>发布于 2026-11-27 · 推荐于 2026-12-01 · 123 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>视觉记忆</category>
+<category>架构</category>
+</item>
+<item>
+<title>EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory</title>
+<link>https://baeprial.github.io/post.html?p=paper-2611-36464</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-36464</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>基于 UnrealZoo 的可配置三维环境，307 个任务把探索、取信息、做决定串在同一条执行接口上。</description>
+<content:encoded><![CDATA[<p class="article-lead">基于 UnrealZoo 的可配置三维环境，307 个任务把探索、取信息、做决定串在同一条执行接口上。</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.36464" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2611.36464" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/NJU-LINK/EmbodiedExploreGym" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://nju-link.github.io/EmbodiedExploreGym.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, wang jingbo, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li<br>发布于 2026-11-26 · 推荐于 2026-12-01 · 61 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>具身智能</category>
+<category>评测</category>
+</item>
+<item>
+<title>LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</title>
+<link>https://baeprial.github.io/post.html?p=paper-2611-34821</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-34821</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>用匹配的对照组把「参数复用」从网络形状、残差尺度里剥出来：它本身几乎不带来收益，收益来自用专家换层数的自由。</description>
+<content:encoded><![CDATA[<p class="article-lead">用匹配的对照组把「参数复用」从网络形状、残差尺度里剥出来：它本身几乎不带来收益，收益来自用专家换层数的自由。</p><h2>这篇在做什么</h2><p>Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.34821" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2611.34821" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/datamllab/LoopTitan" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://datamllab.github.io/LoopTitan/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun<br>发布于 2026-11-25 · 推荐于 2026-12-01 · 82 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>混合专家</category>
+<category>参数复用</category>
+</item>
+<item>
+<title>Eidetic Code World Model</title>
+<link>https://baeprial.github.io/post.html?p=paper-2611-28878</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-28878</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>用可执行几何代理加 3D 高斯外观记忆，让镜头离开过的地方不再被渲染器悄悄改写。</description>
+<content:encoded><![CDATA[<p class="article-lead">用可执行几何代理加 3D 高斯外观记忆，让镜头离开过的地方不再被渲染器悄悄改写。</p><h2>这篇在做什么</h2><p>Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized during a shared prefix and scored against each system's own first visit at matched return cameras. Across ten systems (1,650 videos), Paintress achieves 0.1220 ROI-LPIPS, 0.0613 MAE, and 52.12% detail retention (vs. 0.2731, 0.1401, and 10.91% for CWM), with lower discrepancy at 60 s (0.1630) than CWM, AgentGarten, and Lyra 2.0 achieve at 15 s.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.28878" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2611.28878" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Gabrielinger/Eidetic-Code-World-Model" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://gabrielinger.github.io/Eidetic-Code-World-Model/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang<br>发布于 2026-11-21 · 推荐于 2026-12-01 · 75 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>世界模型</category>
+<category>三维重建</category>
+</item>
+<item>
+<title>台湾「造芯」奇迹：商业眼光与政府扶持的四十年</title>
+<link>https://baeprial.github.io/post.html?p=c-2612-taiwan-chips</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-taiwan-chips</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>1982 年，记者 Steve Lohr 在新竹看到农田边上的工地；四十多年后他重返当地，追问台湾是怎么变成全球芯片制造中心的。</description>
+<content:encoded><![CDATA[<p class="article-lead">「技术官僚不是贬义词」这句话，可能是全文最要紧的一句。</p><h2>这篇在做什么</h2><p>1982 年，记者 Steve Lohr 在新竹看到农田边上的工地；四十多年后他重返当地，追问台湾是怎么变成全球芯片制造中心的。他的答案是商业眼光、政府扶持，以及一个愿意容忍失败的官僚体系。</p><h2>关键结论</h2><ul><li>新竹园区从 1982 年的 22 家企业、约 1400 名员工，扩张到如今近 600 家企业、18 万名员工。</li><li>工研院 1976 年从 RCA 取得集成电路技术，1987 年孵出台积电，累计孵化约 300 家公司，成功率约一成。</li><li>台积电成立时政府持股略低于一半，但坚持引入飞利浦等国际投资者；如今政府仍持股约 6%，价值近 1300 亿美元。</li><li>代价在分配：台积电今年新聘工程师年薪约 6.7 万美元，而全台劳动者平均年收入约 2.4 万美元。</li></ul><h2>为什么值得看</h2><p>「技术官僚不是贬义词」这句话，可能是全文最要紧的一句。产业政策能不能成，最后落在这句话背后的社会评价上。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>半导体</category>
+<category>产业政策</category>
+</item>
+<item>
+<title>溥仪与庄士敦：紫禁城里的那段师徒关系</title>
+<link>https://baeprial.github.io/post.html?p=c-2612-puyi-johnston</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-puyi-johnston</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>保罗·弗伦奇的新书《中国末代皇帝：紫禁城的黄昏》把镜头对准 1922 至 1924 年，溥仪与苏格兰人庄士敦在宫墙内的那段师徒关系。</description>
+<content:encoded><![CDATA[<p class="article-lead">「选择」和「培养」的差别，是这本传记最容易被忽略的立场问题。</p><h2>这篇在做什么</h2><p>保罗·弗伦奇的新书《中国末代皇帝：紫禁城的黄昏》把镜头对准 1922 至 1924 年，溥仪与苏格兰人庄士敦在宫墙内的那段师徒关系。书评认为这是理解溥仪后来投向日本的关键伏笔，但也批评作者把这段亲英写成溥仪自己的「选择」。</p><h2>关键结论</h2><ul><li>庄士敦 1919 年进宫，是溥仪唯一的外国师傅，教英文，也把外面世界的东西带进封闭的宫廷。</li><li>1924 年冯玉祥驱逐溥仪出宫，这段关系随之终止，溥仪此后投靠日本。</li><li>书评的批评集中在「选择」一词：一个被圈在宫墙里的少年，很难说得上自由选择。</li><li>评论认为这本书的价值，在于还原北洋时期宫廷与外国顾问之间的日常政治。</li></ul><h2>为什么值得看</h2><p>「选择」和「培养」的差别，是这本传记最容易被忽略的立场问题。写一个人怎么变成后来那个样子，用词就已经是判断。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>书评</category>
+<category>民国</category>
+</item>
+<item>
+<title>火星陨石里第一次找到石榴石</title>
+<link>https://baeprial.github.io/post.html?p=c-2612-mars-garnet</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-mars-garnet</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。</description>
+<content:encoded><![CDATA[<p class="article-lead">行星科学里最有意思的进展常常是「一块石头里的一个矿物」。</p><h2>这篇在做什么</h2><p>研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。石榴石的形成需要高温高压，这为火星早期壳层经历过强烈热事件提供了新线索。</p><h2>关键结论</h2><ul><li>NWA 8171 是一块火星陨石，此次分析在其矿物组合中确认了石榴石晶粒。</li><li>石榴石通常形成于高温高压的变质环境，而不是岩浆缓慢冷却的过程。</li><li>研究者保留了另一种可能：这些晶粒或许来自撞击体，而不是火星本身。</li><li>若确认来自火星，意味着火星早期壳层比此前设想经历过更强的热与压力。</li></ul><h2>为什么值得看</h2><p>行星科学里最有意思的进展常常是「一块石头里的一个矿物」。它不解释火星，但会逼着模型改一个参数，然后整条时间线都要跟着动。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86035" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>火星</category>
+<category>行星科学</category>
+</item>
+<item>
+<title>中国电动车如何在一年内改写阿根廷车市</title>
+<link>https://baeprial.github.io/post.html?p=c-2612-argentina-evs</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-argentina-evs</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。</description>
+<content:encoded><![CDATA[<p class="article-lead">值得留意的是政策顺序：先放开额度，再让市场自己选。</p><h2>这篇在做什么</h2><p>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。</p><h2>关键结论</h2><ul><li>今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。</li><li>比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。</li><li>米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。</li><li>本地汽车业警告就业受冲击，而消费者用订单投票。</li></ul><h2>为什么值得看</h2><p>值得留意的是政策顺序：先放开额度，再让市场自己选。关税在这里不是产业政策工具，而是物价工具——代价落在谁的就业上，报道没有回避。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>电动车</category>
+<category>贸易</category>
+</item>
 <item>
 <title>中美 AI 竞赛的终局，可能不是谁赢</title>
 <link>https://baeprial.github.io/post.html?p=w-2611-us-china-ai</link>
