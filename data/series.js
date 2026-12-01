@@ -35,5 +35,9 @@ window.GOBI_SERIES = [
     "name": "随笔",
     "description": "",
     "status": "ongoing"
+  },
+  {
+    "name": "同人",
+    "description": ""
   }
 ];
