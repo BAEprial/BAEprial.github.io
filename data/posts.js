@@ -231,7 +231,7 @@ window.GOBI_POSTS = [
     "slug": "01",
     "title": "一言 01",
     "date": "2026-12-01",
-    "series": "",
+    "series": "随笔",
     "tags": [],
     "summary": "",
     "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
