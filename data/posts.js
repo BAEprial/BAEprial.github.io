@@ -1,12 +1,77 @@
 window.GOBI_POSTS = [
   {
-    "slug": "08",
-    "title": "一言08",
+    "slug": "paper-2612-02442",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
     "date": "2026-12-02",
-    "series": "随笔",
-    "tags": [],
-    "summary": "我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。",
-    "body": "<p class=\"article-lead\">我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。</p><p>我深深地感到害怕，恐慌，不安，就好像冰凉的溪水倾倒在体内，流入了心脏，使我乍然间凝固，一动不动。那女孩从未告诉我这么做的后果，但所有人却以为我懂得，还以为我不会做出这档子事。然而我做了，做的一塌糊涂，让我不得不继续考虑我的未来该如何生存，也许法官会网开一面，也许我在监狱里不会遭受欺凌……但总之，这绝不是我想要的结果，无论走向何方，我都感受到深深的绝望。  我觉得在地上躺倒的死亡的男孩，我已经不再爱他了，对比现在我所要面临的事情，那些，爱情，爱恋，模糊的，引诱我导向罪恶的欲望，都变得黏腻了。我手上还流淌着猩红的鲜血，刀光令我眼痛，我竟然干出了杀人的事！</p>\n"
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "agent-harnesses",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "tags": [
+      "ai生成",
+      "论文",
+      "agent-harnesses",
+      "frontier-models",
+      "threshold-compaction"
+    ],
+    "summary": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "body": "<p class=\"article-lead\">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met…</p><h2>这篇在做什么</h2><p>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02442\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02442\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/microsoft/FreeHand\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://microsoft.github.io/FreeHand/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 90 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-02428",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.02428",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "body": "<p class=\"article-lead\">Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded bo…</p><h2>这篇在做什么</h2><p>Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02428\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02428\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/GenRender-Hub/Awesome-Generative-Renderers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://genrender-hub.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 108 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-41434",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.41434",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "body": "<p class=\"article-lead\">Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more…</p><h2>这篇在做什么</h2><p>Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.41434\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.41434\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/AI45Lab/AgentDoG\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi, Qinghua Mao, Yu Li, Xinhao Li, Haoyu Wang, Dadi Guo, Zhonghao Yang, Jiachen Ma<br>发布于 2026-11-30 · 推荐于 2026-12-02 · 97 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-37452",
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "temporally-grounded-reasoning",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.37452",
+    "tags": [
+      "ai生成",
+      "论文",
+      "temporally-grounded-reasoning",
+      "tgr-models",
+      "grounding-reliance"
+    ],
+    "summary": "When Does Temporal Grounding Help Video Reasoning?",
+    "body": "<p class=\"article-lead\">Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the…</p><h2>这篇在做什么</h2><p>Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.37452\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.37452\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/shuyansy/TGR-Reliance\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://shuyansy.github.io/TGR-Reliance/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yan Shu, Thomas De Min, Moreno D'Incà, Massimiliano Mancini, Paolo Rota<br>发布于 2026-11-27 · 推荐于 2026-12-02 · 74 ↑</p>"
   },
   {
     "slug": "post-20261202-mskw",
@@ -25,6 +90,15 @@ window.GOBI_POSTS = [
     "tags": [],
     "summary": "",
     "body": "<p>写下这篇迟到的诗<br />\n述清我意识到的<br />\n和我掩盖的心绪<br />\n若我真的完全忘记<br />\n何必拿纸牌测炼真心？<br />\n但我打来删去，辗转不停<br />\n最终想说的却只有一句——<br />\n原来我只是爱上我幻想的你<br />\n一个成语——兰因絮果<br />\n一个单词——disillusioning</p>\n"
+  },
+  {
+    "slug": "08",
+    "title": "一言08",
+    "date": "2026-12-02",
+    "series": "随笔",
+    "tags": [],
+    "summary": "我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。",
+    "body": "<p class=\"article-lead\">我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。</p><p>我深深地感到害怕，恐慌，不安，就好像冰凉的溪水倾倒在体内，流入了心脏，使我乍然间凝固，一动不动。那女孩从未告诉我这么做的后果，但所有人却以为我懂得，还以为我不会做出这档子事。然而我做了，做的一塌糊涂，让我不得不继续考虑我的未来该如何生存，也许法官会网开一面，也许我在监狱里不会遭受欺凌……但总之，这绝不是我想要的结果，无论走向何方，我都感受到深深的绝望。  我觉得在地上躺倒的死亡的男孩，我已经不再爱他了，对比现在我所要面临的事情，那些，爱情，爱恋，模糊的，引诱我导向罪恶的欲望，都变得黏腻了。我手上还流淌着猩红的鲜血，刀光令我眼痛，我竟然干出了杀人的事！</p>\n"
   },
   {
     "slug": "w-2612-wiregrass",
@@ -255,67 +329,25 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">值得留意的是政策顺序：先放开额度，再让市场自己选。</p><h2>这篇在做什么</h2><p>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。</p><h2>关键结论</h2><ul><li>今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。</li><li>比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。</li><li>米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。</li><li>本地汽车业警告就业受冲击，而消费者用订单投票。</li></ul><h2>为什么值得看</h2><p>值得留意的是政策顺序：先放开额度，再让市场自己选。关税在这里不是产业政策工具，而是物价工具——代价落在谁的就业上，报道没有回避。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
   },
   {
-    "slug": "01",
-    "title": "一言 01",
+    "slug": "post-20261201-zf4m",
+    "title": "永远不会知晓“爱”",
+    "date": "2026-12-01",
+    "series": "同人",
+    "tags": [
+      "伏哈",
+      "短打"
+    ],
+    "summary": "过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。",
+    "body": "<p class=\"article-lead\">过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。</p><p>汤姆和哈利二人扭打在一起，两人都撞倒在地上，撞翻了餐桌和椅子。汤姆略显优势，先一步控制住了哈利。他们如此长时间的相处却在交谈了短短十分钟后就惨遭崩溃。透过汤姆·里德尔那双眼睛，哈利看到了什么。他借机踩着桌子借力，用力将汤姆翻倒在下。哈利这次终于看清了。他终于撕开了汤姆一直以来伪装的所谓“爱意”：那栖伏于汤姆胸腔内不断跳动的心脏，本应灌满鲜血，如今却欲壑难填。而他们之间建立的羁绊，没有成为连结彼此的纽带，却变成了刺痛他的荆棘。哈利对汤姆下手的力气更重了，生生在其脖上掐出了痕迹。他感觉到自己身体从未有过如此之悲伤，以至于撕心裂肺，痛彻心扉。豆大的泪珠不断从眼眶滑落……他栽倒在了一个永远不会知晓“爱”的怪物身上。</p>\n"
+  },
+  {
+    "slug": "post-20261201-wj44",
+    "title": "消解疯狂(依旧是游戏文本脑洞)",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
-  },
-  {
-    "slug": "2025",
-    "title": "2025的戈壁滩",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>戈壁滩上来了清水，天磅礴下了大雨，雨滴风席卷草地，浸湿细沙，浸湿空气。小小的树木临危不惧，过两天，长出了屋子。</p>\n<p>从那个视野去眺望，漫无边际的针茅、羊草，风吹过草面荡漾，波动，涟漪四散，天暗沉下来，草绿得发黄，似乎要来第二场风暴。</p>\n<p>可它迟迟未来，风一阵又一阵袭来，冰冷，自由放纵。</p>\n<p>太阳从未正视过这面半球，或许因为这里是世界永不存在的寒苦之地，冷吗？很冷，但心有所属。这辈子也离不开这个地方，即使不愿脚下生根，宁愿自己飘荡进永无止境的空茫茫一片，翱翔，在天空盘旋，不遇任何人烟。</p>\n<p>过去，即使是天空极昼，也无法带来安全感，难道阴影笼罩时我却能安然度日？永恒草原永远凝固，万物不复苏，不死亡，时间戛然而止，落在片刻之间。</p>\n<p>那是我的世界吗？是我的极乐之地？应该躺下还是逃离此地？我可以在这里沉睡，这里太适合沉睡，可我对现实的依恋，无法让我安然地躺下去。</p>\n"
-  },
-  {
-    "slug": "post-20261201-hc2m",
-    "title": "每日谈",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>清晨又昏倒过去，太阳正中我再醒来。我好像植物的枝叶，汲取阳光恢复能量，然后在一天内消耗完。</p>\n"
-  },
-  {
-    "slug": "post-20261201-igey",
-    "title": "周一",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p><img src=\"assets/uploads/20261201-qqkgks.jpg\" alt=\"12F66EB33ACCB6E41D397E9239681FD8.jpg\" /></p>\n<p>我还好吗。<br />\n或者说你还好吗。你站在21层楼的楼顶的时候，风有没有你想象中那么冷。人类无论公的母的都在楼底，一眼能望见，他们组成了一个社会结构，像蚂蚁的巢穴。<br />\n你眼里的人是个动画形状，然后他被扯的更长，一眨眼，闪烁过去，他被扯的更长，这次是竖着的。能感觉到动画在前几秒是60帧，后几秒变成1帧，它一直在你眼前播放，随你眨眼的次数和泪腺的活动不停的不停的变化。<br />\n然后你的眼睛变成了万花筒，黑白相间的四方结构，一会儿又变成了俄罗斯轮盘，你的同学尖叫即使你听不见但血流从他胳膊往外延伸。你送她去医院然后你们在医院外头，天那么冷，他让你在外头陪着她，你拿出一个创口贴，还是叫创可贴来着，我忘了，老是搞错。<br />\n血流收回去了，你们来到了悬崖，他的手上有一个洞，是用手枪打出来的。<br />\n你一转头，二转头，悬崖。<br />\n你在心里想着你要跳下去吗，你知道你不想死，可是你又无时无刻不想着死了算了，你现在就好像每一个人一样，痛了就和妈妈说你痛了一样，实际上并没有什么大事对吧，你要是发烧吃药就好了，没人带你去医院，你作文里写着的都是虚假的幻想罢了。<br />\n活着就好像经历另外一场死亡，你开始猜想你之所以在这里是因为真实的世界的另外一个你死了，但他死前似乎并没有干什么好事，否则为什么会来这里。</p>\n"
-  },
-  {
-    "slug": "post-20261201-a7ig",
-    "title": "万物之主罗森恩",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "瞎写的，别认真看",
-    "body": "<p class=\"article-lead\">瞎写的，别认真看</p><p>万物之主罗森恩袒露博大的胸怀，仅着一件丝绸白布，灰白的长发缠绕着手臂向我伸来，我伸上去，那蛇一样灵活的发丝也缠绕到我的手臂上，罗森恩从一个完美的人型变成我一切热爱的充满肉欲的形象，我看到他自信的微笑大大裂开，露出里面的獠牙，他问我，要不要玩尖牙游戏？是什么，我问，我能让你感受性欲最至高最纯洁的一面，他说。我没有思想的点了头，然后意识被狠狠拔出大脑，在血管间艰难穿行，从口中被呕吐出来，我离开了自己，罗森恩允许我进入他的身体，以魂与身，以人与神<br />\n业火</p>\n"
-  },
-  {
-    "slug": "2023",
-    "title": "2023年的戈壁滩",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>我看见一片荒芜的灰色戈壁，吹的变形了的岩石四处乱堆，沙子层层叠叠。风尚未卷动沙尘，在我想着我不用担心被威胁的时候，猛然想起我在这个地方没有生命，这一整个一望无际的沙漠就是我的所有灵魂。<br />\n连一丝丝生命也没有，看不到任何动物存在的痕迹，也没有任何的植物，植物不会在这里生根发芽，动物也不会在这里繁衍生存，孤零零空落落，像一片没有经过的土地。<br />\n或许这里需要一些滋养，尽管太阳在一整天都照耀着这个地方，天上也从来没有一片云朵停留，大地也是空的，天也是空的。<br />\n这里没有什么不是空的，如果把地扒开，把天撕烂，可能甚至还会发现这背后什么的没有，一切都不存在，都没有意义。</p>\n"
-  },
-  {
-    "slug": "02",
-    "title": "一言 02",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>苍天浑浊，漫无边际。荒草漫野。他步履蹒跚，愈陷愈深。</p>\n"
+    "body": "<p>所有人看着被太阳暴晒在土地上的尸体，十分惨烈，令人不忍直视。</p>\n<p>（当主角是洛佩兹）<br />\n你迸射出无与伦比的激情，那一瞬，你抓住了它，就好像口齿干涸的流浪者终于见到了水，然后你明白这尸体是你造成的。对，你不知怎么的，在所有人沉睡的时候，杀死了一名无辜者，此前他并未与你发生任何冲突，但他确实于你而言毫无用处。</p>\n<p>（如果回忆成功的话）<br />\n昨晚发生的事被你揭开，如同创伤在大脑上狠狠作痛。你很厌烦这个家伙，恰好，你又需要一剂振作剂，让你从无源无头无尽无穷的疯狂中解脱。所以你杀了他，对吗？那天晚上你犯下了杀戮，扼住此人尖剧而恐怖的惨叫声，你甚至没想到要收拾惨剧，就沉沉睡去了。</p>\n<p>（队友有Hayley Barnett赫利·巴尼特）<br />\n他双眉紧皱，一眨不眨地盯着眼前这片狼藉，按平时，他会很严谨地分析一遍，接着迅速地给出结论，可现在却毫无动静。其他人似乎都在等着赫利发号施令，然而，赫利这次并没这个打算。<br />\n“好了，既然大家都不知道是怎么一回事，那就先放在这儿吧。”<br />\n这句话结束后，其他人就耸耸肩都走开了，只剩下你和赫利。</p>\n<p>你知道他完全看出来了，你根本没有做任何掩饰手段，甚至你手腕上还残留着一点黏腻湿滑的感觉。赫利为什么不说呢，向所有人告知这都是你造成的，无论是不在场证明，现场的线索还是你这段时间极其恶劣的精神状态，无一例外，除了你不会是别人。他深爱着你，以至于违背了以往的原则，去包庇你。</p>\n<p>（选择：诚实）<br />\n“我，我做了……”太糟糕了，太糟糕了，这样的回答。你感到赫利看着你的视线，仿佛你赤身裸体，仿佛回到幼时被妈妈发现第一次撒谎那时，身体急躁地慌张，背部也好像在颤抖。你急切的用你的眼神投向对方，看到他面色有一瞬间释怀。<br />\n“不必担心，我不会说出去的。”<br />\n但是，真的吗？只要你还处在如此濒临崩溃的疯狂状态，你就不可能一直控制下去，你很有可能会再一次犯下错误，到时候，他还能继续这样宽容你？还是会抛弃你、舍弃你、对你感到失望透顶。<br />\n不能再有下一次了，你决定。<br />\n「所有疯狂全部消解」</p>\n<p>（选择：撒谎）<br />\n难道你撒谎他就能把你怎么样了吗？不会的，你们彼此牵绊的太深太深了，你之于他，就如同他之于你，就算你犯下在可恶的行径，赫利也不会真的对你做的那么彻底。也就是说，你还有继续这样放纵的机会，即使所有人离开，他仍会陪伴。<br />\n“你相信我，对吗？”<br />\n你的眼神饱含恳切，你看见，他神情变得有些无奈。但他只是点了点头，再也未表达什么。</p>\n"
   },
   {
     "slug": "post-20261201-v1aw",
@@ -327,40 +359,40 @@ window.GOBI_POSTS = [
     "body": "<p>但当你看到那因痛苦而抽搐、痉挛的身体倒在地上，他嗓子挤出细微的恐惧，呜咽着。这是一名无辜者，而你刚刚作害的动机，无论再怎么有理，也是经过诡术达成的。现在，你面前出现了抉择，究竟要杀了他，还是放过他？</p>\n<p>【你？】听我的，杀了他，这又有什么关系，难道不是很有趣吗？<br />\n【她】不要，不要听他的，放过他吧，孩子，遵从你内心的善良。</p>\n<p>-杀</p>\n<p>【她】乖孩子，你真的想杀了她吗，你正在为这个人而感到痛苦。<br />\n【你？】这可一点也不痛苦，要我说，不过你要是真的痛苦，为什么不当机立断一点，解决掉，然后就再也不会痛苦了~</p>\n<p>-杀</p>\n<p>【她】你确定吗，你确定要抛弃你最后的高贵？<br />\n【你？】抛弃掉！抛弃掉！抛弃掉！</p>\n<p>-杀</p>\n<p>你选择了杀戮，这是你第一次完成违背人性、道德的杀戮，遵从了你一直以来的欲望。这个男人在你手里毫无反抗之力，鲜血喷涌，他的眼神逐渐变得空洞。</p>\n<p>-等等，不要丢下我</p>\n<p>然而没有回应。</p>\n<p>【你？】看到了吗，这是你酿就的后果啊，伤心吗？害怕吗？第一次犯了罪？可是那又如何呢，你将你的身心交付给我了，我会带领我们的未来，走向无穷无尽的堕落——哈哈哈哈哈哈……</p>\n<p>你仍然在呼唤，呼唤，然而却只有笑声的回音。她彻底离开了你，让你背负着罪恶的代价。过去遗留的爱也将随着时光流逝。这下真的没有任何后悔的机会了。</p>\n<p>你嚎啕大哭，像孩子一样，可是再没有人来。</p>\n"
   },
   {
-    "slug": "03",
-    "title": "一言 03",
+    "slug": "post-20261201-nc8i",
+    "title": "我不想起标题了",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>“那你待在屋子里干什么。”</p>\n<p>“躺着，发呆。我在床上看着天花板，那时候脑袋里几乎什么都没有，只有我看到的，有点昏暗的天花板，熄灭的灯，蓝色的墙壁，木头的门，在我思绪里一帧一帧的，就像幻灯片，翻过，翻过……我抬起手，五指张开，覆盖在我眼前的天花板上，它们交错着变得模糊又清晰，我觉得很温暖，小小的空间，而我躺在里面，昏暗，幸福。”</p>\n<p>“听上去就像妈妈的子宫。”</p>\n<p>“……确实有点像，但是为什么呢？”</p>\n"
+    "body": "<p>花园里，从房屋走出两个人，前面的衣着奢华的男人脸色紧绷，后面穿饰俭朴，面容清秀的男人小跑追上。他还一边喊着，塞缪尔，塞缪尔。</p>\n<p>那个叫塞缪尔的男人终于止步，回过头，却没有抬起来看着对方：“你别再追我了，我们不该这样，太过了，太逾矩……”</p>\n<p>“可是，可是……我爱你，我爱你。我的理想。你虽然放荡，肆意，总是惹我令我羞恼，可我知道你心底里，和我一样保留着一片净土，你能听到我的理想、我的呼喊，我们只是披了不同外衣的同类人。”</p>\n<p>索恩如此表露，捉捕着塞缪尔的目光，他要和他对视。所以他牵起对方的手。</p>\n<p>“你说的我都知道，可我……就算这样又如何呢，我不敢和你更进一步了。只要我看着你的眼睛，我的心就开始震颤，它说：‘我不该这样做’，我问‘为什么，明明我们的肉体彼此吸引，灵魂也在共鸣’，‘但是不可以，难道你不觉得……’”</p>\n<p>他的眼神颤抖，泛光的目珠，似乎试图用湿润去浇洗热烈的火。而索恩也如此，他恳切着，迫切渴望火熊熊燃烧，却不得不为爱人的止步而忍受饥渴，于水火中停留。</p>\n<p>“怎么不说了……我的塞缪尔？”</p>\n<p>在静待中，塞缪尔放下交握的手。“……我这是在玷污你……玷污，我们的理想。”</p>\n<p>“我不这样认为。”索恩又抓起来，紧紧握住，“来，感受到我手温了吗。我们的爱意不会因肉欲被玷污，只会因此而升华，我的爱人……我都能想象到，在床榻上，你我双双共乘着爱恋与理想的小船，穿过海浪、海啸，被头顶明艳的阳光照射到……”</p>\n<p>“停，停，你怎么说这些？”塞缪尔被这大胆的发言惊讶住，换做别人，他可能就笑一笑，可没想到索恩竟在他面前说出这样的话，“你之前不是这么的。”他面红耳赤，身体又燥热不安了起来。</p>\n<p>“我也只不过是个普通人，无法摆脱欲望的诱惑。可即便这样，你也知道，我们所做的不都是在为人类福祉奋斗吗？”索恩说。</p>\n"
   },
   {
-    "slug": "04",
-    "title": "一言 04",
+    "slug": "post-20261201-igey",
+    "title": "周一",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>经常给自己下带有“必须”的命令，你必须活下去，你必须上完大学，你必须想办法生存，必须竭尽全力，因为一失足你就会摔下去，再也起不来，就这样浑浑噩噩的，但仍然听从着这样强制的命令，把自己活成了自己的奴隶，不明白生存的意义，但总想着会有所改变，毕竟我现在挺开心的不是吗，我拥有那么多，只要我不再抛弃掉。</p>\n"
+    "body": "<p><img src=\"assets/uploads/20261201-qqkgks.jpg\" alt=\"12F66EB33ACCB6E41D397E9239681FD8.jpg\" /></p>\n<p>我还好吗。<br />\n或者说你还好吗。你站在21层楼的楼顶的时候，风有没有你想象中那么冷。人类无论公的母的都在楼底，一眼能望见，他们组成了一个社会结构，像蚂蚁的巢穴。<br />\n你眼里的人是个动画形状，然后他被扯的更长，一眨眼，闪烁过去，他被扯的更长，这次是竖着的。能感觉到动画在前几秒是60帧，后几秒变成1帧，它一直在你眼前播放，随你眨眼的次数和泪腺的活动不停的不停的变化。<br />\n然后你的眼睛变成了万花筒，黑白相间的四方结构，一会儿又变成了俄罗斯轮盘，你的同学尖叫即使你听不见但血流从他胳膊往外延伸。你送她去医院然后你们在医院外头，天那么冷，他让你在外头陪着她，你拿出一个创口贴，还是叫创可贴来着，我忘了，老是搞错。<br />\n血流收回去了，你们来到了悬崖，他的手上有一个洞，是用手枪打出来的。<br />\n你一转头，二转头，悬崖。<br />\n你在心里想着你要跳下去吗，你知道你不想死，可是你又无时无刻不想着死了算了，你现在就好像每一个人一样，痛了就和妈妈说你痛了一样，实际上并没有什么大事对吧，你要是发烧吃药就好了，没人带你去医院，你作文里写着的都是虚假的幻想罢了。<br />\n活着就好像经历另外一场死亡，你开始猜想你之所以在这里是因为真实的世界的另外一个你死了，但他死前似乎并没有干什么好事，否则为什么会来这里。</p>\n"
   },
   {
-    "slug": "05",
-    "title": "一言 05",
+    "slug": "post-20261201-hc2m",
+    "title": "每日谈",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>他既没有成为蟑螂，也没有成为蚊蝇，他躲起来了，躲在过去家族遗址里。干涸的骷髅在地下沉眠，伴随这个即将死去的男人。疯长的杂草冲破天际，掩盖了一切男人在这世上存活的痕迹。尽管有人知道他活着，他却认为自己的灵魂垂垂老矣，在失去色彩的无有乡，昨天叨念着上帝，今天悼念起妻子，明天梦到了母亲。</p>\n"
+    "body": "<p>清晨又昏倒过去，太阳正中我再醒来。我好像植物的枝叶，汲取阳光恢复能量，然后在一天内消耗完。</p>\n"
   },
   {
-    "slug": "post-20261201-wj44",
-    "title": "消解疯狂(依旧是游戏文本脑洞)",
+    "slug": "post-20261201-a7ig",
+    "title": "万物之主罗森恩",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
-    "summary": "",
-    "body": "<p>所有人看着被太阳暴晒在土地上的尸体，十分惨烈，令人不忍直视。</p>\n<p>（当主角是洛佩兹）<br />\n你迸射出无与伦比的激情，那一瞬，你抓住了它，就好像口齿干涸的流浪者终于见到了水，然后你明白这尸体是你造成的。对，你不知怎么的，在所有人沉睡的时候，杀死了一名无辜者，此前他并未与你发生任何冲突，但他确实于你而言毫无用处。</p>\n<p>（如果回忆成功的话）<br />\n昨晚发生的事被你揭开，如同创伤在大脑上狠狠作痛。你很厌烦这个家伙，恰好，你又需要一剂振作剂，让你从无源无头无尽无穷的疯狂中解脱。所以你杀了他，对吗？那天晚上你犯下了杀戮，扼住此人尖剧而恐怖的惨叫声，你甚至没想到要收拾惨剧，就沉沉睡去了。</p>\n<p>（队友有Hayley Barnett赫利·巴尼特）<br />\n他双眉紧皱，一眨不眨地盯着眼前这片狼藉，按平时，他会很严谨地分析一遍，接着迅速地给出结论，可现在却毫无动静。其他人似乎都在等着赫利发号施令，然而，赫利这次并没这个打算。<br />\n“好了，既然大家都不知道是怎么一回事，那就先放在这儿吧。”<br />\n这句话结束后，其他人就耸耸肩都走开了，只剩下你和赫利。</p>\n<p>你知道他完全看出来了，你根本没有做任何掩饰手段，甚至你手腕上还残留着一点黏腻湿滑的感觉。赫利为什么不说呢，向所有人告知这都是你造成的，无论是不在场证明，现场的线索还是你这段时间极其恶劣的精神状态，无一例外，除了你不会是别人。他深爱着你，以至于违背了以往的原则，去包庇你。</p>\n<p>（选择：诚实）<br />\n“我，我做了……”太糟糕了，太糟糕了，这样的回答。你感到赫利看着你的视线，仿佛你赤身裸体，仿佛回到幼时被妈妈发现第一次撒谎那时，身体急躁地慌张，背部也好像在颤抖。你急切的用你的眼神投向对方，看到他面色有一瞬间释怀。<br />\n“不必担心，我不会说出去的。”<br />\n但是，真的吗？只要你还处在如此濒临崩溃的疯狂状态，你就不可能一直控制下去，你很有可能会再一次犯下错误，到时候，他还能继续这样宽容你？还是会抛弃你、舍弃你、对你感到失望透顶。<br />\n不能再有下一次了，你决定。<br />\n「所有疯狂全部消解」</p>\n<p>（选择：撒谎）<br />\n难道你撒谎他就能把你怎么样了吗？不会的，你们彼此牵绊的太深太深了，你之于他，就如同他之于你，就算你犯下在可恶的行径，赫利也不会真的对你做的那么彻底。也就是说，你还有继续这样放纵的机会，即使所有人离开，他仍会陪伴。<br />\n“你相信我，对吗？”<br />\n你的眼神饱含恳切，你看见，他神情变得有些无奈。但他只是点了点头，再也未表达什么。</p>\n"
+    "summary": "瞎写的，别认真看",
+    "body": "<p class=\"article-lead\">瞎写的，别认真看</p><p>万物之主罗森恩袒露博大的胸怀，仅着一件丝绸白布，灰白的长发缠绕着手臂向我伸来，我伸上去，那蛇一样灵活的发丝也缠绕到我的手臂上，罗森恩从一个完美的人型变成我一切热爱的充满肉欲的形象，我看到他自信的微笑大大裂开，露出里面的獠牙，他问我，要不要玩尖牙游戏？是什么，我问，我能让你感受性欲最至高最纯洁的一面，他说。我没有思想的点了头，然后意识被狠狠拔出大脑，在血管间艰难穿行，从口中被呕吐出来，我离开了自己，罗森恩允许我进入他的身体，以魂与身，以人与神<br />\n业火</p>\n"
   },
   {
     "slug": "post-20261201-3ofs",
@@ -377,13 +409,31 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">苏丹的游戏随笔</p><p>空气连同动作在此刻静止一瞬。阿尔图抬高脑袋，把眼神藏进额发下。踊跃的欢悦随微微张开的嘴唇露出。梅姬仿佛看见阿尔图的身体迸射出某种激烈的能量，它在这之前一直潜伏着，于是她感觉她更加爱这个人了。激情在房间内蔓延，无数崇高的爱情不及此时这般令人欣喜若狂。随后他们便扭动，缠绕在一起，像两股永不挣开的绳子。阿尔图不禁产生了疑问，这是爱吗，或许确实是最真实的爱。他倒在梅姬怀里的时候，温热柔软的乳房令他安心。即使这还不够纯粹，也无法称之为高尚，可他难掩心脏波动荡漾，如猛虎，如凶兽。而梅姬只感受到无尽的爱意充实了内部，并且即将就要达到巅峰……</p>\n"
   },
   {
-    "slug": "post-20261201-nc8i",
-    "title": "我不想起标题了",
+    "slug": "post-20261201-33x2",
+    "title": "苔藓",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>花园里，从房屋走出两个人，前面的衣着奢华的男人脸色紧绷，后面穿饰俭朴，面容清秀的男人小跑追上。他还一边喊着，塞缪尔，塞缪尔。</p>\n<p>那个叫塞缪尔的男人终于止步，回过头，却没有抬起来看着对方：“你别再追我了，我们不该这样，太过了，太逾矩……”</p>\n<p>“可是，可是……我爱你，我爱你。我的理想。你虽然放荡，肆意，总是惹我令我羞恼，可我知道你心底里，和我一样保留着一片净土，你能听到我的理想、我的呼喊，我们只是披了不同外衣的同类人。”</p>\n<p>索恩如此表露，捉捕着塞缪尔的目光，他要和他对视。所以他牵起对方的手。</p>\n<p>“你说的我都知道，可我……就算这样又如何呢，我不敢和你更进一步了。只要我看着你的眼睛，我的心就开始震颤，它说：‘我不该这样做’，我问‘为什么，明明我们的肉体彼此吸引，灵魂也在共鸣’，‘但是不可以，难道你不觉得……’”</p>\n<p>他的眼神颤抖，泛光的目珠，似乎试图用湿润去浇洗热烈的火。而索恩也如此，他恳切着，迫切渴望火熊熊燃烧，却不得不为爱人的止步而忍受饥渴，于水火中停留。</p>\n<p>“怎么不说了……我的塞缪尔？”</p>\n<p>在静待中，塞缪尔放下交握的手。“……我这是在玷污你……玷污，我们的理想。”</p>\n<p>“我不这样认为。”索恩又抓起来，紧紧握住，“来，感受到我手温了吗。我们的爱意不会因肉欲被玷污，只会因此而升华，我的爱人……我都能想象到，在床榻上，你我双双共乘着爱恋与理想的小船，穿过海浪、海啸，被头顶明艳的阳光照射到……”</p>\n<p>“停，停，你怎么说这些？”塞缪尔被这大胆的发言惊讶住，换做别人，他可能就笑一笑，可没想到索恩竟在他面前说出这样的话，“你之前不是这么的。”他面红耳赤，身体又燥热不安了起来。</p>\n<p>“我也只不过是个普通人，无法摆脱欲望的诱惑。可即便这样，你也知道，我们所做的不都是在为人类福祉奋斗吗？”索恩说。</p>\n"
+    "body": "<p>潮湿伴随了一生<br />\n也是生命的底色</p>\n"
+  },
+  {
+    "slug": "2025",
+    "title": "2025的戈壁滩",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>戈壁滩上来了清水，天磅礴下了大雨，雨滴风席卷草地，浸湿细沙，浸湿空气。小小的树木临危不惧，过两天，长出了屋子。</p>\n<p>从那个视野去眺望，漫无边际的针茅、羊草，风吹过草面荡漾，波动，涟漪四散，天暗沉下来，草绿得发黄，似乎要来第二场风暴。</p>\n<p>可它迟迟未来，风一阵又一阵袭来，冰冷，自由放纵。</p>\n<p>太阳从未正视过这面半球，或许因为这里是世界永不存在的寒苦之地，冷吗？很冷，但心有所属。这辈子也离不开这个地方，即使不愿脚下生根，宁愿自己飘荡进永无止境的空茫茫一片，翱翔，在天空盘旋，不遇任何人烟。</p>\n<p>过去，即使是天空极昼，也无法带来安全感，难道阴影笼罩时我却能安然度日？永恒草原永远凝固，万物不复苏，不死亡，时间戛然而止，落在片刻之间。</p>\n<p>那是我的世界吗？是我的极乐之地？应该躺下还是逃离此地？我可以在这里沉睡，这里太适合沉睡，可我对现实的依恋，无法让我安然地躺下去。</p>\n"
+  },
+  {
+    "slug": "2023",
+    "title": "2023年的戈壁滩",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>我看见一片荒芜的灰色戈壁，吹的变形了的岩石四处乱堆，沙子层层叠叠。风尚未卷动沙尘，在我想着我不用担心被威胁的时候，猛然想起我在这个地方没有生命，这一整个一望无际的沙漠就是我的所有灵魂。<br />\n连一丝丝生命也没有，看不到任何动物存在的痕迹，也没有任何的植物，植物不会在这里生根发芽，动物也不会在这里繁衍生存，孤零零空落落，像一片没有经过的土地。<br />\n或许这里需要一些滋养，尽管太阳在一整天都照耀着这个地方，天上也从来没有一片云朵停留，大地也是空的，天也是空的。<br />\n这里没有什么不是空的，如果把地扒开，把天撕烂，可能甚至还会发现这背后什么的没有，一切都不存在，都没有意义。</p>\n"
   },
   {
     "slug": "06",
@@ -395,25 +445,49 @@ window.GOBI_POSTS = [
     "body": "<p>“真的吗，我想问你，你既然说你爱我，那在你爱我的过程中是不是夹带许多的幻想？在你爱我的初始，你又是因什么爱上我的？外貌，地位，欲望？你爱我是无私的还是自私的呢？那么我可不可以说，你根本不爱我，你只是没有得到我，没有真正占有我。所以你如此费尽心思的迷恋着我，只是为了满足你未被满足的执念。对你来说，我是不是只是填补你需要满足情感需求的工具，而真正的我其实并不重要呢？”</p>\n"
   },
   {
-    "slug": "post-20261201-33x2",
-    "title": "苔藓",
+    "slug": "05",
+    "title": "一言 05",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>潮湿伴随了一生<br />\n也是生命的底色</p>\n"
+    "body": "<p>他既没有成为蟑螂，也没有成为蚊蝇，他躲起来了，躲在过去家族遗址里。干涸的骷髅在地下沉眠，伴随这个即将死去的男人。疯长的杂草冲破天际，掩盖了一切男人在这世上存活的痕迹。尽管有人知道他活着，他却认为自己的灵魂垂垂老矣，在失去色彩的无有乡，昨天叨念着上帝，今天悼念起妻子，明天梦到了母亲。</p>\n"
   },
   {
-    "slug": "post-20261201-zf4m",
-    "title": "永远不会知晓“爱”",
+    "slug": "04",
+    "title": "一言 04",
     "date": "2026-12-01",
-    "series": "同人",
-    "tags": [
-      "伏哈",
-      "短打"
-    ],
-    "summary": "过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。",
-    "body": "<p class=\"article-lead\">过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。</p><p>汤姆和哈利二人扭打在一起，两人都撞倒在地上，撞翻了餐桌和椅子。汤姆略显优势，先一步控制住了哈利。他们如此长时间的相处却在交谈了短短十分钟后就惨遭崩溃。透过汤姆·里德尔那双眼睛，哈利看到了什么。他借机踩着桌子借力，用力将汤姆翻倒在下。哈利这次终于看清了。他终于撕开了汤姆一直以来伪装的所谓“爱意”：那栖伏于汤姆胸腔内不断跳动的心脏，本应灌满鲜血，如今却欲壑难填。而他们之间建立的羁绊，没有成为连结彼此的纽带，却变成了刺痛他的荆棘。哈利对汤姆下手的力气更重了，生生在其脖上掐出了痕迹。他感觉到自己身体从未有过如此之悲伤，以至于撕心裂肺，痛彻心扉。豆大的泪珠不断从眼眶滑落……他栽倒在了一个永远不会知晓“爱”的怪物身上。</p>\n"
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>经常给自己下带有“必须”的命令，你必须活下去，你必须上完大学，你必须想办法生存，必须竭尽全力，因为一失足你就会摔下去，再也起不来，就这样浑浑噩噩的，但仍然听从着这样强制的命令，把自己活成了自己的奴隶，不明白生存的意义，但总想着会有所改变，毕竟我现在挺开心的不是吗，我拥有那么多，只要我不再抛弃掉。</p>\n"
+  },
+  {
+    "slug": "03",
+    "title": "一言 03",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>“那你待在屋子里干什么。”</p>\n<p>“躺着，发呆。我在床上看着天花板，那时候脑袋里几乎什么都没有，只有我看到的，有点昏暗的天花板，熄灭的灯，蓝色的墙壁，木头的门，在我思绪里一帧一帧的，就像幻灯片，翻过，翻过……我抬起手，五指张开，覆盖在我眼前的天花板上，它们交错着变得模糊又清晰，我觉得很温暖，小小的空间，而我躺在里面，昏暗，幸福。”</p>\n<p>“听上去就像妈妈的子宫。”</p>\n<p>“……确实有点像，但是为什么呢？”</p>\n"
+  },
+  {
+    "slug": "02",
+    "title": "一言 02",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>苍天浑浊，漫无边际。荒草漫野。他步履蹒跚，愈陷愈深。</p>\n"
+  },
+  {
+    "slug": "01",
+    "title": "一言 01",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
   },
   {
     "slug": "w-2611-us-china-ai",

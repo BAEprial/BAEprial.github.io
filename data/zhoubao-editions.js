@@ -183,10 +183,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 2,
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "range": [
       "2026-12-01",
-      "2026-12-01"
+      "2026-12-02"
     ],
     "stories": [
       {
@@ -367,6 +367,64 @@ window.GOBI_ZHOUBAO = [
           "外网热点",
           "书评",
           "美国南方"
+        ]
+      },
+      {
+        "slug": "paper-2611-37452",
+        "title": "When Does Temporal Grounding Help Video Reasoning?",
+        "dek": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the…",
+        "excerpt": "这篇在做什么 Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not d",
+        "date": "2026-12-02",
+        "section": "temporally-grounded-reasoning",
+        "arxiv": "2611.37452",
+        "tags": [
+          "ai生成",
+          "论文",
+          "temporally-grounded-reasoning",
+          "tgr-models",
+          "grounding-reliance"
+        ]
+      },
+      {
+        "slug": "paper-2611-41434",
+        "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+        "dek": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more…",
+        "excerpt": "这篇在做什么 Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluat",
+        "date": "2026-12-02",
+        "section": "综合",
+        "arxiv": "2611.41434",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-02428",
+        "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+        "dek": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded bo…",
+        "excerpt": "这篇在做什么 Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds a",
+        "date": "2026-12-02",
+        "section": "综合",
+        "arxiv": "2612.02428",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-02442",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "dek": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met…",
+        "excerpt": "这篇在做什么 The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the m",
+        "date": "2026-12-02",
+        "section": "agent-harnesses",
+        "arxiv": "2612.02442",
+        "tags": [
+          "ai生成",
+          "论文",
+          "agent-harnesses",
+          "frontier-models",
+          "threshold-compaction"
         ]
       }
     ]
