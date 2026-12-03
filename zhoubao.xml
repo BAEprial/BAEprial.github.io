@@ -5,8 +5,61 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-04362</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-04362</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<description>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</description>
+<content:encoded><![CDATA[<p class="article-lead">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting…</p><h2>这篇在做什么</h2><p>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.04362" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.04362" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/MirroS-Lab/EmbodiVerse" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://embodiverse.github.io" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 65 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-04349</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-04349</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<description>Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understandi…</description>
+<content:encoded><![CDATA[<p class="article-lead">Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (…</p><h2>这篇在做什么</h2><p>Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.04349" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.04349" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/cvlab-kaist/Quartet4D" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://cvlab-kaist.github.io/Quartet4D/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee, Minho Shim, Seungryong Kim<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 51 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>multimodal-large-language-models</category>
+<category>mllms</category>
+<category>3d-trajectories</category>
+</item>
+<item>
+<title>Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-03216</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-03216</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<description>Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model</description>
+<content:encoded><![CDATA[<p class="article-lead">Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extendin…</p><h2>这篇在做什么</h2><p>Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.03216" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.03216" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/ernie-research/Beers" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://ernie-research.github.io/Beers/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 62 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>vision-language-models-vlms</category>
+<category>unified-multimodal-models-umms</category>
+<category>diffusion-backbones</category>
+</item>
+<item>
+<title>3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-01413</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-01413</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<description>3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities</description>
+<content:encoded><![CDATA[<p class="article-lead">Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation incre…</p><h2>这篇在做什么</h2><p>Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.01413" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.01413" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/OpenDCAI/GameFactory-3A" target="_blank" rel="noopener">GitHub</a></li></ul><p class="paper-source">作者：Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua<br>发布于 2026-12-01 · 推荐于 2026-12-03 · 52 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>large-language-models</category>
+<category>multimodal-generative-models</category>
+<category>llm-based-agents</category>
+</item>
 <item>
 <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-02442</link>
@@ -352,50 +405,6 @@
 <category>论文</category>
 <category>医疗多模态</category>
 <category>多模态</category>
-</item>
-<item>
-<title>ACAP：把一台机器人拆成一组会写代码的常驻智能体</title>
-<link>https://baeprial.github.io/post.html?p=paper-2611-31205</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-31205</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<description>一组常驻智能体各管一个控制组，真机任务耗时降 28.2%。</description>
-<content:encoded><![CDATA[<p class="article-lead">不是一个大模型管整台机器人，而是一组常驻编码智能体各管一个控制组，再用 hyper-agent 协调物理依赖。</p>
-<h2>这篇在做什么</h2>
-<p>单个编码智能体负责整台机器人时，本来可以并行的工作会被串行拖慢。ACAP 把机器人组织成智能体团队：每个成员负责一个可配置控制组，比如机械臂加夹爪、躯干加底盘，各自推理并执行；hyper-agent 负责任务分配、依赖协调，并在 lead 与 member 之间动态分配控制权。</p>
-<h2>关键结论</h2>
-<ul><li>72 次真机 rollout、覆盖 25 种任务与平台：相对单智能体 Direct Policy，任务均衡耗时降低 28.2%；</li><li>8 个协作场景全部优于固定委派（Fixed Delegation）；</li><li>追加的 90 次 rollout 在 6 个任务上也优于 Direct；同一套成员接口还用于底盘加躯干的移动操作。</li></ul>
-<h2>为什么值得看</h2>
-<p>「智能体团队」过去多在软件里讲故事，这篇给的是真机时间成本和一个可复用的成员接口。</p>
-<h2>原文与资源</h2>
-<ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.31205" target="_blank" rel="noopener">arXiv 2611.31205</a></li><li><a href="https://huggingface.co/papers/2611.31205" target="_blank" rel="noopener">Hugging Face Papers</a></li><li><a href="https://projects.zxhezexin.com/acap" target="_blank" rel="noopener">项目页</a></li></ul>
-<p class="paper-source">作者：Zexin He, Rui Li, Yushi Lan, Chengkai Jin, Zhi Hou, Xingang Pan<br>发布于 2026-11-23 · 推荐于 2026-11-26 · Hugging Face 日榜 2026-11-25 · 63 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>智能体</category>
-<category>机器人</category>
-</item>
-<item>
-<title>Loom Attention：让 Transformer 在每个 token 上重新接线</title>
-<link>https://baeprial.github.io/post.html?p=paper-2611-30634</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-30634</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<description>每个 token 都能重新接线：竖直注意力当第二残差流。</description>
-<content:encoded><![CDATA[<p class="article-lead">把「头与头之间的竖直注意力」做成第二条残差流——每一层、每个 token 都能重新决定用哪些头的输出。</p>
-<h2>这篇在做什么</h2>
-<p>循环层和残差改造大多只是把同一套权重多用几次。这篇提出 loom attention：一个头在计算自己的 query、key、value 之前，先对更早的头做一次竖直注意力，再对 token 做常规的水平注意力。竖直方向用归一化加门控的线性注意力实现，把前面头的输出压进一个 per-token 矩阵记忆，它同时充当第二条残差流。</p>
-<h2>关键结论</h2>
-<ul><li>LoomFormer 是双流结构：向量流管控制，矩阵流管内容，两条流分工明确；</li><li>同 300B token、仅增加约 2% FLOPs，LoomPythia-2.8B 的下游平均增益约为 mHC-Pythia-2.8B 的 1.6 倍；</li><li>0-shot 追平 Pythia-12B、5-shot 反超；对比对象还包括 MUDDFormer、AttnRes 等残差流基线，对方用了 1.7–2.8 倍算力。</li></ul>
-<h2>为什么值得看</h2>
-<p>结构改动小、算力账算得清，还开源了代码。这种「加一点结构换稳定增益」的论文，比再堆一个 trick 更值得存档。</p>
-<h2>原文与资源</h2>
-<ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.30634" target="_blank" rel="noopener">arXiv 2611.30634</a></li><li><a href="https://huggingface.co/papers/2611.30634" target="_blank" rel="noopener">Hugging Face Papers</a></li><li><a href="https://github.com/Caiyun-AI/LoomFormer" target="_blank" rel="noopener">代码 Caiyun-AI/LoomFormer</a></li></ul>
-<p class="paper-source">作者：Da Xiao, Qingye Meng, Shengping Li, Xingyuan Yuan<br>发布于 2026-11-23 · 推荐于 2026-11-26 · Hugging Face 日榜 2026-11-25 · 92 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>注意力机制</category>
-<category>架构</category>
 </item>
 </channel>
 </rss>

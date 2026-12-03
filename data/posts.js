@@ -1,5 +1,82 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-04362",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "date": "2026-12-03",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.04362",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "body": "<p class=\"article-lead\">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting…</p><h2>这篇在做什么</h2><p>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04362\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04362\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/MirroS-Lab/EmbodiVerse\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://embodiverse.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 65 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-04349",
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "date": "2026-12-03",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "multimodal-large-language-models",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.04349",
+    "tags": [
+      "ai生成",
+      "论文",
+      "multimodal-large-language-models",
+      "mllms",
+      "3d-trajectories"
+    ],
+    "summary": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understandi…",
+    "body": "<p class=\"article-lead\">Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (…</p><h2>这篇在做什么</h2><p>Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04349\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04349\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/Quartet4D\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/Quartet4D/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee, Minho Shim, Seungryong Kim<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 51 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-03216",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "date": "2026-12-03",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "vision-language-models-vlms",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.03216",
+    "tags": [
+      "ai生成",
+      "论文",
+      "vision-language-models-vlms",
+      "unified-multimodal-models-umms",
+      "diffusion-backbones"
+    ],
+    "summary": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "body": "<p class=\"article-lead\">Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extendin…</p><h2>这篇在做什么</h2><p>Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03216\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03216\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/ernie-research/Beers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://ernie-research.github.io/Beers/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 62 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-01413",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "date": "2026-12-03",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "large-language-models",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.01413",
+    "tags": [
+      "ai生成",
+      "论文",
+      "large-language-models",
+      "multimodal-generative-models",
+      "llm-based-agents"
+    ],
+    "summary": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "body": "<p class=\"article-lead\">Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation incre…</p><h2>这篇在做什么</h2><p>Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.01413\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.01413\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/OpenDCAI/GameFactory-3A\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua<br>发布于 2026-12-01 · 推荐于 2026-12-03 · 52 ↑</p>"
+  },
+  {
     "slug": "paper-2612-02442",
     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
     "date": "2026-12-02",

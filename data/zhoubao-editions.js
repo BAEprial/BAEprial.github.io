@@ -183,10 +183,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 2,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "range": [
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-03"
     ],
     "stories": [
       {
@@ -425,6 +425,67 @@ window.GOBI_ZHOUBAO = [
           "agent-harnesses",
           "frontier-models",
           "threshold-compaction"
+        ]
+      },
+      {
+        "slug": "paper-2612-01413",
+        "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+        "dek": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation incre…",
+        "excerpt": "这篇在做什么 Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the lo",
+        "date": "2026-12-03",
+        "section": "large-language-models",
+        "arxiv": "2612.01413",
+        "tags": [
+          "ai生成",
+          "论文",
+          "large-language-models",
+          "multimodal-generative-models",
+          "llm-based-agents"
+        ]
+      },
+      {
+        "slug": "paper-2612-03216",
+        "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+        "dek": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extendin…",
+        "excerpt": "这篇在做什么 Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. ",
+        "date": "2026-12-03",
+        "section": "vision-language-models-vlms",
+        "arxiv": "2612.03216",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-models-vlms",
+          "unified-multimodal-models-umms",
+          "diffusion-backbones"
+        ]
+      },
+      {
+        "slug": "paper-2612-04349",
+        "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+        "dek": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (…",
+        "excerpt": "这篇在做什么 Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and whi",
+        "date": "2026-12-03",
+        "section": "multimodal-large-language-models",
+        "arxiv": "2612.04349",
+        "tags": [
+          "ai生成",
+          "论文",
+          "multimodal-large-language-models",
+          "mllms",
+          "3d-trajectories"
+        ]
+      },
+      {
+        "slug": "paper-2612-04362",
+        "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+        "dek": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting…",
+        "excerpt": "这篇在做什么 Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first l",
+        "date": "2026-12-03",
+        "section": "综合",
+        "arxiv": "2612.04362",
+        "tags": [
+          "ai生成",
+          "论文"
         ]
       }
     ]
