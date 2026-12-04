@@ -1,5 +1,79 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-03907",
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "date": "2026-12-04",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.03907",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "body": "<p class=\"article-lead\">Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficie…</p><h2>这篇在做什么</h2><p>Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03907\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03907\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/zgcagi/Recurloop\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He<br>发布于 2026-12-02 · 推荐于 2026-12-04 · 77 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-01618",
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "date": "2026-12-04",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "unified-foundation-model",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.01618",
+    "tags": [
+      "ai生成",
+      "论文",
+      "unified-foundation-model",
+      "multimodal-creation",
+      "asymmetrical-mixture-of-transformer"
+    ],
+    "summary": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "body": "<p class=\"article-lead\">We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving cont…</p><h2>这篇在做什么</h2><p>We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.01618\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.01618\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/WeChatCV/WeGen2\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://wechatcv.github.io/WeGen2/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 87 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-00725",
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "date": "2026-12-04",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "multimodal-large-language-models-mllms",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.00725",
+    "tags": [
+      "ai生成",
+      "论文",
+      "multimodal-large-language-models-mllms",
+      "embodied-agents",
+      "frontier-mllms"
+    ],
+    "summary": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "body": "<p class=\"article-lead\">As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than int…</p><h2>这篇在做什么</h2><p>As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.00725\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.00725\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/r1234chen/PuzzleMixEscape\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://r1234chen.github.io/PuzzleMixEscape/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Ran Chen, Haodong Wang, Haojian Huang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 73 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-41659",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "date": "2026-12-04",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.41659",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "body": "<p class=\"article-lead\">GUI tasks require repeated visual grounding, whose efficiency is key to completion time.</p><h2>这篇在做什么</h2><p>GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.41659\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.41659\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/DANG-ai/ScreenSpot-Efficiency-Code\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://dang-ai.github.io/ScreenSpot-Efficiency/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng, Chuang Wang, Hengrui Kang, Zhutao Lv, Junyan Ye, Conghui He, Weijia Li<br>发布于 2026-11-30 · 推荐于 2026-12-04 · 128 ↑</p>"
+  },
+  {
     "slug": "paper-2612-04362",
     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
     "date": "2026-12-03",

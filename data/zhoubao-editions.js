@@ -183,10 +183,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 2,
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "range": [
       "2026-12-01",
-      "2026-12-03"
+      "2026-12-04"
     ],
     "stories": [
       {
@@ -483,6 +483,64 @@ window.GOBI_ZHOUBAO = [
         "date": "2026-12-03",
         "section": "综合",
         "arxiv": "2612.04362",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2611-41659",
+        "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+        "dek": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time.",
+        "excerpt": "这篇在做什么 GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended re",
+        "date": "2026-12-04",
+        "section": "综合",
+        "arxiv": "2611.41659",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-00725",
+        "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "dek": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than int…",
+        "excerpt": "这篇在做什么 As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably a",
+        "date": "2026-12-04",
+        "section": "multimodal-large-language-models-mllms",
+        "arxiv": "2612.00725",
+        "tags": [
+          "ai生成",
+          "论文",
+          "multimodal-large-language-models-mllms",
+          "embodied-agents",
+          "frontier-mllms"
+        ]
+      },
+      {
+        "slug": "paper-2612-01618",
+        "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+        "dek": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving cont…",
+        "excerpt": "这篇在做什么 We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model struc",
+        "date": "2026-12-04",
+        "section": "unified-foundation-model",
+        "arxiv": "2612.01618",
+        "tags": [
+          "ai生成",
+          "论文",
+          "unified-foundation-model",
+          "multimodal-creation",
+          "asymmetrical-mixture-of-transformer"
+        ]
+      },
+      {
+        "slug": "paper-2612-03907",
+        "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+        "dek": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficie…",
+        "excerpt": "这篇在做什么 Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superp",
+        "date": "2026-12-04",
+        "section": "综合",
+        "arxiv": "2612.03907",
         "tags": [
           "ai生成",
           "论文"

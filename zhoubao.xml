@@ -5,8 +5,58 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Recurloop Transformer: Superposition Across Depth and Tokens</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-03907</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-03907</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<description>Recurloop Transformer: Superposition Across Depth and Tokens</description>
+<content:encoded><![CDATA[<p class="article-lead">Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficie…</p><h2>这篇在做什么</h2><p>Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.03907" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.03907" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/zgcagi/Recurloop" target="_blank" rel="noopener">GitHub</a></li></ul><p class="paper-source">作者：Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He<br>发布于 2026-12-02 · 推荐于 2026-12-04 · 77 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-01618</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-01618</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<description>WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</description>
+<content:encoded><![CDATA[<p class="article-lead">We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving cont…</p><h2>这篇在做什么</h2><p>We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.01618" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.01618" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/WeChatCV/WeGen2" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://wechatcv.github.io/WeGen2/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 87 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>unified-foundation-model</category>
+<category>multimodal-creation</category>
+<category>asymmetrical-mixture-of-transformer</category>
+</item>
+<item>
+<title>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-00725</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-00725</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<description>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act</description>
+<content:encoded><![CDATA[<p class="article-lead">As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than int…</p><h2>这篇在做什么</h2><p>As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.00725" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.00725" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/r1234chen/PuzzleMixEscape" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://r1234chen.github.io/PuzzleMixEscape/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Ran Chen, Haodong Wang, Haojian Huang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 73 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>multimodal-large-language-models-mllms</category>
+<category>embodied-agents</category>
+<category>frontier-mllms</category>
+</item>
+<item>
+<title>Time to Ground: Can GUI Grounding Match Human Efficiency?</title>
+<link>https://baeprial.github.io/post.html?p=paper-2611-41659</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-41659</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<description>Time to Ground: Can GUI Grounding Match Human Efficiency?</description>
+<content:encoded><![CDATA[<p class="article-lead">GUI tasks require repeated visual grounding, whose efficiency is key to completion time.</p><h2>这篇在做什么</h2><p>GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.41659" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/DANG-ai/ScreenSpot-Efficiency-Code" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://dang-ai.github.io/ScreenSpot-Efficiency/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng, Chuang Wang, Hengrui Kang, Zhutao Lv, Junyan Ye, Conghui He, Weijia Li<br>发布于 2026-11-30 · 推荐于 2026-12-04 · 128 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
 <item>
 <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-04362</link>
@@ -337,74 +387,6 @@
 <category>ai生成</category>
 <category>中文热点</category>
 <category>社会</category>
-</item>
-<item>
-<title>被「间谍」罪名夺走的三年：成蕾的自由与失去</title>
-<link>https://baeprial.github.io/post.html?p=c-2611-cheng-lei</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2611-cheng-lei</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>端传媒报道成蕾的回忆录：这位前中国官媒主播 2020 年被以「为境外非法提供国家秘密」带走，关押三年后于 2023 年获释返澳。文章讲她失去的三年、审讯与监禁的细节，以及出狱之后重新学习「自由」的过程。</description>
-<content:encoded><![CDATA[<p class="article-lead">三年之后，她要重新学习怎么过普通的一天。</p><h2>这篇在讲什么</h2><p>围绕成蕾回忆录的书讯与访谈：从 2020 年被带走，到 2023 年获释返澳，再到出狱后的生活重建。</p><h2>关键信息</h2><ul><li>2020 年被拘留，罪名是「为境外非法提供国家秘密」。</li><li>2023 年获释并返回澳大利亚。</li><li>文章以当事人叙述为主，涉及审讯、监禁与心理状态。</li></ul><h2>为什么值得看</h2><p>它提供的是个体视角的一手材料，读的时候请注意区分叙述与事实认定。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://theinitium.com/20261130-mainlan-cheng-lei-a-memoir-of-freedom/" target="_blank" rel="noopener">端传媒</a></li></ul><p class="paper-source">来源：端传媒 · 2026.11.30</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>政治</category>
-</item>
-<item>
-<title>从「存起来」到「跑起来」：用 AI 卡片工作台盘活旧笔记</title>
-<link>https://baeprial.github.io/post.html?p=c-2611-ai-cards</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2611-ai-cards</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>少数派作者王树义写的工作流：笔记软件里堆了几年的卡片，真正的价值不在存档，而在被调用。文章示范用 AI 卡片工作台把旧笔记检索、重组、再生成，让「收藏」变成「产出」。</description>
-<content:encoded><![CDATA[<p class="article-lead">笔记的问题从来不是存不下，而是想不起来。</p><h2>这篇在讲什么</h2><p>一篇实操型长文，讲如何用 AI 把已有卡片笔记重新组织成可用的写作与研究素材。</p><h2>关键信息</h2><ul><li>核心思路：把笔记从「档案」变成「可查询的上下文」。</li><li>作者给了完整的工具链与提示词流程。</li><li>适合已经有卡片积累、但很少回看的人。</li></ul><h2>为什么值得看</h2><p>它把「AI 辅助写作」落到具体操作，而不是停留在概念。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://sspai.com/post/119669" target="_blank" rel="noopener">少数派</a></li></ul><p class="paper-source">来源：少数派 · 王树义</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>AI</category>
-</item>
-<item>
-<title>Mixture-of-Loops：循环之间到底该传什么</title>
-<link>https://baeprial.github.io/post.html?p=paper-2611-34923</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-34923</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<description>循环之间传 KV 而不是残差：更省，还能超出训练循环解码。</description>
-<content:encoded><![CDATA[<p class="article-lead">循环 Transformer 的瓶颈不是循环次数，而是相邻循环之间传递的信息形式。这篇把 KV 当成跨深度的记忆。</p>
-<h2>这篇在做什么</h2>
-<p>现有循环层复用同一组权重换取表达力，代价是效率。MoLT 把 key/value 当作可在不同深度与循环间选择性复用的记忆：MoLT-R 保留残差流、跨循环读局部 KV；MoLT-KV 则从 embedding 重新开始，在当前循环读局部 KV、在更早位置读前序循环的记忆 KV。</p>
-<h2>关键结论</h2>
-<ul><li>MoLT-KV 去掉了「同位置跨循环依赖」，配合 loop forcing 可以并行训练；</li><li>因此能做到超出训练循环数的单遍 MoL 解码；</li><li>U-MoLT 把「记忆构建」和「预测读出」分开，跳过不用的解码层而不改变预测，用来平衡效率与质量。</li></ul>
-<h2>为什么值得看</h2>
-<p>它把「循环」从一个玄学超参变成可分析的信息通路问题。对想改深层结构的人，这是一个清晰的出发点。</p>
-<h2>原文与资源</h2>
-<ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.34923" target="_blank" rel="noopener">arXiv 2611.34923</a></li><li><a href="https://huggingface.co/papers/2611.34923" target="_blank" rel="noopener">Hugging Face Papers</a></li><li><a href="https://github.com/hustvl/MoLT" target="_blank" rel="noopener">代码 hustvl/MoLT</a></li></ul>
-<p class="paper-source">作者：Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, Bo Wang, Xiang Bai<br>发布于 2026-11-25 · 推荐于 2026-11-27 · Hugging Face 日榜 2026-11-26 · 70 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>循环Transformer</category>
-<category>架构</category>
-</item>
-<item>
-<title>Sage-Med：先承认医疗多模态不如通用模型，再谈怎么追</title>
-<link>https://baeprial.github.io/post.html?p=paper-2611-34575</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2611-34575</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<description>先自曝医疗多模态打不过通用模型，再用 35B 的课程学习去追。</description>
-<content:encoded><![CDATA[<p class="article-lead">35B 医疗多模态模型，但真正的贡献是那份不太好看的评测：现有医疗 MLLM 普遍打不过通用前沿模型。</p>
-<h2>这篇在做什么</h2>
-<p>作者先做系统评测，得到几个反直觉结论：医疗多模态大模型在多项医疗任务上不如通用前沿模型；扩大参数主要提升文本能力，而不是多模态感知；打开推理模式也补不上视觉差距。随后给出 Sage-Med-Preview：35B 总参数、3B 激活，从 3.227 亿条候选记录做分阶段清洗，再走医疗预训练、分阶段监督微调、自适应强化学习的课程。</p>
-<h2>关键结论</h2>
-<ul><li>阶段式监督精修和自适应强化学习都带来稳定、可复现的阶段性增益；</li><li>视觉理解与医疗语言能力同步提升，而不是只涨文本；</li><li>与 77 个模型对比（摘要在此处截断）显示它在医疗多模态任务上占优。</li></ul>
-<h2>为什么值得看</h2>
-<p>医疗大模型论文很少先自曝短板。这种「先证伪、再缩放」的写法本身值得学。</p>
-<h2>原文与资源</h2>
-<ul class="paper-links"><li><a href="https://arxiv.org/abs/2611.34575" target="_blank" rel="noopener">arXiv 2611.34575</a></li><li><a href="https://huggingface.co/papers/2611.34575" target="_blank" rel="noopener">Hugging Face Papers</a></li><li><a href="https://github.com/Sage-Med/Sage-Med-Preview" target="_blank" rel="noopener">代码 Sage-Med/Sage-Med-Preview</a></li><li><a href="https://sage-med-preview.github.io/" target="_blank" rel="noopener">项目页</a></li></ul>
-<p class="paper-source">作者：Med Team, Ming Hu, Cheng Tang, Wei Li, Rongbin Li, Feilong Tang 等<br>发布于 2026-11-25 · 推荐于 2026-11-27 · Hugging Face 日榜 2026-11-26 · 80 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>医疗多模态</category>
-<category>多模态</category>
 </item>
 </channel>
 </rss>
