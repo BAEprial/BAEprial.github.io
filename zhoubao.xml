@@ -5,8 +5,58 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-05524</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-05524</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description>AnyFlow 2.</description>
+<content:encoded><![CDATA[<p class="article-lead">Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distribu…</p><h2>这篇在做什么</h2><p>Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.05524" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.05524" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://nvlabs.github.io/AnyFlow/2.0/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 45 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>joint-trajectory-and-distribution-distillation</category>
+<category>few-step-diffusion-models</category>
+<category>distributional-drift</category>
+</item>
+<item>
+<title>From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-05163</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-05163</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description>From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training</description>
+<content:encoded><![CDATA[<p class="article-lead">Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.</p><h2>这篇在做什么</h2><p>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.05163" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.05163" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://xpeng-robotics.github.io/EviPilot" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, Weizhen Li, Lei Yi, Wenwei Zhang, Jing Li, Yixiao Ge<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 39 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>Grounded Policy Learning for Computer Use Agents</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-04357</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-04357</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description>Grounded Policy Learning for Computer Use Agents</description>
+<content:encoded><![CDATA[<p class="article-lead">Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate re…</p><h2>这篇在做什么</h2><p>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.04357" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.04357" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/yanghyeonseo/GPL" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://gpl.hsyang.com/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin<br>发布于 2026-12-02 · 推荐于 2026-12-05 · 35 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>multi-modal-large-language-models</category>
+<category>computer-use-agents-cuas</category>
+<category>imitation-learning</category>
+</item>
+<item>
+<title>USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-03411</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-03411</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description>USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</description>
+<content:encoded><![CDATA[<p class="article-lead">Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects tha…</p><h2>这篇在做什么</h2><p>Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.03411" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.03411" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/NVlabs/USDCraft" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://nvlabs.github.io/USDCraft/v2/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang<br>发布于 2026-12-02 · 推荐于 2026-12-05 · 42 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
 <item>
 <title>Recurloop Transformer: Superposition Across Depth and Tokens</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-03907</link>
@@ -339,54 +389,6 @@
 <category>ai生成</category>
 <category>外网热点</category>
 <category>文化</category>
-</item>
-<item>
-<title>读叔本华：世界是意志，也是表象</title>
-<link>https://baeprial.github.io/post.html?p=w-2611-schopenhauer</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2611-schopenhauer</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>Aeon 的长文导读：叔本华在《作为意志和表象的世界》里，把世界的底层看作一股盲目、无休止的求生意志。作者 David Bather Woods 解释这套形而上学如何成立，以及它为何在出版后几十年才真正影响欧洲思想，包括尼采。</description>
-<content:encoded><![CDATA[<p class="article-lead">「世界是我的表象」之后，叔本华又加了一句更沉的：它也是意志。</p><h2>这篇在讲什么</h2><p>一篇面向普通读者的哲学导读，围绕叔本华的代表作展开：我们经验到的世界是表象，而表象背后是一种没有目的、不断欲求的意志。</p><h2>关键信息</h2><ul><li>叔本华把「意志」放在物自体位置，痛苦与无聊由此推导。</li><li>这本书初版时少人问津，几十年后才获得广泛影响。</li><li>文章也交代了它对尼采等人的作用。</li></ul><h2>为什么值得看</h2><p>不长，但足以把「悲观主义」从标签还原成一套论证。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation" target="_blank" rel="noopener">Aeon</a></li></ul><p class="paper-source">来源：Aeon · David Bather Woods</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>社会</category>
-</item>
-<item>
-<title>AI 从我们身上学习，那我们怎么向 AI 学习？</title>
-<link>https://baeprial.github.io/post.html?p=w-2611-ai-learns</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2611-ai-learns</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>MIT 科技评论提出的反向问题：通常说 AI 从人类数据里学习，但人类如何理解模型那些反直觉的结论？文章介绍研究者正在做的可解释性工具，试图把模型的判断翻译成人能检验的理由。</description>
-<content:encoded><![CDATA[<p class="article-lead">AI 的解释不该只是「因为模型这么说」，而要是人能用上的理由。</p><h2>这篇在讲什么</h2><p>文章从「AI 从人类数据中学习」这个常见说法出发，反过来问：人类能不能从 AI 的推理过程中学到东西？记者走访了做可解释性研究的团队，他们的目标不是让模型更会说话，而是让模型的结论可被人类核查。</p><h2>关键信息</h2><ul><li>重点不在「模型说了什么」，而在「凭什么这样说」。</li><li>可解释性工具正在从研究演示走向可用的产品形态。</li><li>文章提醒：解释本身也要被评估，否则容易变成另一种包装。</li></ul><h2>为什么值得看</h2><p>它把「解释」当成工程问题而不是哲学问题，适合关心 AI 可信度、以及人和模型如何协作的人。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/" target="_blank" rel="noopener">MIT Technology Review</a></li></ul><p class="paper-source">来源：MIT Technology Review · 2026.11.30</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>AI</category>
-</item>
-<item>
-<title>20 年间，全球天然林净减少 1.77 亿公顷</title>
-<link>https://baeprial.github.io/post.html?p=c-2611-natural-forest</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2611-natural-forest</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>武汉大学团队在《自然·通讯》发表研究，用卫星遥感估算 2001–2020 年全球天然林净损失 1.77 亿公顷。损失模式因地而异：热带和北方森林以野火为主，林缘地带以砍伐为主，温带则是天然林被人工林取代。</description>
-<content:encoded><![CDATA[<p class="article-lead">树没有一起消失，而是按地区以不同方式消失。</p><h2>这篇在讲什么</h2><p>一项基于卫星遥感的全球森林核算研究，给出了 20 年尺度的天然林净损失与区域差异。</p><h2>关键信息</h2><ul><li>2001–2020 年天然林净损失约 1.77 亿公顷。</li><li>热带、北方森林主要为野火；林缘为砍伐；温带为人工林替代。</li><li>地上生物量损失：砍伐约 170 亿吨、退化约 50 亿吨。</li></ul><h2>为什么值得看</h2><p>「净损失」比「砍伐面积」更接近真实，区域归因也方便对照政策。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86026" target="_blank" rel="noopener">Solidot</a></li><li><a href="https://www.nature.com/articles/s41467-026-79743-8" target="_blank" rel="noopener">Nature Communications</a></li></ul><p class="paper-source">来源：Solidot · 武汉大学研究</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>科技</category>
-</item>
-<item>
-<title>黄金与瘟疫：金价攀升背后，传染病的死亡阴影</title>
-<link>https://baeprial.github.io/post.html?p=c-2611-gold-plague</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2611-gold-plague</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>纽约时报的调查：疫情后投资者大量囤金，金价涨到原来的近三倍；为满足需求，三大洲的偏远矿业城镇急速扩张，结核病等传染病随之激增。核心讽刺在于——人们为规避不稳定而买金，却在无意中制造了新的不稳定。</description>
-<content:encoded><![CDATA[<p class="article-lead">为了躲开风险而买的金子，最后把风险带到了矿上。</p><h2>这篇在讲什么</h2><p>纽时记者走访巴布亚新几内亚等地矿区，追踪金价上涨与当地传染病流行之间的链条。</p><h2>关键信息</h2><ul><li>疫情期间金价升至约三倍，矿业城镇人口快速膨胀。</li><li>结核病是全球致死人数最多的传染病，矿区成为高发地带。</li><li>文章还指出金价高企时行业监管与约束机制出现失效。</li></ul><h2>为什么值得看</h2><p>它把一条宏大叙事——避险资产——落到了具体的人身上，调查方法也值得学。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/world/20261130/gold-prices-mining-disease-tuberculosis-malaria-ebola/" target="_blank" rel="noopener">纽约时报中文网</a></li></ul><p class="paper-source">来源：纽约时报中文网 · Justin Scheck</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>社会</category>
 </item>
 </channel>
 </rss>

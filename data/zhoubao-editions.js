@@ -183,10 +183,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 2,
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "range": [
       "2026-12-01",
-      "2026-12-04"
+      "2026-12-05"
     ],
     "stories": [
       {
@@ -544,6 +544,64 @@ window.GOBI_ZHOUBAO = [
         "tags": [
           "ai生成",
           "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-03411",
+        "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+        "dek": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects tha…",
+        "excerpt": "这篇在做什么 Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical mo",
+        "date": "2026-12-05",
+        "section": "综合",
+        "arxiv": "2612.03411",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-04357",
+        "title": "Grounded Policy Learning for Computer Use Agents",
+        "dek": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate re…",
+        "excerpt": "这篇在做什么 Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for ",
+        "date": "2026-12-05",
+        "section": "multi-modal-large-language-models",
+        "arxiv": "2612.04357",
+        "tags": [
+          "ai生成",
+          "论文",
+          "multi-modal-large-language-models",
+          "computer-use-agents-cuas",
+          "imitation-learning"
+        ]
+      },
+      {
+        "slug": "paper-2612-05163",
+        "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+        "dek": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.",
+        "excerpt": "这篇在做什么 Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine the",
+        "date": "2026-12-05",
+        "section": "综合",
+        "arxiv": "2612.05163",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-05524",
+        "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+        "dek": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distribu…",
+        "excerpt": "这篇在做什么 Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer",
+        "date": "2026-12-05",
+        "section": "joint-trajectory-and-distribution-distillation",
+        "arxiv": "2612.05524",
+        "tags": [
+          "ai生成",
+          "论文",
+          "joint-trajectory-and-distribution-distillation",
+          "few-step-diffusion-models",
+          "distributional-drift"
         ]
       }
     ]
