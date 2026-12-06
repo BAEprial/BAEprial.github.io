@@ -1,5 +1,82 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-06310",
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "date": "2026-12-06",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "video-editing-models",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.06310",
+    "tags": [
+      "ai生成",
+      "论文",
+      "video-editing-models",
+      "pretrained-video-generation-models",
+      "source-tokens"
+    ],
+    "summary": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "body": "<p class=\"article-lead\">Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co…</p><h2>这篇在做什么</h2><p>Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.06310\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.06310\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://cornell-vailab.github.io/DnA/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 34 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05439",
+    "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+    "date": "2026-12-06",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "fine-grained-vehicle-recognition",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05439",
+    "tags": [
+      "ai生成",
+      "论文",
+      "fine-grained-vehicle-recognition",
+      "multi-view-dataset",
+      "reinforcement-learning"
+    ],
+    "summary": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+    "body": "<p class=\"article-lead\">Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three…</p><h2>这篇在做什么</h2><p>Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce \\datasetname, a multi-view dataset of parked ground vehicles photographed by a drone at varying elevation angles and flight altitudes. It provides vehicle crops with brand and model labels and links views of the same car to vehicle-relative camera positions. Spatial maps of recognition accuracy show that informative viewing regions can differ even between models of the same brand. This motivates a reinforcement learning framework for active recognition on recorded views. In replay, a shared recognizer combines the acquired images, and a policy uses its predictions and the supplied camera positions to select a viewpoint before its image is revealed. We evaluate accuracy as a function of view count and estimated acquisition time, including travel and capture. Learned selection improves accuracy over random acquisition, especially when only a few views are available. Brand-specific adaptation further improves recognition as observations accumulate. The dataset, analysis, and framework provide a basis for studying how drones can gather discriminative aerial evidence within a limited observation budget.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05439\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05439\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://rileyluolan.github.io/AirViewCars/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Lan Luo, Haojia Wei, Jue Chen, Ziqi Ye, Xue Jiang, Zhihang Zhong, Yue Zhou<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 27 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-03306",
+    "title": "Rethinking Active Perception with Passive VLMs",
+    "date": "2026-12-06",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "vision-language-models-vlms",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.03306",
+    "tags": [
+      "ai生成",
+      "论文",
+      "vision-language-models-vlms",
+      "active-perception",
+      "pretrained-vlms"
+    ],
+    "summary": "Rethinking Active Perception with Passive VLMs",
+    "body": "<p class=\"article-lead\">Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of vie…</p><h2>这篇在做什么</h2><p>Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before choosing its next action. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B and Muse Glimmer-30B reach 72.8% and 68.3% average task accuracy, within 0.7 and 2.5 points of their oracle-view accuracies, and on held-out scenes Qwen exceeds the strongest of five exploration baselines by 11.2 points with fewer actions. This elicitation helps when the model reasons over it, raising Qwen's accuracy over the benchmark's original setup by 5.9 points with reasoning but only 0.5 points without it. Most remaining errors come from answering incorrectly despite sufficient evidence or stopping before acquiring it, not from running out of actions. On a physical mobile manipulator, Qwen answers 66.9% of 160 questions across eight tasks, against 24.4% from the initial view and 71.9% from oracle views captured by a human operator.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03306\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03306\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Leesangoh/rethinking-active-perception-code\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://leesangoh.github.io/rethinking-active-perception/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Sangoh Lee, Sangwoo Mo, Wook-Shin Han<br>发布于 2026-12-02 · 推荐于 2026-12-06 · 29 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-02821",
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "date": "2026-12-06",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.02821",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "body": "<p class=\"article-lead\">Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.</p><h2>这篇在做什么</h2><p>Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02821\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02821\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/allenai/dr-tulu2\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://allenai.org/blog/dr-tulu2\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai<br>发布于 2026-12-01 · 推荐于 2026-12-06 · 27 ↑</p>"
+  },
+  {
     "slug": "paper-2612-05524",
     "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
     "date": "2026-12-05",

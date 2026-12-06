@@ -5,8 +5,61 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-06310</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-06310</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+<description>Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</description>
+<content:encoded><![CDATA[<p class="article-lead">Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co…</p><h2>这篇在做什么</h2><p>Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.06310" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.06310" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://cornell-vailab.github.io/DnA/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 34 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>video-editing-models</category>
+<category>pretrained-video-generation-models</category>
+<category>source-tokens</category>
+</item>
+<item>
+<title>AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-05439</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-05439</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+<description>AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition</description>
+<content:encoded><![CDATA[<p class="article-lead">Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three…</p><h2>这篇在做什么</h2><p>Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce \datasetname, a multi-view dataset of parked ground vehicles photographed by a drone at varying elevation angles and flight altitudes. It provides vehicle crops with brand and model labels and links views of the same car to vehicle-relative camera positions. Spatial maps of recognition accuracy show that informative viewing regions can differ even between models of the same brand. This motivates a reinforcement learning framework for active recognition on recorded views. In replay, a shared recognizer combines the acquired images, and a policy uses its predictions and the supplied camera positions to select a viewpoint before its image is revealed. We evaluate accuracy as a function of view count and estimated acquisition time, including travel and capture. Learned selection improves accuracy over random acquisition, especially when only a few views are available. Brand-specific adaptation further improves recognition as observations accumulate. The dataset, analysis, and framework provide a basis for studying how drones can gather discriminative aerial evidence within a limited observation budget.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.05439" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.05439" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://rileyluolan.github.io/AirViewCars/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Lan Luo, Haojia Wei, Jue Chen, Ziqi Ye, Xue Jiang, Zhihang Zhong, Yue Zhou<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 27 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>fine-grained-vehicle-recognition</category>
+<category>multi-view-dataset</category>
+<category>reinforcement-learning</category>
+</item>
+<item>
+<title>Rethinking Active Perception with Passive VLMs</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-03306</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-03306</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+<description>Rethinking Active Perception with Passive VLMs</description>
+<content:encoded><![CDATA[<p class="article-lead">Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of vie…</p><h2>这篇在做什么</h2><p>Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before choosing its next action. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B and Muse Glimmer-30B reach 72.8% and 68.3% average task accuracy, within 0.7 and 2.5 points of their oracle-view accuracies, and on held-out scenes Qwen exceeds the strongest of five exploration baselines by 11.2 points with fewer actions. This elicitation helps when the model reasons over it, raising Qwen's accuracy over the benchmark's original setup by 5.9 points with reasoning but only 0.5 points without it. Most remaining errors come from answering incorrectly despite sufficient evidence or stopping before acquiring it, not from running out of actions. On a physical mobile manipulator, Qwen answers 66.9% of 160 questions across eight tasks, against 24.4% from the initial view and 71.9% from oracle views captured by a human operator.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.03306" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.03306" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Leesangoh/rethinking-active-perception-code" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://leesangoh.github.io/rethinking-active-perception/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Sangoh Lee, Sangwoo Mo, Wook-Shin Han<br>发布于 2026-12-02 · 推荐于 2026-12-06 · 29 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>vision-language-models-vlms</category>
+<category>active-perception</category>
+<category>pretrained-vlms</category>
+</item>
+<item>
+<title>DR Tulu 2: Scaling Simulated Environments for Deep Research Agents</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-02821</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-02821</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+<description>DR Tulu 2: Scaling Simulated Environments for Deep Research Agents</description>
+<content:encoded><![CDATA[<p class="article-lead">Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.</p><h2>这篇在做什么</h2><p>Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.02821" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.02821" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/allenai/dr-tulu2" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://allenai.org/blog/dr-tulu2" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai<br>发布于 2026-12-01 · 推荐于 2026-12-06 · 27 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
 <item>
 <title>AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-05524</link>
@@ -339,56 +392,6 @@
 <category>中文热点</category>
 <category>书评</category>
 <category>民国</category>
-</item>
-<item>
-<title>火星陨石里第一次找到石榴石</title>
-<link>https://baeprial.github.io/post.html?p=c-2612-mars-garnet</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-mars-garnet</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<description>研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。</description>
-<content:encoded><![CDATA[<p class="article-lead">行星科学里最有意思的进展常常是「一块石头里的一个矿物」。</p><h2>这篇在做什么</h2><p>研究人员在火星陨石 NWA 8171 中发现了石榴石晶粒，这是首次在火星样本中确认这种矿物。石榴石的形成需要高温高压，这为火星早期壳层经历过强烈热事件提供了新线索。</p><h2>关键结论</h2><ul><li>NWA 8171 是一块火星陨石，此次分析在其矿物组合中确认了石榴石晶粒。</li><li>石榴石通常形成于高温高压的变质环境，而不是岩浆缓慢冷却的过程。</li><li>研究者保留了另一种可能：这些晶粒或许来自撞击体，而不是火星本身。</li><li>若确认来自火星，意味着火星早期壳层比此前设想经历过更强的热与压力。</li></ul><h2>为什么值得看</h2><p>行星科学里最有意思的进展常常是「一块石头里的一个矿物」。它不解释火星，但会逼着模型改一个参数，然后整条时间线都要跟着动。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86035" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>火星</category>
-<category>行星科学</category>
-</item>
-<item>
-<title>中国电动车如何在一年内改写阿根廷车市</title>
-<link>https://baeprial.github.io/post.html?p=c-2612-argentina-evs</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-argentina-evs</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<description>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。</description>
-<content:encoded><![CDATA[<p class="article-lead">值得留意的是政策顺序：先放开额度，再让市场自己选。</p><h2>这篇在做什么</h2><p>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。</p><h2>关键结论</h2><ul><li>今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。</li><li>比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。</li><li>米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。</li><li>本地汽车业警告就业受冲击，而消费者用订单投票。</li></ul><h2>为什么值得看</h2><p>值得留意的是政策顺序：先放开额度，再让市场自己选。关税在这里不是产业政策工具，而是物价工具——代价落在谁的就业上，报道没有回避。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>电动车</category>
-<category>贸易</category>
-</item>
-<item>
-<title>中美 AI 竞赛的终局，可能不是谁赢</title>
-<link>https://baeprial.github.io/post.html?p=w-2611-us-china-ai</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2611-us-china-ai</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>《外交事务》刊文讨论中美在人工智能上的「终局」：Matt Sheehan 与 Scott Singer 把技术竞争的极端后果摆上桌面，讨论在竞争停不下来的前提下，双方是否可能就风险管控达成某种最低限度的共识。</description>
-<content:encoded><![CDATA[<p class="article-lead">把「谁赢」换成「会不会一起输」，是这篇文章的起点。</p><h2>这篇在讲什么</h2><p>文章讨论中美 AI 竞争的走向，重点不在芯片或模型参数，而在双方都走到极限之后可能出现的情形：竞赛本身把风险推高，却没有对应的沟通机制。</p><h2>关键信息</h2><ul><li>作者把「技术灾难」当作需要提前讨论的现实选项，而不是科幻假设。</li><li>竞争格局下，风险管控需要双边甚至多边的最低共识。</li><li>这是政策讨论而非预测，读时要区分事实与主张。</li></ul><h2>为什么值得看</h2><p>中文语境里谈 AI 竞争多聚焦产业，这篇补上了「安全与外交」这一面。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer" target="_blank" rel="noopener">Foreign Affairs</a></li></ul><p class="paper-source">来源：Foreign Affairs · Matt Sheehan、Scott Singer</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>政治</category>
-</item>
-<item>
-<title>哈莱姆工作室博物馆馆长 Thelma Golden 将于 2027 年卸任</title>
-<link>https://baeprial.github.io/post.html?p=w-2611-thelma-golden</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2611-thelma-golden</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>Artforum 报道：执掌纽约哈莱姆工作室博物馆（Studio Museum in Harlem）多年的 Thelma Golden 将于 2027 年卸任。她任内推动新馆建设，也让这家机构成为当代艺术与黑人艺术家研究的重要坐标。</description>
-<content:encoded><![CDATA[<p class="article-lead">一个把「机构」做成「议题」的馆长，要交棒了。</p><h2>这篇在讲什么</h2><p>报道确认 Thelma Golden 将在 2027 年离开工作室博物馆馆长职位，并回顾她在任期间对机构定位与展览方向的影响。</p><h2>关键信息</h2><ul><li>卸任时间：2027 年。</li><li>她长期担任该馆馆长与首席策展人，是当代艺术界最有影响力的策展人之一。</li><li>继任者与过渡安排尚未在报道中给出完整细节。</li></ul><h2>为什么值得看</h2><p>如果你关心艺术机构的治理与策展如何塑造一座城市的文化地图，这条人事变动值得记一笔。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.artforum.com/news/thelma-golden-studio-museum-in-harlems-leader-to-step-down-1234764393/" target="_blank" rel="noopener">Artforum</a></li></ul><p class="paper-source">来源：Artforum · 2026.11</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>文化</category>
 </item>
 </channel>
 </rss>

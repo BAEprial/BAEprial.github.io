@@ -183,10 +183,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 2,
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "range": [
       "2026-12-01",
-      "2026-12-05"
+      "2026-12-06"
     ],
     "stories": [
       {
@@ -602,6 +602,67 @@ window.GOBI_ZHOUBAO = [
           "joint-trajectory-and-distribution-distillation",
           "few-step-diffusion-models",
           "distributional-drift"
+        ]
+      },
+      {
+        "slug": "paper-2612-02821",
+        "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+        "dek": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+        "excerpt": "这篇在做什么 Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions re",
+        "date": "2026-12-06",
+        "section": "综合",
+        "arxiv": "2612.02821",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-03306",
+        "title": "Rethinking Active Perception with Passive VLMs",
+        "dek": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of vie…",
+        "excerpt": "这篇在做什么 Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidenc",
+        "date": "2026-12-06",
+        "section": "vision-language-models-vlms",
+        "arxiv": "2612.03306",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-models-vlms",
+          "active-perception",
+          "pretrained-vlms"
+        ]
+      },
+      {
+        "slug": "paper-2612-05439",
+        "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+        "dek": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three…",
+        "excerpt": "这篇在做什么 Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible ",
+        "date": "2026-12-06",
+        "section": "fine-grained-vehicle-recognition",
+        "arxiv": "2612.05439",
+        "tags": [
+          "ai生成",
+          "论文",
+          "fine-grained-vehicle-recognition",
+          "multi-view-dataset",
+          "reinforcement-learning"
+        ]
+      },
+      {
+        "slug": "paper-2612-06310",
+        "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+        "dek": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co…",
+        "excerpt": "这篇在做什么 Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical",
+        "date": "2026-12-06",
+        "section": "video-editing-models",
+        "arxiv": "2612.06310",
+        "tags": [
+          "ai生成",
+          "论文",
+          "video-editing-models",
+          "pretrained-video-generation-models",
+          "source-tokens"
         ]
       }
     ]
