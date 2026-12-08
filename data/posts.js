@@ -1,5 +1,242 @@
 window.GOBI_POSTS = [
   {
+    "slug": "w-2612-retro-tech",
+    "title": "怀旧科技为什么在这一年变成主流",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 3,
+    "section": "科技",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "科技文化",
+      "消费",
+      "怀旧"
+    ],
+    "summary": "MIT Technology Review 盘点这一年的复古回潮：DVD 与蓝光、有线耳机、胶片机、拓麻歌子、街机厅一起回来了。",
+    "body": "<p class=\"article-lead\">文章里有一句话我很喜欢：「悖论式的安慰来自反抗。</p><h2>这篇在做什么</h2><p>MIT Technology Review 盘点这一年的复古回潮：DVD 与蓝光、有线耳机、胶片机、拓麻歌子、街机厅一起回来了。文章给出的解释不只是审美，还有一层与 AI 有关的疲惫——超过一半的受访者说，老是听到 AI 已经开始让人烦。</p><h2>关键结论</h2><ul><li>复古硬件在这一年集体回潮：DVD 与蓝光销量上升，有线耳机、胶片机、傻瓜机重新变成「新」的身份符号；拓麻歌子累计卖出 1 亿台，靠的是想和 Alpha 世代分享童年的「kidult」，街机厅与「无手机节」也在各地出现。</li><li>机械键盘市场从 2017 年的 7.05 亿美元长到 2025 年的 27 亿美元，预计 2026 至 2035 年每年还要增近 6%——键帽的「咔哒」本身成了卖点。</li><li>Harris Poll、4As 与 Infillion 的调查里，54% 的人说「老是听到 AI」已经开始让人烦；NBC 调查的近半数 Z 世代说想活在过去，一位受访者的说法是「那时的科技一次只做一件事」。</li><li>解释之一来自心理学家 James J. Gibson 的「affordance」：楼梯邀请你去爬，厚重的按键邀请你去按，而玻璃触屏并不邀请。</li></ul><h2>为什么值得看</h2><p>文章里有一句话我很喜欢：「悖论式的安慰来自反抗。」买一台胶片机当然拦不住 AI，但手感和声音会给人一个确认——刚才那一下，是我按下去的。这两年「复古」从一种审美变成了一种立场，大概就是因为这个。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-linux-port-hijack",
+    "title": "内核里一个跳过检查的缓存，让普通用户抢走任意 TCP 端口",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 3,
+    "section": "科技",
+    "source": "oss-security",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "Linux",
+      "内核",
+      "安全漏洞"
+    ],
+    "summary": "研究者公开了 Linux 内核里一个从 4.",
+    "body": "<p class=\"article-lead\">这类漏洞最难受的地方不是严重性，而是它安静：服务没挂、端口没报错，连接却换了主人。</p><h2>这篇在做什么</h2><p>研究者公开了 Linux 内核里一个从 4.11（2017）起就存在的端口劫持漏洞：利用 SO_REUSEPORT 快路径上缓存的那个 socket，攻击者先绑一个「不会冲突」的 IPv6-only socket 骗过检查，再绑 dual-stack socket 抢走 0.0.0.0 上的端口。不需要 root，受害者进程也不会中断，配合 SO_BINDTODEVICE 和 SO_INCOMING_CPU 还能比受害者更精准地接走新连接。</p><h2>关键结论</h2><ul><li>CVE-2026-143532，CVSS 7.8；漏洞随 4.11（2017 年）引入，7.4-rc4（2026-11-22）修复，稳定版修在 6.1.194、6.6.164、6.12.121、6.18.67、7.3.8。</li><li>成因是 SO_REUSEPORT 快路径把一个 socket 缓存下来之后不再走完整的端口冲突检查，连 SO_BINDTODEVICE 与 IPV6_V6ONLY 这类约束也一并忽略。</li><li>攻击分两步：先绑一个不可能冲突的 IPv6-only socket 占住缓存位，再绑 dual-stack socket 免检拿下 0.0.0.0 的端口，然后用 SO_BINDTODEVICE、SO_INCOMING_CPU 让内核认定它比受害者更匹配新连接，把新流量整个接走。</li><li>全程不需要特权，受害者进程照常运行、日志里也没有异常；目前没有通用缓解手段，只能升级内核，PoC 的 Python 脚本已经公开。</li></ul><h2>为什么值得看</h2><p>这类漏洞最难受的地方不是严重性，而是它安静：服务没挂、端口没报错，连接却换了主人。快路径为了性能抄近路跳过的检查，往往就是最容易漏掉的那一步；这次跳过的恰好是一个用七年的老代码。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/07/3\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-lamonte-young",
+    "title": "拉蒙特·扬：把嗡鸣当成音乐的人走了",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 3,
+    "section": "文化",
+    "source": "Artforum",
+    "url": "https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "极简主义",
+      "音乐",
+      "讣闻"
+    ],
+    "summary": "极简主义音乐的开创者拉蒙特·扬 12 月 4 日在纽约家中去世，91 岁。",
+    "body": "<p class=\"article-lead\">他生前说过一句很像笑话的话：「我死后，人们会说，他是音乐诞生以来最重要的作曲家。</p><h2>这篇在做什么</h2><p>极简主义音乐的开创者拉蒙特·扬 12 月 4 日在纽约家中去世，91 岁。Artforum 的讣闻从他 1958 年的《Trio for Strings》写到 Church Street 的 Dream House，也写到了那句他给自己准备的墓志铭式的预言。</p><h2>关键结论</h2><ul><li>他 1935 年 10 月 14 日生于爱达荷州 Bern 的一间小木屋，12 月 4 日在纽约家中去世，消息由他的学生、合作者 Jung Hee Choi 公布。</li><li>1958 年的《Trio for Strings》被很多人视为极简主义的起点；此后他用「dream chord」模仿变压器 60Hz 的嗡鸣，把持续音本身当成作曲材料。</li><li>1960 年的《Compositions 1960》里有一条是「在舞台上画一条直线，然后跟着它走」，还有一条是「把干草喂给钢琴」；1962 年他与 Marian Zazeela、Angus MacLise、Billy Name 组成 Theater of Eternal Music，John Cale 在其中拉中提琴，后来去了 Velvet Underground。</li><li>1964 年起的《The Well-Tuned Piano》在 1987 年发行了五小时版本；他与 Zazeela 在 Church Street 的 Dream House 持续数十年，也在全球四十多个地方展出过，背后有 Dia 艺术基金会的支持。Brian Eno、Lou Reed、Sonic Youth、Sunn O))) 都在他的影响名单上。</li></ul><h2>为什么值得看</h2><p>他生前说过一句很像笑话的话：「我死后，人们会说，他是音乐诞生以来最重要的作曲家。」现在这句话开始兑现了，而兑现的方式很安静——大概就是一段没有人演奏、却一直在响的嗡鸣。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2612-capitalism-asia",
+    "title": "资本主义不是欧洲的独角戏",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 3,
+    "section": "社会",
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "经济史",
+      "资本主义",
+      "亚洲"
+    ],
+    "summary": "历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。",
+    "body": "<p class=\"article-lead\">这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。</p><h2>这篇在做什么</h2><p>历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。他从亚丁、杭州、苏拉特的商人资本讲起，用信用工具、船队、城市的规模说明这套东西是多地长期共造的；再用产出份额与专利数据说明，所谓「欧洲奇迹」在统计上早已退潮。</p><h2>关键结论</h2><ul><li>主流叙事把资本主义写成欧洲发明——Weber、Brenner、Ferguson、Landes、Mokyr，连 Marx 都留了一个「亚细亚生产方式」的位置；Beckert 说这更像是十九世纪欧洲人写给自己看的历史。</li><li>反例是具体的：亚丁在 10 至 15 世纪连接三大洲的商路，13 世纪的杭州已有百万人口，飞钱、飞钞、hawāla、suftaja 这些信用工具早就在运转；1663 年的苏拉特有十万人口，商人 Mulla Abd al-Ghafur 名下就有二十艘船。</li><li>数据方面，2024 年全球 72% 的产出发生在欧洲与美国之外；中国、印度、印尼、韩国合计约占世界产出的三分之一、制造业增加值的 36%（欧美合计 34%，英国 1.81%）；全球七成专利在亚洲，G7 按购买力平价只剩 29%，1980 年代还是一倍于此。</li><li>欧洲及其衍生国的 GDP 份额从 1950 年的 70% 一路降到 1975 年 63%、2000 年 51%、2023 年 39%；而 1800 年亚洲仍占约六成。Beckert 认为转折点是殖民摧毁了本地资本与国家权力的联结，而 1947 年印度独立那一批去殖民化，是二十世纪资本主义最重要的事件。</li></ul><h2>为什么值得看</h2><p>这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。读完之后再看「西方发明了现代经济」这套说法，会觉得它像一份没有附录的简历。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "paper-2612-11222",
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "世界模型",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.11222",
+    "tags": [
+      "ai生成",
+      "论文",
+      "world-models",
+      "video-generation",
+      "street-view-images"
+    ],
+    "summary": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "body": "<p class=\"article-lead\">For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on stree…</p><h2>这篇在做什么</h2><p>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.11222\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.11222\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/naver-ai/seoul-drive-model\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://seoul-drive-model.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun<br>发布于 2026-12-07 · 推荐于 2026-12-08 · 90 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-10935",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.10935",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "ManyUp: Multi-View Any Feature Upsampling",
+    "body": "<p class=\"article-lead\">Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling parad…</p><h2>这篇在做什么</h2><p>Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.10935\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.10935\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/ManyUp\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/ManyUp/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung, Honggyu An, Minseop Kwak, Jisang Han, Yeji Choi, Minkyeong Jeon, Seungryong Kim<br>发布于 2026-12-04 · 推荐于 2026-12-08 · 36 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05701",
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "具身智能",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05701",
+    "tags": [
+      "ai生成",
+      "论文",
+      "levels-of-embodied-intelligence",
+      "embodied-systems",
+      "learning-autonomy"
+    ],
+    "summary": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "body": "<p class=\"article-lead\">We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems…</p><h2>这篇在做什么</h2><p>We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05701\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05701\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Roban-AI/levels-of-embodied-intelligence\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://roban-ai.github.io/blog/levels-of-embodied-intelligence/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song, Ieng Hou U, Peiyan Li, Yifan Xie, Jinkun Liu, Wen-Tse Chen, Huixuan Cheng<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 80 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05429",
+    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "混合专家",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05429",
+    "tags": [
+      "ai生成",
+      "论文",
+      "mixture-of-experts-backbone",
+      "streaming-video-model",
+      "character-interaction"
+    ],
+    "summary": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "body": "<p class=\"article-lead\">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming.</p><h2>这篇在做什么</h2><p>We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05429\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05429\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 142 ↑</p>"
+  },
+  {
+    "slug": "c-2612-tianwen2",
+    "title": "天问二号在小行星上取到样：一次「碰一下就走」的成功",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 3,
+    "section": "科技",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "航天",
+      "小行星",
+      "天问二号"
+    ],
+    "summary": "12 月 5 日，国家航天局宣布天问二号完成首次小行星采样，中国成为第三个从小行星取回样本的国家。",
+    "body": "<p class=\"article-lead\">小行星采样真正难的不是「飞过去」，而是「几乎不落地就把土装回来」：目标小、自转快、表面还可能是整块石头。</p><h2>这篇在做什么</h2><p>12 月 5 日，国家航天局宣布天问二号完成首次小行星采样，中国成为第三个从小行星取回样本的国家。目标是一颗只有 18 米、28 分钟转一圈的小行星，探测器在它旁边悬停数月才选定落点，用「触碰即离」的方式把样品带走。</p><h2>关键结论</h2><ul><li>12 月 5 日国家航天局宣布天问二号首次小行星采样成功，中国成为继日本（2005、2019 年）与美国（2020 年）之后第三个从小行星取回样本的国家。</li><li>探测器 2025 年 5 月发射，累计飞行约 10 亿公里，2026 年 7 月追上编号 469219 的 Kamoʻoalewa（中文名「振荡天星」）：直径约 18 米，28 分钟自转一圈，夏威夷语的意思是「摇摆的天体」。</li><li>它在目标附近悬停数月挑选落点，最终用「触碰即离」的方式完成采样——这是中国第一次做成这种动作，而这颗小行星更像一整块岩石而不是松散的碎石堆，采样难度比预想更高。</li><li>按计划 2027 年 4 月离开，同年把样本舱送回地球，之后继续飞往一颗彗星，并在那里至少再采一次样。</li></ul><h2>为什么值得看</h2><p>小行星采样真正难的不是「飞过去」，而是「几乎不落地就把土装回来」：目标小、自转快、表面还可能是整块石头。日本的隼鸟、美国的 OSIRIS-REx 各踩过一次坑，这次轮到第三家，接下来就看 2027 年那个样本舱能不能安稳落地。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-paper-submission",
+    "title": "论文写完只是开始：一份投稿前的自查清单",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 3,
+    "section": "科技",
+    "source": "少数派",
+    "url": "https://sspai.com/post/120065",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "科研",
+      "写作",
+      "投稿"
+    ],
+    "summary": "少数派这篇长文从自己被导师打回来的论文写起，把投稿前的准备拆成四步：建好文件夹、让 AI 扮审稿人预审、统一术语与排版、给导师写一封能回答问题的信。",
+    "body": "<p class=\"article-lead\">这篇最有用的不是那四步，而是它承认了一件事：投稿前的自查，本质上就是把自己换到审稿人的位置上再读一遍。</p><h2>这篇在做什么</h2><p>少数派这篇长文从自己被导师打回来的论文写起，把投稿前的准备拆成四步：建好文件夹、让 AI 扮审稿人预审、统一术语与排版、给导师写一封能回答问题的信。作者还把参考文献跳号、条目未被引用、堆砌引用这些「审稿人一眼就能看见」的问题逐条列了出来。</p><h2>关键结论</h2><ul><li>第一步是给论文建一个别人也能看懂的结构：01_正文与修订稿、02_图表、03_参考文献、04_投稿材料、05_Meta，而不是「最终版_final_v3_真的最终」那一套。</li><li>让 ChatGPT 扮演「Reviewer 2」做预审，提示词要限定四个维度：证据是否越界、评述有没有深度、数据与过程是否透明、概念是否严谨，并要求不许客套、按严重程度分级、每条都指出具体句子。</li><li>术语和排版是返修里最容易被抓的部分：学名首次出现要写全称并斜体、中英文标点用查找替换统一、数值与单位之间留空格，最后导出 PDF 用双页视图检查版式。</li><li>跟导师沟通要带文件名（姓名加日期）、说明目标期刊、附一到两个具体问题，最好带 A/B 两套方案；回传修订稿时保留修订痕迹，另附一份修改汇总。</li></ul><h2>为什么值得看</h2><p>这篇最有用的不是那四步，而是它承认了一件事：投稿前的自查，本质上就是把自己换到审稿人的位置上再读一遍。能让 AI 扮审稿人，也是因为「挑毛病」这件事本来就有章可循。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/120065\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-nvidia-lawyer",
+    "title": "英伟达总法律顾问的证词，和黄仁勋前一天说的对不上",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 3,
+    "section": "政治",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/business/20261208/nvidia-lawyer-testimony-huang/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "英伟达",
+      "国会",
+      "出口管制"
+    ],
+    "summary": "周一公布的 183 页闭门听证记录显示，英伟达总法律顾问蒂姆·泰特在国会说的几件事，与黄仁勋前一天的证词互相矛盾：谁管政府事务、谁管合规、Megaspeed 什么时候被拉黑，两边说法都不一样。",
+    "body": "<p class=\"article-lead\">这场听证会真正的问题不是八卦，而是：当 CEO 被描述为「最终政策制定者」，法务的独立性还剩多少。</p><h2>这篇在做什么</h2><p>周一公布的 183 页闭门听证记录显示，英伟达总法律顾问蒂姆·泰特在国会说的几件事，与黄仁勋前一天的证词互相矛盾：谁管政府事务、谁管合规、Megaspeed 什么时候被拉黑，两边说法都不一样。这场丑闻已经从中美科技战演变成白宫眼里的地缘政治危机。</p><h2>关键结论</h2><ul><li>12 月 1 日与 2 日，黄仁勋和总法律顾问蒂姆·泰特先后在众议院外交事务委员会与中共问题特别委员会闭门作证；记录显示，黄仁勋说政府事务负责人向泰特汇报，泰特说这个人已经直接向黄仁勋汇报。</li><li>泰特说他上个月初才知道黄仁勋与黄乐（Alice Huang，新加坡 Megaspeed 高管，美方认定其与中国情报机构有关）的关系，而他此前参与过公司对此事的否认：「我对我了解到的情况感觉很好吗？不。」</li><li>关于 Megaspeed 被「拉黑」的时间线也对不上：泰特说他是在《纽约时报》文章发表之后才行动的，而英伟达与商务部都称早在 2025 年 6 月就已将其列入禁售名单。</li><li>委员会主席穆勒纳尔追问，为什么硅谷最有价值、技术最敏感的公司不知道 FBI 的公开警告，泰特答「想不起 FBI 什么时候跟我们谈过」；英伟达的内部调查已扩大到销售主管普里，以及他与超微电脑前高管的关系。</li></ul><h2>为什么值得看</h2><p>这场听证会真正的问题不是八卦，而是：当 CEO 被描述为「最终政策制定者」，法务的独立性还剩多少。泰特那句「我是在为公司的利益行事」，恰好把这个问题答成了它自己。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/business/20261208/nvidia-lawyer-testimony-huang/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2612-master-degree",
+    "title": "工作多年后再读一个硕士，值不值",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 3,
+    "section": "社会",
+    "source": "少数派",
+    "url": "https://sspai.com/post/120120",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "教育",
+      "职业",
+      "留学"
+    ],
+    "summary": "作者工作几年后动了再读一个硕士的念头，花一年时间查学费、看项目、跑中介、算机会成本，最后写成一份很具体的决策笔记：各国硕士分别是什么「商品」、伦敦一年要花多少钱、欧陆为什么便宜，以及她为什么仍然没有下定决心。",
+    "body": "<p class=\"article-lead\">这是一篇很诚实的「劝退文」，但它没有劝退，而是把「要不要出国读书」拆成十几个可以查证的小问题——学费多少、学分够不够、不够能不能补、毕业能不能留下。</p><h2>这篇在做什么</h2><p>作者工作几年后动了再读一个硕士的念头，花一年时间查学费、看项目、跑中介、算机会成本，最后写成一份很具体的决策笔记：各国硕士分别是什么「商品」、伦敦一年要花多少钱、欧陆为什么便宜，以及她为什么仍然没有下定决心。</p><h2>关键结论</h2><ul><li>她把一年制硕士按地区拆成几类：英、澳、港多是学校创收项目（QS 高、学费贵、基本不面试），欧陆看重课程匹配且常要本地语言，北美与研究型硕士含金量高但要面试甚至套磁，韩国、俄罗斯、马来西亚便宜好进但「水硕」名声在外。</li><li>成本算得很细：伦敦一年制总花费通常要准备 50 至 70 万人民币；美国私立学费可达 70 万、公立二三十万，两年制还要再加一年生活费；欧陆公立大学一年十几万就能读下来，Erasmus Mundus 甚至免学费、还发每月一千多欧津贴。</li><li>她用 AI 抓课程大纲、和自己的简历比对重合度，先筛掉「申请不上」「学了没加成」「学费超 50 万」的项目，最后留下 4 个英国、4 个美国、3 个欧洲项目，分属三个方向。</li><li>结论偏冷静：以英国为例，从学签或毕业生签证转成工签的中国人只占全部学签的 1%；她判断这一两年硕士对职业层级的提升有限，断掉一年工作反而是实打实的损失。</li></ul><h2>为什么值得看</h2><p>这是一篇很诚实的「劝退文」，但它没有劝退，而是把「要不要出国读书」拆成十几个可以查证的小问题——学费多少、学分够不够、不够能不能补、毕业能不能留下。想清楚之后，答案往往自己就浮出来了。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/120120\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
     "slug": "paper-2612-06310",
     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
     "date": "2026-12-06",

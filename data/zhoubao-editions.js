@@ -666,5 +666,204 @@ window.GOBI_ZHOUBAO = [
         ]
       }
     ]
+  },
+  {
+    "issue": 3,
+    "date": "2026-12-08",
+    "range": [
+      "2026-12-08",
+      "2026-12-08"
+    ],
+    "stories": [
+      {
+        "slug": "c-2612-master-degree",
+        "title": "工作多年后再读一个硕士，值不值",
+        "dek": "这是一篇很诚实的「劝退文」，但它没有劝退，而是把「要不要出国读书」拆成十几个可以查证的小问题——学费多少、学分够不够、不够能不能补、毕业能不能留下。",
+        "excerpt": "这篇在做什么 作者工作几年后动了再读一个硕士的念头，花一年时间查学费、看项目、跑中介、算机会成本，最后写成一份很具体的决策笔记：各国硕士分别是什么「商品」、伦敦一年要花多少钱、欧陆为什么便宜，以及她为什么仍然没有下定决心。 关键结论 她把一年制硕士按地区拆成几类：英、澳、港多是学校创收项目（QS 高、学费贵、基本不面试），欧陆看重课程匹配且常要本地语言，北美与研究型硕士含金量高但要面试甚至套磁，韩国、俄罗斯、马来西亚便宜好进但「水硕」名声在外。",
+        "date": "2026-12-08",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "教育",
+          "职业",
+          "留学"
+        ]
+      },
+      {
+        "slug": "c-2612-nvidia-lawyer",
+        "title": "英伟达总法律顾问的证词，和黄仁勋前一天说的对不上",
+        "dek": "这场听证会真正的问题不是八卦，而是：当 CEO 被描述为「最终政策制定者」，法务的独立性还剩多少。",
+        "excerpt": "这篇在做什么 周一公布的 183 页闭门听证记录显示，英伟达总法律顾问蒂姆·泰特在国会说的几件事，与黄仁勋前一天的证词互相矛盾：谁管政府事务、谁管合规、Megaspeed 什么时候被拉黑，两边说法都不一样。这场丑闻已经从中美科技战演变成白宫眼里的地缘政治危机。 关键结论 12 月 1 日与 2 日，黄仁勋和总法律顾问蒂姆·泰特先后在众议院外交事务委员会与中共问题特别委员会闭门作证；记录显示，黄仁勋说政府事务负责人向泰特汇报，泰特说这个人已经直接向黄仁勋汇报。",
+        "date": "2026-12-08",
+        "section": "政治",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "英伟达",
+          "国会",
+          "出口管制"
+        ]
+      },
+      {
+        "slug": "c-2612-paper-submission",
+        "title": "论文写完只是开始：一份投稿前的自查清单",
+        "dek": "这篇最有用的不是那四步，而是它承认了一件事：投稿前的自查，本质上就是把自己换到审稿人的位置上再读一遍。",
+        "excerpt": "这篇在做什么 少数派这篇长文从自己被导师打回来的论文写起，把投稿前的准备拆成四步：建好文件夹、让 AI 扮审稿人预审、统一术语与排版、给导师写一封能回答问题的信。作者还把参考文献跳号、条目未被引用、堆砌引用这些「审稿人一眼就能看见」的问题逐条列了出来。 关键结论 第一步是给论文建一个别人也能看懂的结构：01_正文与修订稿、02_图表、03_参考文献、04_投稿材料、05_Meta，而不是「最终版_final_v3_真的最终」那一套。",
+        "date": "2026-12-08",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "科研",
+          "写作",
+          "投稿"
+        ]
+      },
+      {
+        "slug": "c-2612-tianwen2",
+        "title": "天问二号在小行星上取到样：一次「碰一下就走」的成功",
+        "dek": "小行星采样真正难的不是「飞过去」，而是「几乎不落地就把土装回来」：目标小、自转快、表面还可能是整块石头。",
+        "excerpt": "这篇在做什么 12 月 5 日，国家航天局宣布天问二号完成首次小行星采样，中国成为第三个从小行星取回样本的国家。目标是一颗只有 18 米、28 分钟转一圈的小行星，探测器在它旁边悬停数月才选定落点，用「触碰即离」的方式把样品带走。 关键结论 12 月 5 日国家航天局宣布天问二号首次小行星采样成功，中国成为继日本（2005、2019 年）与美国（2020 年）之后第三个从小行星取回样本的国家。",
+        "date": "2026-12-08",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "航天",
+          "小行星",
+          "天问二号"
+        ]
+      },
+      {
+        "slug": "paper-2612-05429",
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "dek": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming.",
+        "excerpt": "这篇在做什么 We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates ch",
+        "date": "2026-12-08",
+        "section": "混合专家",
+        "arxiv": "2612.05429",
+        "tags": [
+          "ai生成",
+          "论文",
+          "mixture-of-experts-backbone",
+          "streaming-video-model",
+          "character-interaction"
+        ]
+      },
+      {
+        "slug": "paper-2612-05701",
+        "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+        "dek": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems…",
+        "excerpt": "这篇在做什么 We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process ",
+        "date": "2026-12-08",
+        "section": "具身智能",
+        "arxiv": "2612.05701",
+        "tags": [
+          "ai生成",
+          "论文",
+          "levels-of-embodied-intelligence",
+          "embodied-systems",
+          "learning-autonomy"
+        ]
+      },
+      {
+        "slug": "paper-2612-10935",
+        "title": "ManyUp: Multi-View Any Feature Upsampling",
+        "dek": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling parad…",
+        "excerpt": "这篇在做什么 Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution a",
+        "date": "2026-12-08",
+        "section": "综合",
+        "arxiv": "2612.10935",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-11222",
+        "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+        "dek": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on stree…",
+        "excerpt": "这篇在做什么 For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a s",
+        "date": "2026-12-08",
+        "section": "世界模型",
+        "arxiv": "2612.11222",
+        "tags": [
+          "ai生成",
+          "论文",
+          "world-models",
+          "video-generation",
+          "street-view-images"
+        ]
+      },
+      {
+        "slug": "w-2612-capitalism-asia",
+        "title": "资本主义不是欧洲的独角戏",
+        "dek": "这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。",
+        "excerpt": "这篇在做什么 历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。他从亚丁、杭州、苏拉特的商人资本讲起，用信用工具、船队、城市的规模说明这套东西是多地长期共造的；再用产出份额与专利数据说明，所谓「欧洲奇迹」在统计上早已退潮。",
+        "date": "2026-12-08",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "经济史",
+          "资本主义",
+          "亚洲"
+        ]
+      },
+      {
+        "slug": "w-2612-lamonte-young",
+        "title": "拉蒙特·扬：把嗡鸣当成音乐的人走了",
+        "dek": "他生前说过一句很像笑话的话：「我死后，人们会说，他是音乐诞生以来最重要的作曲家。",
+        "excerpt": "这篇在做什么 极简主义音乐的开创者拉蒙特·扬 12 月 4 日在纽约家中去世，91 岁。Artforum 的讣闻从他 1958 年的《Trio for Strings》写到 Church Street 的 Dream House，也写到了那句他给自己准备的墓志铭式的预言。 关键结论 他 1935 年 10 月 14 日生于爱达荷州 Bern 的一间小木屋，12 月 4 日在纽约家中去世，消息由他的学生、合作者 Jung Hee Choi 公布。",
+        "date": "2026-12-08",
+        "section": "文化",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "极简主义",
+          "音乐",
+          "讣闻"
+        ]
+      },
+      {
+        "slug": "w-2612-linux-port-hijack",
+        "title": "内核里一个跳过检查的缓存，让普通用户抢走任意 TCP 端口",
+        "dek": "这类漏洞最难受的地方不是严重性，而是它安静：服务没挂、端口没报错，连接却换了主人。",
+        "excerpt": "这篇在做什么 研究者公开了 Linux 内核里一个从 4.11（2017）起就存在的端口劫持漏洞：利用 SO_REUSEPORT 快路径上缓存的那个 socket，攻击者先绑一个「不会冲突」的 IPv6-only socket 骗过检查，再绑 dual-stack socket 抢走 0.0.0.0 上的端口。不需要 root，受害者进程也不会中断，配合 SO_BINDTODEVICE 和 SO_INCOMING_CPU 还能比受害者更精准地接走新连接。",
+        "date": "2026-12-08",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "Linux",
+          "内核",
+          "安全漏洞"
+        ]
+      },
+      {
+        "slug": "w-2612-retro-tech",
+        "title": "怀旧科技为什么在这一年变成主流",
+        "dek": "文章里有一句话我很喜欢：「悖论式的安慰来自反抗。",
+        "excerpt": "这篇在做什么 MIT Technology Review 盘点这一年的复古回潮：DVD 与蓝光、有线耳机、胶片机、拓麻歌子、街机厅一起回来了。文章给出的解释不只是审美，还有一层与 AI 有关的疲惫——超过一半的受访者说，老是听到 AI 已经开始让人烦。",
+        "date": "2026-12-08",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "科技文化",
+          "消费",
+          "怀旧"
+        ]
+      }
+    ]
   }
 ];
