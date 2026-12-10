@@ -669,10 +669,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 3,
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "range": [
       "2026-12-08",
-      "2026-12-08"
+      "2026-12-10"
     ],
     "stories": [
       {
@@ -862,6 +862,70 @@ window.GOBI_ZHOUBAO = [
           "科技文化",
           "消费",
           "怀旧"
+        ]
+      },
+      {
+        "slug": "paper-2612-09310",
+        "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+        "dek": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories.",
+        "excerpt": "这篇在做什么 On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discrimi",
+        "date": "2026-12-10",
+        "section": "综合",
+        "arxiv": "2612.09310",
+        "tags": [
+          "ai生成",
+          "论文",
+          "on-policy-self-distillation",
+          "opsd",
+          "dense-token-level-supervision"
+        ]
+      },
+      {
+        "slug": "paper-2612-09708",
+        "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+        "dek": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly co…",
+        "excerpt": "这篇在做什么 We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B.",
+        "date": "2026-12-10",
+        "section": "benchmaxxing",
+        "arxiv": "2612.09708",
+        "tags": [
+          "ai生成",
+          "论文",
+          "benchmaxxing",
+          "post-training",
+          "contamination-screening"
+        ]
+      },
+      {
+        "slug": "paper-2612-12838",
+        "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "dek": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experimen…",
+        "excerpt": "这篇在做什么 Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: ",
+        "date": "2026-12-10",
+        "section": "综合",
+        "arxiv": "2612.12838",
+        "tags": [
+          "ai生成",
+          "论文",
+          "large-language-model-agents",
+          "llm-agents",
+          "research-loop"
+        ]
+      },
+      {
+        "slug": "paper-2612-13820",
+        "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+        "dek": "Vision-language models (VLMs) are increasingly used to infer human states from video.",
+        "excerpt": "这篇在做什么 Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existin",
+        "date": "2026-12-10",
+        "section": "综合",
+        "arxiv": "2612.13820",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-models",
+          "vlms",
+          "human-centric-benchmarks"
         ]
       }
     ]
