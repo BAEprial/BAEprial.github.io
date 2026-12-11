@@ -669,10 +669,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 3,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "range": [
       "2026-12-08",
-      "2026-12-10"
+      "2026-12-11"
     ],
     "stories": [
       {
@@ -926,6 +926,64 @@ window.GOBI_ZHOUBAO = [
           "vision-language-models",
           "vlms",
           "human-centric-benchmarks"
+        ]
+      },
+      {
+        "slug": "paper-2612-14777",
+        "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+        "dek": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motio…",
+        "excerpt": "这篇在做什么 Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls whe",
+        "date": "2026-12-11",
+        "section": "综合",
+        "arxiv": "2612.14777",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-15097",
+        "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+        "dek": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-…",
+        "excerpt": "这篇在做什么 In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with fle",
+        "date": "2026-12-11",
+        "section": "综合",
+        "arxiv": "2612.15097",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-17181",
+        "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "dek": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack expli…",
+        "excerpt": "这篇在做什么 Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic conten",
+        "date": "2026-12-11",
+        "section": "综合",
+        "arxiv": "2612.17181",
+        "tags": [
+          "ai生成",
+          "论文",
+          "3d-generative-models",
+          "meshes",
+          "radiance-fields"
+        ]
+      },
+      {
+        "slug": "paper-2612-17246",
+        "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+        "dek": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably.",
+        "excerpt": "这篇在做什么 Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the i",
+        "date": "2026-12-11",
+        "section": "综合",
+        "arxiv": "2612.17246",
+        "tags": [
+          "ai生成",
+          "论文",
+          "large-foundation-models",
+          "latent-knowledge",
+          "parametric-knowledge"
         ]
       }
     ]
