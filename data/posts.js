@@ -1,5 +1,82 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-16918",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "date": "2026-12-12",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.16918",
+    "tags": [
+      "ai生成",
+      "论文",
+      "vision-language-action-models",
+      "vla-models",
+      "latent-actions"
+    ],
+    "summary": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "body": "<p class=\"article-lead\">Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-…</p><h2>这篇在做什么</h2><p>Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.16918\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.16918\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Weiyu0726/MiDiVLA\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://weiyu0726.github.io/midivla/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang, Xiangyang Ji<br>发布于 2026-12-10 · 推荐于 2026-12-12 · 35 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-15910",
+    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "date": "2026-12-12",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.15910",
+    "tags": [
+      "ai生成",
+      "论文",
+      "image-conditioned-svg-generation",
+      "spatially-structured-contour-representation",
+      "contour-occupancy"
+    ],
+    "summary": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "body": "<p class=\"article-lead\">Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing or…</p><h2>这篇在做什么</h2><p>Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15910\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15910\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://mingrui-zhao.github.io/StruC/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 37 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-15631",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "date": "2026-12-12",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "body": "<p class=\"article-lead\">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio record…</p><h2>这篇在做什么</h2><p>Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15631\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15631\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/QwenLM/Qwen-SVG\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://qwen.ai/blog?id=qwen-svg&show-html=home\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 51 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-15464",
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "date": "2026-12-12",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.15464",
+    "tags": [
+      "ai生成",
+      "论文",
+      "character-image-animation",
+      "video-generative-models",
+      "fine-tuning"
+    ],
+    "summary": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "body": "<p class=\"article-lead\">Character image animation aims to animate a character in a still image using the motion from a reference video, and exis…</p><h2>这篇在做什么</h2><p>Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15464\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15464\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://editanimate.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 35 ↑</p>"
+  },
+  {
     "slug": "paper-2612-17246",
     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
     "date": "2026-12-11",

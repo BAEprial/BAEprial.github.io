@@ -669,10 +669,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 3,
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "range": [
       "2026-12-08",
-      "2026-12-11"
+      "2026-12-12"
     ],
     "stories": [
       {
@@ -984,6 +984,67 @@ window.GOBI_ZHOUBAO = [
           "large-foundation-models",
           "latent-knowledge",
           "parametric-knowledge"
+        ]
+      },
+      {
+        "slug": "paper-2612-15464",
+        "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+        "dek": "Character image animation aims to animate a character in a still image using the motion from a reference video, and exis…",
+        "excerpt": "这篇在做什么 Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific mo",
+        "date": "2026-12-12",
+        "section": "综合",
+        "arxiv": "2612.15464",
+        "tags": [
+          "ai生成",
+          "论文",
+          "character-image-animation",
+          "video-generative-models",
+          "fine-tuning"
+        ]
+      },
+      {
+        "slug": "paper-2612-15631",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "dek": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio record…",
+        "excerpt": "这篇在做什么 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and p",
+        "date": "2026-12-12",
+        "section": "综合",
+        "arxiv": "2612.15631",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-15910",
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "dek": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing or…",
+        "excerpt": "这篇在做什么 Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couple",
+        "date": "2026-12-12",
+        "section": "综合",
+        "arxiv": "2612.15910",
+        "tags": [
+          "ai生成",
+          "论文",
+          "image-conditioned-svg-generation",
+          "spatially-structured-contour-representation",
+          "contour-occupancy"
+        ]
+      },
+      {
+        "slug": "paper-2612-16918",
+        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "dek": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-…",
+        "excerpt": "这篇在做什么 Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions f",
+        "date": "2026-12-12",
+        "section": "综合",
+        "arxiv": "2612.16918",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-action-models",
+          "vla-models",
+          "latent-actions"
         ]
       }
     ]
