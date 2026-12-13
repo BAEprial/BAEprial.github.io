@@ -1,5 +1,79 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-17335",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "date": "2026-12-13",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.17335",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "body": "<p class=\"article-lead\">Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction…</p><h2>这篇在做什么</h2><p>Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based feed-forward 3DGS with two memories from which each chunk retrieves information of previous chunks, by rendering and by token selection. Since reconstructed regions need not be generated again, ReMemSplat retrieves previous Gaussians from a 3D Gaussian spatial memory by rendering them into the current views, and initializes queries only in newly observed or poorly reconstructed regions. To better recover these regions, the decoder retrieves relevant tokens from a token memory retrieval. A streaming token refiner further retrieves the existing tokens affected by the current chunk and refines them with the new ones, preventing each chunk from degrading the renderings of the others. Across five datasets, ReMemSplat outperforms offline and streaming baselines, scales to sequence lengths at which offline methods run out of memory, and supports continual scene updates.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17335\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17335\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/ReMemSplat\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/ReMemSplat/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, Sunghwan Hong, Takuya Narihira, Kazumi Fukuda, Donghwan Shin, Yuki Mitsufuji, Seungryong Kim<br>发布于 2026-12-10 · 推荐于 2026-12-13 · 27 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-16851",
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "date": "2026-12-13",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.16851",
+    "tags": [
+      "ai生成",
+      "论文",
+      "3d-generative-model",
+      "cascaded-semantic-conditioning",
+      "semantic-conditioning"
+    ],
+    "summary": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "body": "<p class=\"article-lead\">Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produ…</p><h2>这篇在做什么</h2><p>Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propose Cascaded Semantic Conditioning, which progressively integrates semantic conditioning and decoding across generation stages. Height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics guide shape generation and subsequent face semantic decoding. The resulting semantic meshes provide spatially aligned depth and semantic conditions for video diffusion, enabling realistic appearance generation along camera trajectories with flexible text-driven control. Extensive experiments across diverse urban layouts demonstrate that Planopolis achieves state-of-the-art layout adherence and structural coherence while producing realistic and semantically faithful urban appearances.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.16851\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.16851\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/Planopolis\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/Planopolis/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim<br>发布于 2026-12-10 · 推荐于 2026-12-13 · 29 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-14377",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "date": "2026-12-13",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.14377",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "body": "<p class=\"article-lead\">Household mobile manipulation alternates between cross-room search and bimanual manipulation.</p><h2>这篇在做什么</h2><p>Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.14377\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.14377\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/kaname-madoka18/MobileRUA\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://kaname-madoka18.github.io/mobilerua-page/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang<br>发布于 2026-12-09 · 推荐于 2026-12-13 · 32 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-38678",
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "date": "2026-12-13",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.38678",
+    "tags": [
+      "ai生成",
+      "论文",
+      "distribution-matching-distillation-dmd",
+      "autoregressive-video-world-models",
+      "bidirectional-teachers"
+    ],
+    "summary": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "body": "<p class=\"article-lead\">Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (…</p><h2>这篇在做什么</h2><p>Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.38678\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.38678\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：Jingyang Ou, Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, Yicheng Ji, Wenbo Su, Bo Zheng, Chongxuan Li<br>发布于 2026-11-28 · 推荐于 2026-12-13 · 29 ↑</p>"
+  },
+  {
     "slug": "paper-2612-16918",
     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
     "date": "2026-12-12",

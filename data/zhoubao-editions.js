@@ -669,10 +669,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 3,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "range": [
       "2026-12-08",
-      "2026-12-12"
+      "2026-12-13"
     ],
     "stories": [
       {
@@ -1045,6 +1045,64 @@ window.GOBI_ZHOUBAO = [
           "vision-language-action-models",
           "vla-models",
           "latent-actions"
+        ]
+      },
+      {
+        "slug": "paper-2611-38678",
+        "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+        "dek": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (…",
+        "excerpt": "这篇在做什么 Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teacher",
+        "date": "2026-12-13",
+        "section": "综合",
+        "arxiv": "2611.38678",
+        "tags": [
+          "ai生成",
+          "论文",
+          "distribution-matching-distillation-dmd",
+          "autoregressive-video-world-models",
+          "bidirectional-teachers"
+        ]
+      },
+      {
+        "slug": "paper-2612-14377",
+        "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+        "dek": "Household mobile manipulation alternates between cross-room search and bimanual manipulation.",
+        "excerpt": "这篇在做什么 Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in eg",
+        "date": "2026-12-13",
+        "section": "综合",
+        "arxiv": "2612.14377",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-16851",
+        "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+        "dek": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produ…",
+        "excerpt": "这篇在做什么 Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation bene",
+        "date": "2026-12-13",
+        "section": "综合",
+        "arxiv": "2612.16851",
+        "tags": [
+          "ai生成",
+          "论文",
+          "3d-generative-model",
+          "cascaded-semantic-conditioning",
+          "semantic-conditioning"
+        ]
+      },
+      {
+        "slug": "paper-2612-17335",
+        "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+        "dek": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction…",
+        "excerpt": "这篇在做什么 Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned ",
+        "date": "2026-12-13",
+        "section": "综合",
+        "arxiv": "2612.17335",
+        "tags": [
+          "ai生成",
+          "论文"
         ]
       }
     ]
