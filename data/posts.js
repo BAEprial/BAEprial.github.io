@@ -1,5 +1,76 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-18627",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "date": "2026-12-14",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.18627",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Lento 1.",
+    "body": "<p class=\"article-lead\">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor…</p><h2>这篇在做什么</h2><p>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18627\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18627\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://lento-1.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu<br>发布于 2026-12-11 · 推荐于 2026-12-14 · 45 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-17541",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "date": "2026-12-14",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.17541",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "body": "<p class=\"article-lead\">A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner…</p><h2>这篇在做什么</h2><p>A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17541\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17541\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/worv-ai/collaparte\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://worv-ai.github.io/collaparte/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee<br>发布于 2026-12-10 · 推荐于 2026-12-14 · 36 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-17072",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "date": "2026-12-14",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.17072",
+    "tags": [
+      "ai生成",
+      "论文",
+      "coding-agents",
+      "task-skills",
+      "platform-agnostic-task-skills"
+    ],
+    "summary": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "body": "<p class=\"article-lead\">Robot developers accumulate valuable experience when implementing and debugging tasks.</p><h2>这篇在做什么</h2><p>Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17072\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17072\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://robot-opensauce.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang, Xiyu Zhu, Tianle Jin, Chengdong Xu, Zihan Wang, Zeding Li, Junjian Chi, Qisen Ma, Wenke Xia<br>发布于 2026-12-11 · 推荐于 2026-12-14 · 51 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-16318",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "date": "2026-12-14",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "LingSante-3.",
+    "body": "<p class=\"article-lead\">We introduce LingSante-3.</p><h2>这篇在做什么</h2><p>We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.16318\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.16318\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：LingSante Team<br>发布于 2026-12-10 · 推荐于 2026-12-14 · 115 ↑</p>"
+  },
+  {
     "slug": "paper-2612-17335",
     "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
     "date": "2026-12-13",

@@ -669,10 +669,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 3,
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "range": [
       "2026-12-08",
-      "2026-12-13"
+      "2026-12-14"
     ],
     "stories": [
       {
@@ -1100,6 +1100,61 @@ window.GOBI_ZHOUBAO = [
         "date": "2026-12-13",
         "section": "综合",
         "arxiv": "2612.17335",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-16318",
+        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+        "dek": "We introduce LingSante-3.",
+        "excerpt": "这篇在做什么 We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general c",
+        "date": "2026-12-14",
+        "section": "综合",
+        "arxiv": "2612.16318",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-17072",
+        "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "dek": "Robot developers accumulate valuable experience when implementing and debugging tasks.",
+        "excerpt": "这篇在做什么 Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model we",
+        "date": "2026-12-14",
+        "section": "综合",
+        "arxiv": "2612.17072",
+        "tags": [
+          "ai生成",
+          "论文",
+          "coding-agents",
+          "task-skills",
+          "platform-agnostic-task-skills"
+        ]
+      },
+      {
+        "slug": "paper-2612-17541",
+        "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+        "dek": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner…",
+        "excerpt": "这篇在做什么 A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that",
+        "date": "2026-12-14",
+        "section": "综合",
+        "arxiv": "2612.17541",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-18627",
+        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "dek": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor…",
+        "excerpt": "这篇在做什么 Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and",
+        "date": "2026-12-14",
+        "section": "综合",
+        "arxiv": "2612.18627",
         "tags": [
           "ai生成",
           "论文"
