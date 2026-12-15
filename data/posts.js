@@ -1,20 +1,231 @@
 window.GOBI_POSTS = [
   {
-    "slug": "paper-2612-18627",
-    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-    "date": "2026-12-14",
+    "slug": "w-2026-12-15-space-data-centers-energy",
+    "title": "把数据中心送上太空，先算清这笔能源账",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "科技",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "太空",
+      "能源"
+    ],
+    "summary": "按文章说法，SpaceX 已获 FCC 批准部署百万颗太空数据中心，支持者看中的是轨道上几乎不间断的太阳能。",
+    "body": "<p class=\"article-lead\">把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。</p><h2>这篇在做什么</h2><p>把数据中心搬到太空，听上去一举解决电力和土地问题：没有夜晚，没有云层，太阳能管够。Wired 的测算却先把镜头从电费拉到发射与维持整个系统所需的总账。文章明确说这是偏乐观的下限估算——若连这笔账都已经如此庞大，那么“太空算力无限便宜”的说法就还缺很多页计算。</p><h2>关键结论</h2><ul><li>文章称 SpaceX 已获 FCC 批准部署 100 万个太空数据中心，并计划用 Starship 送上去。太空的好处是太阳同步轨道上每平方米约可获得 1000 瓦的稳定日照；但真空中没有空气帮你对流散热，热量只能靠红外辐射带走，设备还需要更强的抗辐射设计和几乎无法上门的远程维护。</li><li>作者按尽可能低的门槛算单颗卫星：质量 4000 公斤、位于 500 公里圆轨道。把它从地面送到那里，仅增加的重力势能约 1.9×10^10 焦耳；而获得绕地速度所需的动能约 1.17×10^11 焦耳，是前者的六倍多。以 2040 年部署 100 万颗、分摊在 15 年为例，仅这些能量下限合计就约 1.36×10^17 焦耳，平摊到 15 年相当于持续约 287 兆瓦——这还没算火箭自身质量、空气阻力和制造配套所需的能源。</li><li>如果 Starship 每次能送 20 万公斤有效载荷，大约 50 颗卫星一趟，100 万颗就需约 2 万次发射，平均超过每天三次。按每趟约 75 万公斤甲烷估算，两万次就是约 1500 万吨甲烷；它本身是强温室气体，而火箭排放发生在高空，对气候的影响不能只拿二氧化碳账本比较。</li><li>发射只是开始。百万颗卫星在近地轨道退役、失效或被撞碎，可能形成越来越密的碎片链，也就是凯斯勒综合征的风险；大量物体再入大气燃烧，释放的氧化铝颗粒还可能损耗臭氧层。文章没有算这些外部成本，而是用最乐观的下限提醒：太空数据中心不是免费使用宇宙的阳光。</li></ul><h2>为什么值得看</h2><p>把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。这篇文章的价值在于给出可以自己复核的数量级：不是一句“发射太贵”带过，而是从势能、动能一路算到甲烷和再入化学；它也没有假装 287 兆瓦就是真实总耗，明确标注了省略了哪些东西。对 AI 用电的讨论同理——真正需要问的不是某一次训练用了多少电，而是存储、冷却、更新硬件和把算力送上任何地方的全生命周期成本。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.wired.com/story/elon-musk-space-data-center-energy-math/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-robots-learn-to-move",
+    "title": "AI 教会了机器人思考，接下来得学会动起来",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "机器人",
+      "AI"
+    ],
+    "summary": "MIT 副教授 Pulkit Agrawal 认为，前沿模型擅长慢规划，却还不能让机器人可靠地完成快速、依赖接触的身体控制。",
+    "body": "<p class=\"article-lead\">会写计划书的脑袋，不一定端得稳一杯水。</p><h2>这篇在做什么</h2><p>越来越多的机器人演示能听懂指令、规划步骤，却在实际拿起东西、拧开瓶盖时露怯。MIT 副教授 Pulkit Agrawal 把这个缺口概括为两种系统的分工：慢思考可以由大模型负责，快速反应和接触控制却必须在机器人自己的身体上练出来。从人类视频里模仿动作远远不够，因为每个机械手、每次接触的力学细节都不同。</p><h2>关键结论</h2><ul><li>Agrawal 将前沿模型的规划能力比作需要停顿推理的“系统 2”，而稳定行走、抓握、在滑移瞬间调整力道属于快速反应的“系统 1”。后者在人类或动物身上经过长期身体经验打磨，语言模型和看人类动作学来的策略并不能自动获得同样的控制能力；他的实验室和初创公司 Eka Robotics 正在尝试补上这一层。</li><li>人的视频、遥操作和传感手套能提供数据，但人的手和机械手在尺寸、刚度、重量、自由度与响应速度上不同。同一个接触动作，速度一变，所需力矩也会变；因此即使遥操作员很会做任务，也不能假设机械手照抄轨迹就能掌握其中的力反馈。</li><li>仿真强化学习让机器人可以在短时间内经历大量试错：Agrawal 说实验室里约 3 小时的仿真训练，能抵得上约 100 天的实机经验。团队在模拟器中随机化摩擦、刚度和重量，让策略学会感知接触并自我纠错。他的实验显示，只用完美示范做模仿学习，训练到十万次也会在约 80% 成功率附近停住；允许机器人主动试错、修正后可达约 90%，而强化学习控制器练习接触任务时，成功率从仅给 50 个示范提高到 98%。</li><li>大模型并非被排除在外，而是各自补位。谷歌声称 Gemini 4 Argon 能凭一张照片生成物理合理的台面仿真场景，用超过 4500 个训练回合改进机器人策略，把一项真实任务的成功率从 56% 提升到 75%——这是公司给出的结果，还需要更多独立复现。Agrawal 看好的终局是：前沿模型负责缓慢而灵活的规划，经过身体训练的快速控制器负责把握每次接触。</li></ul><h2>为什么值得看</h2><p>会写计划书的脑袋，不一定端得稳一杯水。这篇观点文最有用的地方，是把“给机器人上大模型”拆成了规划与身体控制两道题：语言和视觉的进步不会自动生成摩擦力与平衡感。值得保留的还有那些实验对照——纯模仿卡在约 80%，允许自我纠错能走到约 90%，说明示范给出的是起点，不是可以把物理交互直接外包给数据的理由。读数字时也该记住，作者同时在实验室和创业公司推进这条路线，而谷歌的 56%→75% 目前仍是公司自报。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-guggenheim-abu-dhabi",
+    "title": "古根海姆的阿布扎比豪赌：纽约旗舰馆为何在收缩",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "文化",
+    "source": "Artforum",
+    "url": "https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "文化",
+      "美术馆"
+    ],
+    "summary": "古根海姆阿布扎比分馆历经二十余年建设后揭幕，耗资超过 10 亿美元，体量接近纽约主馆的十倍。",
+    "body": "<p class=\"article-lead\">一座新馆的开幕照，也把老牌美术馆的账本照进了光里。</p><h2>这篇在做什么</h2><p>新馆在沙漠城市开幕的灯光，与纽约旗舰馆的紧缩同时发生。阿布扎比分馆是古根海姆全球扩张最昂贵的一步，但它的资金和协议如何反过来塑造母馆，是这笔交易更容易被忽略的一面。文章没有把它简单归为“艺术全球化”，而是追问当品牌被授权到远方，国内馆藏、员工与游客又在承担什么。</p><h2>关键结论</h2><ul><li>阿布扎比分馆由 Frank Gehry 设计，经过二十多年终于揭幕，耗资超过 10 亿美元，规模接近纽约古根海姆的十倍。报道称，为支持这座海外馆，资源持续从纽约主馆抽走：纽约馆体量本就有限，如今在展览与运营上进一步收缩。</li><li>紧缩体现在具体开支上：纽约馆今年提前终止下曼哈顿长期办公室的租约，支付约 440 万美元解约费；新冠疫情后削减了员工，年度参观人数从 2019 年的约 130 万降至去年的约 80 万。与此同时，阿布扎比分馆的庞大体量和维护需求，仍让人担心资源天平会继续倾斜。</li><li>财务上，古根海姆自 2018 年起从阿布扎比协议获得相当于纽约馆运营成本约 12% 的资金。纽约馆 2025 年末的捐赠基金为约 1.27 亿美元，此前四年已从基金提取约 4000 万美元；《纽约时报》拿惠特尼美术馆和费城美术馆作比较，它们的基金规模约为古根海姆的四倍。</li><li>这段合作跨越三任负责人：2006 年 Thomas Krens 签下最初协议，2015 年继任的 Richard Armstrong 重谈规模和成本；2024 年上任的馆长兼 CEO Mariët Westermann 表示将启动 1937 年建馆以来首次认真的大规模募资。阿布扎比方面还暗示，2037 年协议到期后可能把馆名改成阿布扎比当代艺术博物馆，而古根海姆称并未收到通知。</li></ul><h2>为什么值得看</h2><p>一座新馆的开幕照，也把老牌美术馆的账本照进了光里。阿布扎比付钱买下的是古根海姆的策展能力、馆藏信用和全球品牌，纽约得到的则是能在经费紧绷时续命的收入；但当一个品牌在海外扩张得比在本土更豪华，就难免出现“用分馆养主馆，主馆却越来越装不下自己”的张力。比揭幕更值得继续看的是，新馆长能否补上捐赠基金，以及 2037 年之后这个名字还属不属于古根海姆。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-ai-doctor-clones",
+    "title": "时薪 500 美元：医生开始训练自己的 AI 克隆体",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "AI",
+      "医疗"
+    ],
+    "summary": "药企每年投入数十亿美元做市场调研，一批初创公司因此请医生训练自己的 AI 数字替身。",
+    "body": "<p class=\"article-lead\">医生最值钱的经验，正在被做成可以反复出租的数字替身。</p><h2>这篇在做什么</h2><p>药企每年花数十亿美元了解医生如何开药，一批初创公司于是请医生把自己的处方思路教给 AI。医生说，训练一个替身并不轻松：要接受访谈或通过电话回答问题，再反复纠正克隆体的错误；收费则因科室和参与深度而异。但公司给出的准确率宣传，与独立研究更谨慎的结论并不一致。</p><h2>关键结论</h2><ul><li>市场调研是这门生意的起点：药企每年为此投入数十亿美元，希望更具体地了解医生如何做处方选择。Brox 等公司把医生的回答做成可以反复提问的数字替身，称已有超过 1000 名医生参与；肿瘤科克隆体的报价约为 3000 美元，皮肤科略低，顶级药企的年度订阅费可达 200 万美元。</li><li>肾科医生 Brian Michel 起初接受了一小时访谈，后来改为多次打电话训练 AI；他估计首次访谈拿到约 400 美元，累计约 700 美元。Brox 首席执行官 Hamish Brocklebank 把这套流程比作给医生建一个能回答问题的数字分身，公司还声称其克隆体的回答准确率可达 87%，而只拿到基本人口信息的通用模型只有 48%。</li><li>哥伦比亚大学教授 Olivier Toubia 做了 2000 个数字分身来测试类似说法，发现克隆体确实更准，但提升并没有那么大——给通用模型配上基本人口信息后，表现就接近了。Brox 给每个回答标了“有依据”的等级，然而报道记录的演示中，克隆体生成的报告仍写出了真实医生从未说过的话。</li><li>这些替身已经开始反过来影响医生本人：有人和自己的克隆体对话，检查它是否曲解了自己的观点；还有人把它带进求职面试。对药企来说，这意味着可以看到医生在具体情境中的偏好；对医生来说，一旦一个会替自己说话的模型被租出去，准确性和责任归属就不再只是技术细节。</li></ul><h2>为什么值得看</h2><p>医生最值钱的经验，正在被做成可以反复出租的数字替身。文章最值得读的并不是报价，而是它对照了公司的准确率宣传和独立研究：给通用模型补上基本信息，就能抹掉相当一部分所谓“克隆优势”。这不代表数字替身没有价值，而是提醒我们，把一个职业判断拆成可计费的问答之前，必须先有办法验证它有没有替医生说过没说过的话。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-wikimedia-hardware-costs",
+    "title": "AI 热潮传导到维基百科：硬件年支出涨到三倍",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86166",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "维基百科",
+      "硬件",
+      "AI"
+    ],
+    "summary": "维基媒体基金会表示，自 2025 年 12 月以来，其硬件成本已涨到原来的三倍，年度支出从 400–500 万美元升至 1300 万美元。",
+    "body": "<p class=\"article-lead\">当算力变成稀缺资源，连免费的知识基础设施也要重新算账。</p><h2>这篇在做什么</h2><p>维基百科看起来只是一页页文字，背后仍有约 2500 台服务器撑着全球访问。现在，AI 基础设施对芯片和内存的抢购，把这家依赖捐款的非营利机构的硬件账单推高了好几倍；与此同时，机器人流量还在增加。当算力成为全行业的稀缺资源，免费的知识基础设施也不得不重新计算自己的可持续性。</p><h2>关键结论</h2><ul><li>维基媒体基金会称，自 2025 年 12 月以来，硬件成本已增至三倍，相关年度支出从原来的 400 万至 500 万美元上升到约 1300 万美元。基金会警告，这一变化会影响未来数年的预算规划，而不是一笔可以轻松吸收的一次性超支。</li><li>涨价来自两条同时收紧的线：一方面，全球 AI 数据中心建设抢走了大量内存芯片、处理器和存储设备，推高采购价格；另一方面，自动化机器人和抓取程序不断请求维基百科页面，给服务器、带宽和缓存基础设施带来额外压力。</li><li>维基百科的运营高度精简，约 2500 台服务器承担着庞大的全球访问量。基金会表示，其总预算约有一半用于技术及相关人员；硬件开支翻倍后，就要在新增服务器、维持现有冗余以及把资源留给其他项目之间做更难的取舍。</li><li>除了维持站点，基金会还计划向受信任的社区开发者提供 LLM 支持，例如帮助他们核对维基百科条目中的引用来源是否准确。这类应用需要额外的服务器和 GPU，而它们正是本轮涨价和短缺最集中的品类，因此这项计划也加深了预算的不确定性。</li></ul><h2>为什么值得看</h2><p>当算力变成稀缺资源，连免费的知识基础设施也要重新算账。维基百科的特别之处在于，它不是拿 AI 去和对手抢市场，而是想用语言模型帮志愿者做引用核查；好处是提高可靠性，代价是又要买 GPU。更大的问题是，AI 公司生产内容与抓取知识的成本，正在通过内存价格和机器人流量转嫁给一个靠小额捐款运转的公共品。这台机器能否继续便宜地开放，值得每个每天免费查资料的人关心。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86166\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-monkeys-knapsack",
+    "title": "猴子也会做背包问题：多数走贪心，偶尔比较组合",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86171",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "神经科学",
+      "认知"
+    ],
+    "summary": "背包问题要求在容量限制内挑出总价值最高的组合，选项一多，可能组合就指数增长。",
+    "body": "<p class=\"article-lead\">会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。</p><h2>这篇在做什么</h2><p>把有限的容量装满、又要让总价值最大，这就是背包问题；它听起来像计算机课上的练习，却也是动物在觅食和资源分配时可能遇到的抉择。研究人员记录猴子大脑时发现，它们并非只会每次都选眼前最值钱的那个：多数时候确实如此，但有时会停下来考虑几种组合，把电极植入脑内后，团队观察了背外侧前额叶皮层 202 个神经元在决策时的电活动，试图理解大脑如何在两种方式之间切换。</p><h2>关键结论</h2><ul><li>背包问题是组合优化里的经典难题：要在总重量不超过限制的前提下，从若干件不同价值和重量的物品中选出一个总价值最高的子集。它属于 NP 完全问题，随着候选物品增加，需要比较的组合数量呈指数增长，连人类往往也靠估而不做穷举。</li><li>在这项研究里，猴子面对的是需要自己做取舍的选项任务。多数试验中，它们的行为符合“贪心算法”：先挑当下价值最高或性价比最好的那个，再在剩下的容量里继续挑。这样决策快，但不能保证得到全局最优解。</li><li>约 30% 的试验中，猴子的选择不能用简单的贪心规则解释，反而更符合先构建多个可行组合、再在它们之间比较价值的模型。出现这种更复杂的决策时，猴子会花更长时间权衡；它们不是总能做对，但行为模式说明大脑有时愿意为更优的组合多付一点时间。</li><li>研究者把电极植入猴子的背外侧前额叶皮层，记录到 202 个神经元的电活动。这个脑区与工作记忆、计划和高级认知密切相关；通过比较不同选项价值和组合时神经活动的变化，研究试图找出大脑如何在“快而省力”的贪心与“慢而更可能最优”的组合比较之间切换。</li></ul><h2>为什么值得看</h2><p>会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。这项研究有趣的地方不是宣称猴子懂背包问题算法，而是把行为上的两种策略与具体脑区的神经元活动对应起来：贪心是默认的低成本模式，组合比较则像一种需要工作记忆和时间的备用模式。如果类似机制在人类身上也成立，我们既不用为“算错”过度惊讶，也可以更具体地追问，是什么让大脑愿意慢下来多想一步。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86171\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-cat-sized-crocodile",
+    "title": "一亿年前北美出现过家猫大小的鳄鱼",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86165",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "古生物",
+      "化石"
+    ],
+    "summary": "研究人员在美国爱达荷州东南部发现了两类约一亿年前的鳄类化石，其中一种属于已经灭绝的 Gobiosuchidae，体格只有家猫大小，体长略超过一米。",
+    "body": "<p class=\"article-lead\">不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。</p><h2>这篇在做什么</h2><p>一亿年前，北美的鳄类并不都像今天的鳄鱼那样守着沼泽。古生物学家在爱达荷州找到了一个只有家猫大小、腿却很长的小型陆生鳄类，以及一个体长可达七米的巨型亲戚。它们生活在同一片更广阔的生态图景里，也让人重新认识白垩纪鳄类的体型与生活方式有多多样。</p><h2>关键结论</h2><ul><li>研究人员在美国爱达荷州东南部的 Bonneville 县和 Caribou 县发现两件化石标本，埋藏于粉砂岩和砾岩地层中，年代约为一亿年前。相关描述让这一地区过去较少被了解的鳄形类动物群进入了视野。</li><li>其中一种属于已灭绝的 Gobiosuchidae 类群，体型只有家猫大小，体长略超过一米。它的四肢较长，骨骼特征显示其行动活跃，可能像猫一样在陆地追逐昆虫或小型脊椎动物，而不是趴在水底等待猎物靠近。</li><li>这种小个子鳄类的体型与今天的沼泽鳄、湿地鳄相去甚远，更接近一种敏捷的陆生捕食者。此前类似的 Gobiosuchidae 标本主要发现于中国、蒙古和西班牙，如今在北美也有发现，为追踪这个类群的分布与演化提供了新线索。</li><li>另一件标本属于 Paluxysuchidae 类群，体长约七米，略大于现存最大的鳄鱼。它与家猫大小的小型鳄类出现在同一项研究里，构成鲜明反差：白垩纪北美并不只有一种鳄鱼，而是同时容纳了小而灵巧的陆地型与体型庞大的巨型型。</li></ul><h2>为什么值得看</h2><p>不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。这些零散骨头之所以有意思，是因为它们提醒我们，现代鳄鱼那套半水生伏击的生活方式只是这个支系的一个分支，并非从一开始就注定。把一个一米出头的捕食者和一个七米的庞然大物放在同一张地图上，看到的不只是“最大”或“最小”的纪录，而是古代生态系统如何在体型与食性上腾出许多不同的位置。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86165\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-apple-intelligence-china",
+    "title": "等了 785 天，国行 Apple 智能终于上线",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "少数派",
+    "url": "https://sspai.com/post/118404",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "苹果",
+      "AI",
+      "iOS"
+    ],
+    "summary": "从 iPhone 16 发布时那句“为 Apple 智能预备好”算起，国行用户等了 785 天，Apple 智能才随 iOS 27.",
+    "body": "<p class=\"article-lead\">迟到不代表没准备好，但用户等的从来不只是功能列表。</p><h2>这篇在做什么</h2><p>“为 Apple 智能预备好”这句发布于 2024 年 9 月的文案，终于不再只是预告。国行 Apple 智能随新系统上线，端侧模型接管了一批日常小功能，阿里千问负责需要更多推理的请求，百度则提供识图搜索。它填上的是苹果在中国市场缺失的一块体验拼图，不过此时用户对 AI 手机的期待已经不只是帮你改邮件。</p><h2>关键结论</h2><ul><li>从 2024 年 9 月 10 日 iPhone 16 发布时官网写下“为 Apple 智能预备好”，到 785 天后正式上线，等待横跨了苹果好几代产品。可用的设备包括 iPhone 15 Pro 与 15 Pro Max、iPhone 16 以后各款以及 16e、17e，iPad 需要 M1 及以上芯片（mini 为 A17 Pro 及以上），Apple Silicon Mac 也在支持范围内。</li><li>首批功能多是本地模型擅长的任务：改写和润色文字的写作工具、圈掉路人或杂物的照片消除、实时翻译与视觉智能、用自然语言搜索照片、根据描述生成表情，以及把一长串通知压缩成摘要。作者实测开启后 Apple 智能的资源占用约为 5.92 GB，并提到最大可能需要下载约 7 GB；这部分模型取代不了云端的复杂推理。</li><li>遇到复杂的生成或推理请求时，用户可以手动启用阿里千问。按作者的说法，每次调用都要单独同意，数据不会用于训练、广告或跟踪；百度则主要负责识图搜索。这种把不同能力交给不同合作方的安排，是苹果在中国提供生成式 AI 的合规路径，也意味着用户面对的并不是一个始终由同一云端模型驱动的助手。</li><li>少数派的上手结论是“可用，但还不够惊喜”：Siri 的语言理解有进步，实时翻译能应付多数日常对话却仍显生硬；照片消除在简单背景上很干净，碰到复杂纹理就容易露馅；照片搜索也未必能准确理解所有自然语言描述。通知摘要被认为是实用的一项，但把整台手机上的许多小修小补放在同行大谈 Agent 的节点上，迟来的观感很难完全消除。</li></ul><h2>为什么值得看</h2><p>迟到不代表没准备好，但用户等的从来不只是功能列表。苹果这次选择端侧处理日常任务、云端按需调用合作模型，路径很务实，也把“何时把数据交给谁”摆到了每次授权里；真正需要观察的是权限设计会不会变成频繁打扰。另一个悬念是生态：当其他厂商让助手跨应用执行任务时，Siri 能否仅凭更好的文字和照片工具追上，而不让 785 天变成下一次等待的起点。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/118404\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "paper-2612-20313",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "date": "2026-12-15",
     "series": "戈壁滩周报汇总",
     "block": "paper",
-    "edition": 3,
+    "edition": 4,
     "section": "综合",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.18627",
+    "url": "https://arxiv.org/abs/2612.20313",
     "tags": [
       "ai生成",
       "论文"
     ],
-    "summary": "Lento 1.",
-    "body": "<p class=\"article-lead\">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor…</p><h2>这篇在做什么</h2><p>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18627\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18627\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://lento-1.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu<br>发布于 2026-12-11 · 推荐于 2026-12-14 · 45 ↑</p>"
+    "summary": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "body": "<p class=\"article-lead\">The cost of advancing frontier intelligence depends as much on software as on hardware.</p><h2>这篇在做什么</h2><p>The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.20313\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.20313\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://physionlabs.ai/nexcloud\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zhengqing Yuan, Jiahao Li, Qin Zhang<br>发布于 2026-12-12 · 推荐于 2026-12-15 · 30 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-21728",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.21728",
+    "tags": [
+      "ai生成",
+      "论文",
+      "world-action-models-wams",
+      "robotic-manipulation",
+      "joint-visual-prediction-and-action-generation"
+    ],
+    "summary": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "body": "<p class=\"article-lead\">World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.</p><h2>这篇在做什么</h2><p>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.21728\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.21728\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo<br>发布于 2026-12-14 · 推荐于 2026-12-15 · 39 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-19038",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "tags": [
+      "ai生成",
+      "论文",
+      "multimodal-large-language-models-mllms",
+      "visual-language-understanding",
+      "3d-native-mllm"
+    ],
+    "summary": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "body": "<p class=\"article-lead\">Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding…</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.19038\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.19038\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/ArcheOne-AI/ArcheOne-3D\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://archeone-ai.github.io/ArcheOne-3D/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 56 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "body": "<p class=\"article-lead\">Can autonomous AI agents make verifiable advances on open problems in physics?</p><h2>这篇在做什么</h2><p>Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18501\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18501\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/OpenRSI-Foundation/openphysics-bench\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://openrsi.foundation/openrsi-physics/#leaderboard\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 88 ↑</p>"
   },
   {
     "slug": "paper-2612-17541",
@@ -32,6 +243,23 @@ window.GOBI_POSTS = [
     ],
     "summary": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
     "body": "<p class=\"article-lead\">A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner…</p><h2>这篇在做什么</h2><p>A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17541\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17541\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/worv-ai/collaparte\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://worv-ai.github.io/collaparte/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee<br>发布于 2026-12-10 · 推荐于 2026-12-14 · 36 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-18627",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "date": "2026-12-14",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.18627",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Lento 1.",
+    "body": "<p class=\"article-lead\">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor…</p><h2>这篇在做什么</h2><p>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18627\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18627\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://lento-1.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu<br>发布于 2026-12-11 · 推荐于 2026-12-14 · 45 ↑</p>"
   },
   {
     "slug": "paper-2612-17072",
@@ -108,23 +336,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produ…</p><h2>这篇在做什么</h2><p>Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propose Cascaded Semantic Conditioning, which progressively integrates semantic conditioning and decoding across generation stages. Height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics guide shape generation and subsequent face semantic decoding. The resulting semantic meshes provide spatially aligned depth and semantic conditions for video diffusion, enabling realistic appearance generation along camera trajectories with flexible text-driven control. Extensive experiments across diverse urban layouts demonstrate that Planopolis achieves state-of-the-art layout adherence and structural coherence while producing realistic and semantically faithful urban appearances.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.16851\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.16851\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/Planopolis\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/Planopolis/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim<br>发布于 2026-12-10 · 推荐于 2026-12-13 · 29 ↑</p>"
   },
   {
-    "slug": "paper-2612-14377",
-    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-    "date": "2026-12-13",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.14377",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-    "body": "<p class=\"article-lead\">Household mobile manipulation alternates between cross-room search and bimanual manipulation.</p><h2>这篇在做什么</h2><p>Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.14377\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.14377\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/kaname-madoka18/MobileRUA\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://kaname-madoka18.github.io/mobilerua-page/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang<br>发布于 2026-12-09 · 推荐于 2026-12-13 · 32 ↑</p>"
-  },
-  {
     "slug": "paper-2611-38678",
     "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
     "date": "2026-12-13",
@@ -145,6 +356,23 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (…</p><h2>这篇在做什么</h2><p>Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.38678\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.38678\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：Jingyang Ou, Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, Yicheng Ji, Wenbo Su, Bo Zheng, Chongxuan Li<br>发布于 2026-11-28 · 推荐于 2026-12-13 · 29 ↑</p>"
   },
   {
+    "slug": "paper-2612-14377",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "date": "2026-12-13",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.14377",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "body": "<p class=\"article-lead\">Household mobile manipulation alternates between cross-room search and bimanual manipulation.</p><h2>这篇在做什么</h2><p>Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.14377\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.14377\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/kaname-madoka18/MobileRUA\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://kaname-madoka18.github.io/mobilerua-page/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang<br>发布于 2026-12-09 · 推荐于 2026-12-13 · 32 ↑</p>"
+  },
+  {
     "slug": "paper-2612-16918",
     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
     "date": "2026-12-12",
@@ -163,6 +391,26 @@ window.GOBI_POSTS = [
     ],
     "summary": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
     "body": "<p class=\"article-lead\">Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-…</p><h2>这篇在做什么</h2><p>Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.16918\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.16918\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Weiyu0726/MiDiVLA\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://weiyu0726.github.io/midivla/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang, Xiangyang Ji<br>发布于 2026-12-10 · 推荐于 2026-12-12 · 35 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-15464",
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "date": "2026-12-12",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.15464",
+    "tags": [
+      "ai生成",
+      "论文",
+      "character-image-animation",
+      "video-generative-models",
+      "fine-tuning"
+    ],
+    "summary": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "body": "<p class=\"article-lead\">Character image animation aims to animate a character in a still image using the motion from a reference video, and exis…</p><h2>这篇在做什么</h2><p>Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15464\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15464\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://editanimate.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 35 ↑</p>"
   },
   {
     "slug": "paper-2612-15910",
@@ -202,44 +450,21 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio record…</p><h2>这篇在做什么</h2><p>Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15631\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15631\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/QwenLM/Qwen-SVG\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://qwen.ai/blog?id=qwen-svg&show-html=home\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 51 ↑</p>"
   },
   {
-    "slug": "paper-2612-15464",
-    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-    "date": "2026-12-12",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.15464",
-    "tags": [
-      "ai生成",
-      "论文",
-      "character-image-animation",
-      "video-generative-models",
-      "fine-tuning"
-    ],
-    "summary": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-    "body": "<p class=\"article-lead\">Character image animation aims to animate a character in a still image using the motion from a reference video, and exis…</p><h2>这篇在做什么</h2><p>Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15464\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15464\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://editanimate.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai<br>发布于 2026-12-09 · 推荐于 2026-12-12 · 35 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-17246",
-    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "slug": "paper-2612-15097",
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
     "date": "2026-12-11",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 3,
     "section": "综合",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.17246",
+    "url": "https://arxiv.org/abs/2612.15097",
     "tags": [
       "ai生成",
-      "论文",
-      "large-foundation-models",
-      "latent-knowledge",
-      "parametric-knowledge"
+      "论文"
     ],
-    "summary": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-    "body": "<p class=\"article-lead\">Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably.</p><h2>这篇在做什么</h2><p>Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17246\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17246\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/muzishen/Awesome-Latent-Knowledge\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://latentknowledge.org/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang, Yue Feng, Shuyi Miao, Jian Yu, Xiaohao Liu, Jinhe Bi, Pengyang Shao, Yanpeng Sun<br>发布于 2026-12-10 · 推荐于 2026-12-11 · 77 ↑</p>"
+    "summary": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "body": "<p class=\"article-lead\">In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-…</p><h2>这篇在做什么</h2><p>In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15097\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15097\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Tencent/WeMM-Embedding\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu<br>发布于 2026-12-09 · 推荐于 2026-12-11 · 59 ↑</p>"
   },
   {
     "slug": "paper-2612-17181",
@@ -262,23 +487,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack expli…</p><h2>这篇在做什么</h2><p>Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17181\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17181\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Halley-Lab/Awesome-3D-Coding\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://halley-lab.github.io/3d-coding\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao<br>发布于 2026-12-10 · 推荐于 2026-12-11 · 65 ↑</p>"
   },
   {
-    "slug": "paper-2612-15097",
-    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-    "date": "2026-12-11",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.15097",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-    "body": "<p class=\"article-lead\">In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-…</p><h2>这篇在做什么</h2><p>In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.15097\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.15097\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Tencent/WeMM-Embedding\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu<br>发布于 2026-12-09 · 推荐于 2026-12-11 · 59 ↑</p>"
-  },
-  {
     "slug": "paper-2612-14777",
     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
     "date": "2026-12-11",
@@ -296,24 +504,24 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motio…</p><h2>这篇在做什么</h2><p>Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.14777\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.14777\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/GenuX-Tech/ObjectAnchor\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://genuxtech.com/research/object-anchor/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han<br>发布于 2026-12-09 · 推荐于 2026-12-11 · 76 ↑</p>"
   },
   {
-    "slug": "paper-2612-13820",
-    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-    "date": "2026-12-10",
+    "slug": "paper-2612-17246",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "date": "2026-12-11",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 3,
     "section": "综合",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.13820",
+    "url": "https://arxiv.org/abs/2612.17246",
     "tags": [
       "ai生成",
       "论文",
-      "vision-language-models",
-      "vlms",
-      "human-centric-benchmarks"
+      "large-foundation-models",
+      "latent-knowledge",
+      "parametric-knowledge"
     ],
-    "summary": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-    "body": "<p class=\"article-lead\">Vision-language models (VLMs) are increasingly used to infer human states from video.</p><h2>这篇在做什么</h2><p>Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.13820\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.13820\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/FacePhys/PsyPhys-Bench\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://facephys.github.io/PsyPhys-Bench/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang, Peiyu Wang, Mingyu Zhang, Yiru Zhang, Wenrui Liang, Sicheng Dai, Yuntao Wang, Yuanchun Shi<br>发布于 2026-12-08 · 推荐于 2026-12-10 · 109 ↑</p>"
+    "summary": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "body": "<p class=\"article-lead\">Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably.</p><h2>这篇在做什么</h2><p>Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.17246\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.17246\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/muzishen/Awesome-Latent-Knowledge\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://latentknowledge.org/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang, Yue Feng, Shuyi Miao, Jian Yu, Xiaohao Liu, Jinhe Bi, Pengyang Shao, Yanpeng Sun<br>发布于 2026-12-10 · 推荐于 2026-12-11 · 77 ↑</p>"
   },
   {
     "slug": "paper-2612-12838",
@@ -374,6 +582,26 @@ window.GOBI_POSTS = [
     ],
     "summary": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
     "body": "<p class=\"article-lead\">On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories.</p><h2>这篇在做什么</h2><p>On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.09310\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.09310\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/AMAP-ML/ECOS\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz<br>发布于 2026-12-06 · 推荐于 2026-12-10 · 86 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-13820",
+    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "date": "2026-12-10",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.13820",
+    "tags": [
+      "ai生成",
+      "论文",
+      "vision-language-models",
+      "vlms",
+      "human-centric-benchmarks"
+    ],
+    "summary": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "body": "<p class=\"article-lead\">Vision-language models (VLMs) are increasingly used to infer human states from video.</p><h2>这篇在做什么</h2><p>Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.13820\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.13820\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/FacePhys/PsyPhys-Bench\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://facephys.github.io/PsyPhys-Bench/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang, Peiyu Wang, Mingyu Zhang, Yiru Zhang, Wenrui Liang, Sicheng Dai, Yuntao Wang, Yuanchun Shi<br>发布于 2026-12-08 · 推荐于 2026-12-10 · 109 ↑</p>"
   },
   {
     "slug": "w-2612-retro-tech",
@@ -456,83 +684,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。</p><h2>这篇在做什么</h2><p>历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。他从亚丁、杭州、苏拉特的商人资本讲起，用信用工具、船队、城市的规模说明这套东西是多地长期共造的；再用产出份额与专利数据说明，所谓「欧洲奇迹」在统计上早已退潮。</p><h2>关键结论</h2><ul><li>主流叙事把资本主义写成欧洲发明——Weber、Brenner、Ferguson、Landes、Mokyr，连 Marx 都留了一个「亚细亚生产方式」的位置；Beckert 说这更像是十九世纪欧洲人写给自己看的历史。</li><li>反例是具体的：亚丁在 10 至 15 世纪连接三大洲的商路，13 世纪的杭州已有百万人口，飞钱、飞钞、hawāla、suftaja 这些信用工具早就在运转；1663 年的苏拉特有十万人口，商人 Mulla Abd al-Ghafur 名下就有二十艘船。</li><li>数据方面，2024 年全球 72% 的产出发生在欧洲与美国之外；中国、印度、印尼、韩国合计约占世界产出的三分之一、制造业增加值的 36%（欧美合计 34%，英国 1.81%）；全球七成专利在亚洲，G7 按购买力平价只剩 29%，1980 年代还是一倍于此。</li><li>欧洲及其衍生国的 GDP 份额从 1950 年的 70% 一路降到 1975 年 63%、2000 年 51%、2023 年 39%；而 1800 年亚洲仍占约六成。Beckert 认为转折点是殖民摧毁了本地资本与国家权力的联结，而 1947 年印度独立那一批去殖民化，是二十世纪资本主义最重要的事件。</li></ul><h2>为什么值得看</h2><p>这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。读完之后再看「西方发明了现代经济」这套说法，会觉得它像一份没有附录的简历。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
   },
   {
-    "slug": "paper-2612-11222",
-    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-    "date": "2026-12-08",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "世界模型",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.11222",
-    "tags": [
-      "ai生成",
-      "论文",
-      "world-models",
-      "video-generation",
-      "street-view-images"
-    ],
-    "summary": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-    "body": "<p class=\"article-lead\">For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on stree…</p><h2>这篇在做什么</h2><p>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.11222\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.11222\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/naver-ai/seoul-drive-model\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://seoul-drive-model.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun<br>发布于 2026-12-07 · 推荐于 2026-12-08 · 90 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-10935",
-    "title": "ManyUp: Multi-View Any Feature Upsampling",
-    "date": "2026-12-08",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.10935",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "ManyUp: Multi-View Any Feature Upsampling",
-    "body": "<p class=\"article-lead\">Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling parad…</p><h2>这篇在做什么</h2><p>Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.10935\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.10935\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/ManyUp\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/ManyUp/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung, Honggyu An, Minseop Kwak, Jisang Han, Yeji Choi, Minkyeong Jeon, Seungryong Kim<br>发布于 2026-12-04 · 推荐于 2026-12-08 · 36 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-05701",
-    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-    "date": "2026-12-08",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "具身智能",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.05701",
-    "tags": [
-      "ai生成",
-      "论文",
-      "levels-of-embodied-intelligence",
-      "embodied-systems",
-      "learning-autonomy"
-    ],
-    "summary": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-    "body": "<p class=\"article-lead\">We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems…</p><h2>这篇在做什么</h2><p>We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05701\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05701\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Roban-AI/levels-of-embodied-intelligence\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://roban-ai.github.io/blog/levels-of-embodied-intelligence/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song, Ieng Hou U, Peiyan Li, Yifan Xie, Jinkun Liu, Wen-Tse Chen, Huixuan Cheng<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 80 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-05429",
-    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-    "date": "2026-12-08",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 3,
-    "section": "混合专家",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.05429",
-    "tags": [
-      "ai生成",
-      "论文",
-      "mixture-of-experts-backbone",
-      "streaming-video-model",
-      "character-interaction"
-    ],
-    "summary": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-    "body": "<p class=\"article-lead\">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming.</p><h2>这篇在做什么</h2><p>We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05429\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05429\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 142 ↑</p>"
-  },
-  {
     "slug": "c-2612-tianwen2",
     "title": "天问二号在小行星上取到样：一次「碰一下就走」的成功",
     "date": "2026-12-08",
@@ -613,24 +764,98 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">这是一篇很诚实的「劝退文」，但它没有劝退，而是把「要不要出国读书」拆成十几个可以查证的小问题——学费多少、学分够不够、不够能不能补、毕业能不能留下。</p><h2>这篇在做什么</h2><p>作者工作几年后动了再读一个硕士的念头，花一年时间查学费、看项目、跑中介、算机会成本，最后写成一份很具体的决策笔记：各国硕士分别是什么「商品」、伦敦一年要花多少钱、欧陆为什么便宜，以及她为什么仍然没有下定决心。</p><h2>关键结论</h2><ul><li>她把一年制硕士按地区拆成几类：英、澳、港多是学校创收项目（QS 高、学费贵、基本不面试），欧陆看重课程匹配且常要本地语言，北美与研究型硕士含金量高但要面试甚至套磁，韩国、俄罗斯、马来西亚便宜好进但「水硕」名声在外。</li><li>成本算得很细：伦敦一年制总花费通常要准备 50 至 70 万人民币；美国私立学费可达 70 万、公立二三十万，两年制还要再加一年生活费；欧陆公立大学一年十几万就能读下来，Erasmus Mundus 甚至免学费、还发每月一千多欧津贴。</li><li>她用 AI 抓课程大纲、和自己的简历比对重合度，先筛掉「申请不上」「学了没加成」「学费超 50 万」的项目，最后留下 4 个英国、4 个美国、3 个欧洲项目，分属三个方向。</li><li>结论偏冷静：以英国为例，从学签或毕业生签证转成工签的中国人只占全部学签的 1%；她判断这一两年硕士对职业层级的提升有限，断掉一年工作反而是实打实的损失。</li></ul><h2>为什么值得看</h2><p>这是一篇很诚实的「劝退文」，但它没有劝退，而是把「要不要出国读书」拆成十几个可以查证的小问题——学费多少、学分够不够、不够能不能补、毕业能不能留下。想清楚之后，答案往往自己就浮出来了。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/120120\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
   },
   {
-    "slug": "paper-2612-06310",
-    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "slug": "paper-2612-10935",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.10935",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "ManyUp: Multi-View Any Feature Upsampling",
+    "body": "<p class=\"article-lead\">Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling parad…</p><h2>这篇在做什么</h2><p>Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.10935\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.10935\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/ManyUp\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/ManyUp/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung, Honggyu An, Minseop Kwak, Jisang Han, Yeji Choi, Minkyeong Jeon, Seungryong Kim<br>发布于 2026-12-04 · 推荐于 2026-12-08 · 36 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05701",
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "具身智能",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05701",
+    "tags": [
+      "ai生成",
+      "论文",
+      "levels-of-embodied-intelligence",
+      "embodied-systems",
+      "learning-autonomy"
+    ],
+    "summary": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "body": "<p class=\"article-lead\">We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems…</p><h2>这篇在做什么</h2><p>We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05701\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05701\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Roban-AI/levels-of-embodied-intelligence\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://roban-ai.github.io/blog/levels-of-embodied-intelligence/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song, Ieng Hou U, Peiyan Li, Yifan Xie, Jinkun Liu, Wen-Tse Chen, Huixuan Cheng<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 80 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-11222",
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "世界模型",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.11222",
+    "tags": [
+      "ai生成",
+      "论文",
+      "world-models",
+      "video-generation",
+      "street-view-images"
+    ],
+    "summary": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "body": "<p class=\"article-lead\">For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on stree…</p><h2>这篇在做什么</h2><p>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.11222\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.11222\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/naver-ai/seoul-drive-model\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://seoul-drive-model.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun<br>发布于 2026-12-07 · 推荐于 2026-12-08 · 90 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05429",
+    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "date": "2026-12-08",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 3,
+    "section": "混合专家",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05429",
+    "tags": [
+      "ai生成",
+      "论文",
+      "mixture-of-experts-backbone",
+      "streaming-video-model",
+      "character-interaction"
+    ],
+    "summary": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "body": "<p class=\"article-lead\">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming.</p><h2>这篇在做什么</h2><p>We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05429\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05429\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://github.com/shengshu-ai/Vidu-S3\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 142 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-02821",
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
     "date": "2026-12-06",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 2,
-    "section": "video-editing-models",
+    "section": "综合",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.06310",
+    "url": "https://arxiv.org/abs/2612.02821",
     "tags": [
       "ai生成",
-      "论文",
-      "video-editing-models",
-      "pretrained-video-generation-models",
-      "source-tokens"
+      "论文"
     ],
-    "summary": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-    "body": "<p class=\"article-lead\">Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co…</p><h2>这篇在做什么</h2><p>Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.06310\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.06310\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://cornell-vailab.github.io/DnA/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 34 ↑</p>"
+    "summary": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "body": "<p class=\"article-lead\">Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.</p><h2>这篇在做什么</h2><p>Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02821\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02821\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/allenai/dr-tulu2\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://allenai.org/blog/dr-tulu2\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai<br>发布于 2026-12-01 · 推荐于 2026-12-06 · 27 ↑</p>"
   },
   {
     "slug": "paper-2612-05439",
@@ -673,58 +898,24 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of vie…</p><h2>这篇在做什么</h2><p>Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before choosing its next action. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B and Muse Glimmer-30B reach 72.8% and 68.3% average task accuracy, within 0.7 and 2.5 points of their oracle-view accuracies, and on held-out scenes Qwen exceeds the strongest of five exploration baselines by 11.2 points with fewer actions. This elicitation helps when the model reasons over it, raising Qwen's accuracy over the benchmark's original setup by 5.9 points with reasoning but only 0.5 points without it. Most remaining errors come from answering incorrectly despite sufficient evidence or stopping before acquiring it, not from running out of actions. On a physical mobile manipulator, Qwen answers 66.9% of 160 questions across eight tasks, against 24.4% from the initial view and 71.9% from oracle views captured by a human operator.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03306\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03306\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Leesangoh/rethinking-active-perception-code\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://leesangoh.github.io/rethinking-active-perception/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Sangoh Lee, Sangwoo Mo, Wook-Shin Han<br>发布于 2026-12-02 · 推荐于 2026-12-06 · 29 ↑</p>"
   },
   {
-    "slug": "paper-2612-02821",
-    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "slug": "paper-2612-06310",
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
     "date": "2026-12-06",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 2,
-    "section": "综合",
+    "section": "video-editing-models",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.02821",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-    "body": "<p class=\"article-lead\">Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.</p><h2>这篇在做什么</h2><p>Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02821\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02821\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/allenai/dr-tulu2\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://allenai.org/blog/dr-tulu2\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai<br>发布于 2026-12-01 · 推荐于 2026-12-06 · 27 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-05524",
-    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-    "date": "2026-12-05",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "joint-trajectory-and-distribution-distillation",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.05524",
+    "url": "https://arxiv.org/abs/2612.06310",
     "tags": [
       "ai生成",
       "论文",
-      "joint-trajectory-and-distribution-distillation",
-      "few-step-diffusion-models",
-      "distributional-drift"
+      "video-editing-models",
+      "pretrained-video-generation-models",
+      "source-tokens"
     ],
-    "summary": "AnyFlow 2.",
-    "body": "<p class=\"article-lead\">Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distribu…</p><h2>这篇在做什么</h2><p>Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05524\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05524\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://nvlabs.github.io/AnyFlow/2.0/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 45 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-05163",
-    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-    "date": "2026-12-05",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.05163",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-    "body": "<p class=\"article-lead\">Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.</p><h2>这篇在做什么</h2><p>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05163\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05163\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://xpeng-robotics.github.io/EviPilot\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, Weizhen Li, Lei Yi, Wenwei Zhang, Jing Li, Yixiao Ge<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 39 ↑</p>"
+    "summary": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "body": "<p class=\"article-lead\">Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co…</p><h2>这篇在做什么</h2><p>Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.06310\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.06310\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://cornell-vailab.github.io/DnA/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor<br>发布于 2026-12-03 · 推荐于 2026-12-06 · 34 ↑</p>"
   },
   {
     "slug": "paper-2612-04357",
@@ -747,6 +938,23 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate re…</p><h2>这篇在做什么</h2><p>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04357\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04357\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/yanghyeonseo/GPL\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://gpl.hsyang.com/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin<br>发布于 2026-12-02 · 推荐于 2026-12-05 · 35 ↑</p>"
   },
   {
+    "slug": "paper-2612-05163",
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "date": "2026-12-05",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05163",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "body": "<p class=\"article-lead\">Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.</p><h2>这篇在做什么</h2><p>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05163\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05163\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://xpeng-robotics.github.io/EviPilot\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, Weizhen Li, Lei Yi, Wenwei Zhang, Jing Li, Yixiao Ge<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 39 ↑</p>"
+  },
+  {
     "slug": "paper-2612-03411",
     "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
     "date": "2026-12-05",
@@ -762,6 +970,46 @@ window.GOBI_POSTS = [
     ],
     "summary": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
     "body": "<p class=\"article-lead\">Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects tha…</p><h2>这篇在做什么</h2><p>Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03411\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03411\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/NVlabs/USDCraft\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://nvlabs.github.io/USDCraft/v2/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang<br>发布于 2026-12-02 · 推荐于 2026-12-05 · 42 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-05524",
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "date": "2026-12-05",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "joint-trajectory-and-distribution-distillation",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.05524",
+    "tags": [
+      "ai生成",
+      "论文",
+      "joint-trajectory-and-distribution-distillation",
+      "few-step-diffusion-models",
+      "distributional-drift"
+    ],
+    "summary": "AnyFlow 2.",
+    "body": "<p class=\"article-lead\">Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distribu…</p><h2>这篇在做什么</h2><p>Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.05524\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.05524\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://nvlabs.github.io/AnyFlow/2.0/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao<br>发布于 2026-12-03 · 推荐于 2026-12-05 · 45 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-00725",
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "date": "2026-12-04",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "multimodal-large-language-models-mllms",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.00725",
+    "tags": [
+      "ai生成",
+      "论文",
+      "multimodal-large-language-models-mllms",
+      "embodied-agents",
+      "frontier-mllms"
+    ],
+    "summary": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "body": "<p class=\"article-lead\">As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than int…</p><h2>这篇在做什么</h2><p>As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.00725\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.00725\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/r1234chen/PuzzleMixEscape\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://r1234chen.github.io/PuzzleMixEscape/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Ran Chen, Haodong Wang, Haojian Huang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 73 ↑</p>"
   },
   {
     "slug": "paper-2612-03907",
@@ -801,26 +1049,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving cont…</p><h2>这篇在做什么</h2><p>We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.01618\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.01618\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/WeChatCV/WeGen2\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://wechatcv.github.io/WeGen2/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 87 ↑</p>"
   },
   {
-    "slug": "paper-2612-00725",
-    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-    "date": "2026-12-04",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "multimodal-large-language-models-mllms",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.00725",
-    "tags": [
-      "ai生成",
-      "论文",
-      "multimodal-large-language-models-mllms",
-      "embodied-agents",
-      "frontier-mllms"
-    ],
-    "summary": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-    "body": "<p class=\"article-lead\">As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than int…</p><h2>这篇在做什么</h2><p>As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.00725\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.00725\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/r1234chen/PuzzleMixEscape\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://r1234chen.github.io/PuzzleMixEscape/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Ran Chen, Haodong Wang, Haojian Huang<br>发布于 2026-12-01 · 推荐于 2026-12-04 · 73 ↑</p>"
-  },
-  {
     "slug": "paper-2611-41659",
     "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
     "date": "2026-12-04",
@@ -836,23 +1064,6 @@ window.GOBI_POSTS = [
     ],
     "summary": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
     "body": "<p class=\"article-lead\">GUI tasks require repeated visual grounding, whose efficiency is key to completion time.</p><h2>这篇在做什么</h2><p>GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.41659\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.41659\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/DANG-ai/ScreenSpot-Efficiency-Code\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://dang-ai.github.io/ScreenSpot-Efficiency/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng, Chuang Wang, Hengrui Kang, Zhutao Lv, Junyan Ye, Conghui He, Weijia Li<br>发布于 2026-11-30 · 推荐于 2026-12-04 · 128 ↑</p>"
-  },
-  {
-    "slug": "paper-2612-04362",
-    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-    "date": "2026-12-03",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.04362",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-    "body": "<p class=\"article-lead\">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting…</p><h2>这篇在做什么</h2><p>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04362\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04362\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/MirroS-Lab/EmbodiVerse\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://embodiverse.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 65 ↑</p>"
   },
   {
     "slug": "paper-2612-04349",
@@ -875,26 +1086,6 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (…</p><h2>这篇在做什么</h2><p>Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04349\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04349\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cvlab-kaist/Quartet4D\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cvlab-kaist.github.io/Quartet4D/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee, Minho Shim, Seungryong Kim<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 51 ↑</p>"
   },
   {
-    "slug": "paper-2612-03216",
-    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-    "date": "2026-12-03",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "vision-language-models-vlms",
-    "source": "",
-    "url": "https://arxiv.org/abs/2612.03216",
-    "tags": [
-      "ai生成",
-      "论文",
-      "vision-language-models-vlms",
-      "unified-multimodal-models-umms",
-      "diffusion-backbones"
-    ],
-    "summary": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-    "body": "<p class=\"article-lead\">Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extendin…</p><h2>这篇在做什么</h2><p>Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03216\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03216\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/ernie-research/Beers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://ernie-research.github.io/Beers/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 62 ↑</p>"
-  },
-  {
     "slug": "paper-2612-01413",
     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
     "date": "2026-12-03",
@@ -915,58 +1106,41 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation incre…</p><h2>这篇在做什么</h2><p>Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.01413\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.01413\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/OpenDCAI/GameFactory-3A\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua<br>发布于 2026-12-01 · 推荐于 2026-12-03 · 52 ↑</p>"
   },
   {
-    "slug": "paper-2612-02442",
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "date": "2026-12-02",
+    "slug": "paper-2612-03216",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "date": "2026-12-03",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 2,
-    "section": "agent-harnesses",
+    "section": "vision-language-models-vlms",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.02442",
+    "url": "https://arxiv.org/abs/2612.03216",
     "tags": [
       "ai生成",
       "论文",
-      "agent-harnesses",
-      "frontier-models",
-      "threshold-compaction"
+      "vision-language-models-vlms",
+      "unified-multimodal-models-umms",
+      "diffusion-backbones"
     ],
-    "summary": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "body": "<p class=\"article-lead\">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met…</p><h2>这篇在做什么</h2><p>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02442\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02442\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/microsoft/FreeHand\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://microsoft.github.io/FreeHand/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 90 ↑</p>"
+    "summary": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "body": "<p class=\"article-lead\">Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extendin…</p><h2>这篇在做什么</h2><p>Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.03216\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.03216\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/ernie-research/Beers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://ernie-research.github.io/Beers/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 62 ↑</p>"
   },
   {
-    "slug": "paper-2612-02428",
-    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-    "date": "2026-12-02",
+    "slug": "paper-2612-04362",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "date": "2026-12-03",
     "series": "戈壁滩周报汇总",
     "block": "paper",
     "edition": 2,
     "section": "综合",
     "source": "",
-    "url": "https://arxiv.org/abs/2612.02428",
+    "url": "https://arxiv.org/abs/2612.04362",
     "tags": [
       "ai生成",
       "论文"
     ],
-    "summary": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-    "body": "<p class=\"article-lead\">Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded bo…</p><h2>这篇在做什么</h2><p>Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02428\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02428\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/GenRender-Hub/Awesome-Generative-Renderers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://genrender-hub.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 108 ↑</p>"
-  },
-  {
-    "slug": "paper-2611-41434",
-    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-    "date": "2026-12-02",
-    "series": "戈壁滩周报汇总",
-    "block": "paper",
-    "edition": 2,
-    "section": "综合",
-    "source": "",
-    "url": "https://arxiv.org/abs/2611.41434",
-    "tags": [
-      "ai生成",
-      "论文"
-    ],
-    "summary": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-    "body": "<p class=\"article-lead\">Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more…</p><h2>这篇在做什么</h2><p>Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.41434\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.41434\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/AI45Lab/AgentDoG\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi, Qinghua Mao, Yu Li, Xinhao Li, Haoyu Wang, Dadi Guo, Zhonghao Yang, Jiachen Ma<br>发布于 2026-11-30 · 推荐于 2026-12-02 · 97 ↑</p>"
+    "summary": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "body": "<p class=\"article-lead\">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting…</p><h2>这篇在做什么</h2><p>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.04362\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.04362\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/MirroS-Lab/EmbodiVerse\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://embodiverse.github.io\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz<br>发布于 2026-12-02 · 推荐于 2026-12-03 · 65 ↑</p>"
   },
   {
     "slug": "paper-2611-37452",
@@ -989,6 +1163,69 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the…</p><h2>这篇在做什么</h2><p>Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.37452\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.37452\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/shuyansy/TGR-Reliance\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://shuyansy.github.io/TGR-Reliance/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yan Shu, Thomas De Min, Moreno D'Incà, Massimiliano Mancini, Paolo Rota<br>发布于 2026-11-27 · 推荐于 2026-12-02 · 74 ↑</p>"
   },
   {
+    "slug": "paper-2612-02442",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "agent-harnesses",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "tags": [
+      "ai生成",
+      "论文",
+      "agent-harnesses",
+      "frontier-models",
+      "threshold-compaction"
+    ],
+    "summary": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "body": "<p class=\"article-lead\">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met…</p><h2>这篇在做什么</h2><p>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02442\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02442\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/microsoft/FreeHand\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://microsoft.github.io/FreeHand/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 90 ↑</p>"
+  },
+  {
+    "slug": "paper-2611-41434",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2611.41434",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "body": "<p class=\"article-lead\">Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more…</p><h2>这篇在做什么</h2><p>Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2611.41434\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2611.41434\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/AI45Lab/AgentDoG\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi, Qinghua Mao, Yu Li, Xinhao Li, Haoyu Wang, Dadi Guo, Zhonghao Yang, Jiachen Ma<br>发布于 2026-11-30 · 推荐于 2026-12-02 · 97 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-02428",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "date": "2026-12-02",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 2,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.02428",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "body": "<p class=\"article-lead\">Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded bo…</p><h2>这篇在做什么</h2><p>Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.02428\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.02428\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/GenRender-Hub/Awesome-Generative-Renderers\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://genrender-hub.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng<br>发布于 2026-12-01 · 推荐于 2026-12-02 · 108 ↑</p>"
+  },
+  {
+    "slug": "08",
+    "title": "一言08",
+    "date": "2026-12-02",
+    "series": "随笔",
+    "tags": [],
+    "summary": "我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。",
+    "body": "<p class=\"article-lead\">我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。</p><p>我深深地感到害怕，恐慌，不安，就好像冰凉的溪水倾倒在体内，流入了心脏，使我乍然间凝固，一动不动。那女孩从未告诉我这么做的后果，但所有人却以为我懂得，还以为我不会做出这档子事。然而我做了，做的一塌糊涂，让我不得不继续考虑我的未来该如何生存，也许法官会网开一面，也许我在监狱里不会遭受欺凌……但总之，这绝不是我想要的结果，无论走向何方，我都感受到深深的绝望。  我觉得在地上躺倒的死亡的男孩，我已经不再爱他了，对比现在我所要面临的事情，那些，爱情，爱恋，模糊的，引诱我导向罪恶的欲望，都变得黏腻了。我手上还流淌着猩红的鲜血，刀光令我眼痛，我竟然干出了杀人的事！</p>\n"
+  },
+  {
     "slug": "post-20261202-mskw",
     "title": "关键词写作游戏",
     "date": "2026-12-02",
@@ -1005,15 +1242,6 @@ window.GOBI_POSTS = [
     "tags": [],
     "summary": "",
     "body": "<p>写下这篇迟到的诗<br />\n述清我意识到的<br />\n和我掩盖的心绪<br />\n若我真的完全忘记<br />\n何必拿纸牌测炼真心？<br />\n但我打来删去，辗转不停<br />\n最终想说的却只有一句——<br />\n原来我只是爱上我幻想的你<br />\n一个成语——兰因絮果<br />\n一个单词——disillusioning</p>\n"
-  },
-  {
-    "slug": "08",
-    "title": "一言08",
-    "date": "2026-12-02",
-    "series": "随笔",
-    "tags": [],
-    "summary": "我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。",
-    "body": "<p class=\"article-lead\">我发现我真的很喜欢写点血肉模糊的东西，尤其是以前。</p><p>我深深地感到害怕，恐慌，不安，就好像冰凉的溪水倾倒在体内，流入了心脏，使我乍然间凝固，一动不动。那女孩从未告诉我这么做的后果，但所有人却以为我懂得，还以为我不会做出这档子事。然而我做了，做的一塌糊涂，让我不得不继续考虑我的未来该如何生存，也许法官会网开一面，也许我在监狱里不会遭受欺凌……但总之，这绝不是我想要的结果，无论走向何方，我都感受到深深的绝望。  我觉得在地上躺倒的死亡的男孩，我已经不再爱他了，对比现在我所要面临的事情，那些，爱情，爱恋，模糊的，引诱我导向罪恶的欲望，都变得黏腻了。我手上还流淌着猩红的鲜血，刀光令我眼痛，我竟然干出了杀人的事！</p>\n"
   },
   {
     "slug": "w-2612-wiregrass",
@@ -1244,52 +1472,22 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">值得留意的是政策顺序：先放开额度，再让市场自己选。</p><h2>这篇在做什么</h2><p>阿根廷去年开放 5 万辆电动车免关税进口，一年之内中国品牌在这个长期由本地组装厂把持的市场里从边缘走到台前。报道把这条曲线放在米莱的开放实验与特朗普的关税压力之间来看。</p><h2>关键结论</h2><ul><li>今年前 10 个月，中国品牌在阿根廷新车销量中的占比从不足 5% 升到 11% 以上。</li><li>比亚迪、吉利、北汽、奇瑞是主要进入者，价格普遍低于本地组装车型。</li><li>米莱政府把开放进口当作压制通胀的手段，这与美国要求其收紧对华贸易的立场存在分歧。</li><li>本地汽车业警告就业受冲击，而消费者用订单投票。</li></ul><h2>为什么值得看</h2><p>值得留意的是政策顺序：先放开额度，再让市场自己选。关税在这里不是产业政策工具，而是物价工具——代价落在谁的就业上，报道没有回避。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
   },
   {
-    "slug": "post-20261201-zf4m",
-    "title": "永远不会知晓“爱”",
-    "date": "2026-12-01",
-    "series": "同人",
-    "tags": [
-      "伏哈",
-      "短打"
-    ],
-    "summary": "过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。",
-    "body": "<p class=\"article-lead\">过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。</p><p>汤姆和哈利二人扭打在一起，两人都撞倒在地上，撞翻了餐桌和椅子。汤姆略显优势，先一步控制住了哈利。他们如此长时间的相处却在交谈了短短十分钟后就惨遭崩溃。透过汤姆·里德尔那双眼睛，哈利看到了什么。他借机踩着桌子借力，用力将汤姆翻倒在下。哈利这次终于看清了。他终于撕开了汤姆一直以来伪装的所谓“爱意”：那栖伏于汤姆胸腔内不断跳动的心脏，本应灌满鲜血，如今却欲壑难填。而他们之间建立的羁绊，没有成为连结彼此的纽带，却变成了刺痛他的荆棘。哈利对汤姆下手的力气更重了，生生在其脖上掐出了痕迹。他感觉到自己身体从未有过如此之悲伤，以至于撕心裂肺，痛彻心扉。豆大的泪珠不断从眼眶滑落……他栽倒在了一个永远不会知晓“爱”的怪物身上。</p>\n"
-  },
-  {
-    "slug": "post-20261201-wj44",
-    "title": "消解疯狂(依旧是游戏文本脑洞)",
+    "slug": "01",
+    "title": "一言 01",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>所有人看着被太阳暴晒在土地上的尸体，十分惨烈，令人不忍直视。</p>\n<p>（当主角是洛佩兹）<br />\n你迸射出无与伦比的激情，那一瞬，你抓住了它，就好像口齿干涸的流浪者终于见到了水，然后你明白这尸体是你造成的。对，你不知怎么的，在所有人沉睡的时候，杀死了一名无辜者，此前他并未与你发生任何冲突，但他确实于你而言毫无用处。</p>\n<p>（如果回忆成功的话）<br />\n昨晚发生的事被你揭开，如同创伤在大脑上狠狠作痛。你很厌烦这个家伙，恰好，你又需要一剂振作剂，让你从无源无头无尽无穷的疯狂中解脱。所以你杀了他，对吗？那天晚上你犯下了杀戮，扼住此人尖剧而恐怖的惨叫声，你甚至没想到要收拾惨剧，就沉沉睡去了。</p>\n<p>（队友有Hayley Barnett赫利·巴尼特）<br />\n他双眉紧皱，一眨不眨地盯着眼前这片狼藉，按平时，他会很严谨地分析一遍，接着迅速地给出结论，可现在却毫无动静。其他人似乎都在等着赫利发号施令，然而，赫利这次并没这个打算。<br />\n“好了，既然大家都不知道是怎么一回事，那就先放在这儿吧。”<br />\n这句话结束后，其他人就耸耸肩都走开了，只剩下你和赫利。</p>\n<p>你知道他完全看出来了，你根本没有做任何掩饰手段，甚至你手腕上还残留着一点黏腻湿滑的感觉。赫利为什么不说呢，向所有人告知这都是你造成的，无论是不在场证明，现场的线索还是你这段时间极其恶劣的精神状态，无一例外，除了你不会是别人。他深爱着你，以至于违背了以往的原则，去包庇你。</p>\n<p>（选择：诚实）<br />\n“我，我做了……”太糟糕了，太糟糕了，这样的回答。你感到赫利看着你的视线，仿佛你赤身裸体，仿佛回到幼时被妈妈发现第一次撒谎那时，身体急躁地慌张，背部也好像在颤抖。你急切的用你的眼神投向对方，看到他面色有一瞬间释怀。<br />\n“不必担心，我不会说出去的。”<br />\n但是，真的吗？只要你还处在如此濒临崩溃的疯狂状态，你就不可能一直控制下去，你很有可能会再一次犯下错误，到时候，他还能继续这样宽容你？还是会抛弃你、舍弃你、对你感到失望透顶。<br />\n不能再有下一次了，你决定。<br />\n「所有疯狂全部消解」</p>\n<p>（选择：撒谎）<br />\n难道你撒谎他就能把你怎么样了吗？不会的，你们彼此牵绊的太深太深了，你之于他，就如同他之于你，就算你犯下在可恶的行径，赫利也不会真的对你做的那么彻底。也就是说，你还有继续这样放纵的机会，即使所有人离开，他仍会陪伴。<br />\n“你相信我，对吗？”<br />\n你的眼神饱含恳切，你看见，他神情变得有些无奈。但他只是点了点头，再也未表达什么。</p>\n"
+    "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
   },
   {
-    "slug": "post-20261201-v1aw",
-    "title": "失去高贵（游戏文本设想）",
+    "slug": "2025",
+    "title": "2025的戈壁滩",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>但当你看到那因痛苦而抽搐、痉挛的身体倒在地上，他嗓子挤出细微的恐惧，呜咽着。这是一名无辜者，而你刚刚作害的动机，无论再怎么有理，也是经过诡术达成的。现在，你面前出现了抉择，究竟要杀了他，还是放过他？</p>\n<p>【你？】听我的，杀了他，这又有什么关系，难道不是很有趣吗？<br />\n【她】不要，不要听他的，放过他吧，孩子，遵从你内心的善良。</p>\n<p>-杀</p>\n<p>【她】乖孩子，你真的想杀了她吗，你正在为这个人而感到痛苦。<br />\n【你？】这可一点也不痛苦，要我说，不过你要是真的痛苦，为什么不当机立断一点，解决掉，然后就再也不会痛苦了~</p>\n<p>-杀</p>\n<p>【她】你确定吗，你确定要抛弃你最后的高贵？<br />\n【你？】抛弃掉！抛弃掉！抛弃掉！</p>\n<p>-杀</p>\n<p>你选择了杀戮，这是你第一次完成违背人性、道德的杀戮，遵从了你一直以来的欲望。这个男人在你手里毫无反抗之力，鲜血喷涌，他的眼神逐渐变得空洞。</p>\n<p>-等等，不要丢下我</p>\n<p>然而没有回应。</p>\n<p>【你？】看到了吗，这是你酿就的后果啊，伤心吗？害怕吗？第一次犯了罪？可是那又如何呢，你将你的身心交付给我了，我会带领我们的未来，走向无穷无尽的堕落——哈哈哈哈哈哈……</p>\n<p>你仍然在呼唤，呼唤，然而却只有笑声的回音。她彻底离开了你，让你背负着罪恶的代价。过去遗留的爱也将随着时光流逝。这下真的没有任何后悔的机会了。</p>\n<p>你嚎啕大哭，像孩子一样，可是再没有人来。</p>\n"
-  },
-  {
-    "slug": "post-20261201-nc8i",
-    "title": "我不想起标题了",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>花园里，从房屋走出两个人，前面的衣着奢华的男人脸色紧绷，后面穿饰俭朴，面容清秀的男人小跑追上。他还一边喊着，塞缪尔，塞缪尔。</p>\n<p>那个叫塞缪尔的男人终于止步，回过头，却没有抬起来看着对方：“你别再追我了，我们不该这样，太过了，太逾矩……”</p>\n<p>“可是，可是……我爱你，我爱你。我的理想。你虽然放荡，肆意，总是惹我令我羞恼，可我知道你心底里，和我一样保留着一片净土，你能听到我的理想、我的呼喊，我们只是披了不同外衣的同类人。”</p>\n<p>索恩如此表露，捉捕着塞缪尔的目光，他要和他对视。所以他牵起对方的手。</p>\n<p>“你说的我都知道，可我……就算这样又如何呢，我不敢和你更进一步了。只要我看着你的眼睛，我的心就开始震颤，它说：‘我不该这样做’，我问‘为什么，明明我们的肉体彼此吸引，灵魂也在共鸣’，‘但是不可以，难道你不觉得……’”</p>\n<p>他的眼神颤抖，泛光的目珠，似乎试图用湿润去浇洗热烈的火。而索恩也如此，他恳切着，迫切渴望火熊熊燃烧，却不得不为爱人的止步而忍受饥渴，于水火中停留。</p>\n<p>“怎么不说了……我的塞缪尔？”</p>\n<p>在静待中，塞缪尔放下交握的手。“……我这是在玷污你……玷污，我们的理想。”</p>\n<p>“我不这样认为。”索恩又抓起来，紧紧握住，“来，感受到我手温了吗。我们的爱意不会因肉欲被玷污，只会因此而升华，我的爱人……我都能想象到，在床榻上，你我双双共乘着爱恋与理想的小船，穿过海浪、海啸，被头顶明艳的阳光照射到……”</p>\n<p>“停，停，你怎么说这些？”塞缪尔被这大胆的发言惊讶住，换做别人，他可能就笑一笑，可没想到索恩竟在他面前说出这样的话，“你之前不是这么的。”他面红耳赤，身体又燥热不安了起来。</p>\n<p>“我也只不过是个普通人，无法摆脱欲望的诱惑。可即便这样，你也知道，我们所做的不都是在为人类福祉奋斗吗？”索恩说。</p>\n"
-  },
-  {
-    "slug": "post-20261201-igey",
-    "title": "周一",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p><img src=\"assets/uploads/20261201-qqkgks.jpg\" alt=\"12F66EB33ACCB6E41D397E9239681FD8.jpg\" /></p>\n<p>我还好吗。<br />\n或者说你还好吗。你站在21层楼的楼顶的时候，风有没有你想象中那么冷。人类无论公的母的都在楼底，一眼能望见，他们组成了一个社会结构，像蚂蚁的巢穴。<br />\n你眼里的人是个动画形状，然后他被扯的更长，一眨眼，闪烁过去，他被扯的更长，这次是竖着的。能感觉到动画在前几秒是60帧，后几秒变成1帧，它一直在你眼前播放，随你眨眼的次数和泪腺的活动不停的不停的变化。<br />\n然后你的眼睛变成了万花筒，黑白相间的四方结构，一会儿又变成了俄罗斯轮盘，你的同学尖叫即使你听不见但血流从他胳膊往外延伸。你送她去医院然后你们在医院外头，天那么冷，他让你在外头陪着她，你拿出一个创口贴，还是叫创可贴来着，我忘了，老是搞错。<br />\n血流收回去了，你们来到了悬崖，他的手上有一个洞，是用手枪打出来的。<br />\n你一转头，二转头，悬崖。<br />\n你在心里想着你要跳下去吗，你知道你不想死，可是你又无时无刻不想着死了算了，你现在就好像每一个人一样，痛了就和妈妈说你痛了一样，实际上并没有什么大事对吧，你要是发烧吃药就好了，没人带你去医院，你作文里写着的都是虚假的幻想罢了。<br />\n活着就好像经历另外一场死亡，你开始猜想你之所以在这里是因为真实的世界的另外一个你死了，但他死前似乎并没有干什么好事，否则为什么会来这里。</p>\n"
+    "body": "<p>戈壁滩上来了清水，天磅礴下了大雨，雨滴风席卷草地，浸湿细沙，浸湿空气。小小的树木临危不惧，过两天，长出了屋子。</p>\n<p>从那个视野去眺望，漫无边际的针茅、羊草，风吹过草面荡漾，波动，涟漪四散，天暗沉下来，草绿得发黄，似乎要来第二场风暴。</p>\n<p>可它迟迟未来，风一阵又一阵袭来，冰冷，自由放纵。</p>\n<p>太阳从未正视过这面半球，或许因为这里是世界永不存在的寒苦之地，冷吗？很冷，但心有所属。这辈子也离不开这个地方，即使不愿脚下生根，宁愿自己飘荡进永无止境的空茫茫一片，翱翔，在天空盘旋，不遇任何人烟。</p>\n<p>过去，即使是天空极昼，也无法带来安全感，难道阴影笼罩时我却能安然度日？永恒草原永远凝固，万物不复苏，不死亡，时间戛然而止，落在片刻之间。</p>\n<p>那是我的世界吗？是我的极乐之地？应该躺下还是逃离此地？我可以在这里沉睡，这里太适合沉睡，可我对现实的依恋，无法让我安然地躺下去。</p>\n"
   },
   {
     "slug": "post-20261201-hc2m",
@@ -1301,6 +1499,15 @@ window.GOBI_POSTS = [
     "body": "<p>清晨又昏倒过去，太阳正中我再醒来。我好像植物的枝叶，汲取阳光恢复能量，然后在一天内消耗完。</p>\n"
   },
   {
+    "slug": "post-20261201-igey",
+    "title": "周一",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p><img src=\"assets/uploads/20261201-qqkgks.jpg\" alt=\"12F66EB33ACCB6E41D397E9239681FD8.jpg\" /></p>\n<p>我还好吗。<br />\n或者说你还好吗。你站在21层楼的楼顶的时候，风有没有你想象中那么冷。人类无论公的母的都在楼底，一眼能望见，他们组成了一个社会结构，像蚂蚁的巢穴。<br />\n你眼里的人是个动画形状，然后他被扯的更长，一眨眼，闪烁过去，他被扯的更长，这次是竖着的。能感觉到动画在前几秒是60帧，后几秒变成1帧，它一直在你眼前播放，随你眨眼的次数和泪腺的活动不停的不停的变化。<br />\n然后你的眼睛变成了万花筒，黑白相间的四方结构，一会儿又变成了俄罗斯轮盘，你的同学尖叫即使你听不见但血流从他胳膊往外延伸。你送她去医院然后你们在医院外头，天那么冷，他让你在外头陪着她，你拿出一个创口贴，还是叫创可贴来着，我忘了，老是搞错。<br />\n血流收回去了，你们来到了悬崖，他的手上有一个洞，是用手枪打出来的。<br />\n你一转头，二转头，悬崖。<br />\n你在心里想着你要跳下去吗，你知道你不想死，可是你又无时无刻不想着死了算了，你现在就好像每一个人一样，痛了就和妈妈说你痛了一样，实际上并没有什么大事对吧，你要是发烧吃药就好了，没人带你去医院，你作文里写着的都是虚假的幻想罢了。<br />\n活着就好像经历另外一场死亡，你开始猜想你之所以在这里是因为真实的世界的另外一个你死了，但他死前似乎并没有干什么好事，否则为什么会来这里。</p>\n"
+  },
+  {
     "slug": "post-20261201-a7ig",
     "title": "万物之主罗森恩",
     "date": "2026-12-01",
@@ -1308,6 +1515,69 @@ window.GOBI_POSTS = [
     "tags": [],
     "summary": "瞎写的，别认真看",
     "body": "<p class=\"article-lead\">瞎写的，别认真看</p><p>万物之主罗森恩袒露博大的胸怀，仅着一件丝绸白布，灰白的长发缠绕着手臂向我伸来，我伸上去，那蛇一样灵活的发丝也缠绕到我的手臂上，罗森恩从一个完美的人型变成我一切热爱的充满肉欲的形象，我看到他自信的微笑大大裂开，露出里面的獠牙，他问我，要不要玩尖牙游戏？是什么，我问，我能让你感受性欲最至高最纯洁的一面，他说。我没有思想的点了头，然后意识被狠狠拔出大脑，在血管间艰难穿行，从口中被呕吐出来，我离开了自己，罗森恩允许我进入他的身体，以魂与身，以人与神<br />\n业火</p>\n"
+  },
+  {
+    "slug": "2023",
+    "title": "2023年的戈壁滩",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>我看见一片荒芜的灰色戈壁，吹的变形了的岩石四处乱堆，沙子层层叠叠。风尚未卷动沙尘，在我想着我不用担心被威胁的时候，猛然想起我在这个地方没有生命，这一整个一望无际的沙漠就是我的所有灵魂。<br />\n连一丝丝生命也没有，看不到任何动物存在的痕迹，也没有任何的植物，植物不会在这里生根发芽，动物也不会在这里繁衍生存，孤零零空落落，像一片没有经过的土地。<br />\n或许这里需要一些滋养，尽管太阳在一整天都照耀着这个地方，天上也从来没有一片云朵停留，大地也是空的，天也是空的。<br />\n这里没有什么不是空的，如果把地扒开，把天撕烂，可能甚至还会发现这背后什么的没有，一切都不存在，都没有意义。</p>\n"
+  },
+  {
+    "slug": "02",
+    "title": "一言 02",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>苍天浑浊，漫无边际。荒草漫野。他步履蹒跚，愈陷愈深。</p>\n"
+  },
+  {
+    "slug": "post-20261201-v1aw",
+    "title": "失去高贵（游戏文本设想）",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>但当你看到那因痛苦而抽搐、痉挛的身体倒在地上，他嗓子挤出细微的恐惧，呜咽着。这是一名无辜者，而你刚刚作害的动机，无论再怎么有理，也是经过诡术达成的。现在，你面前出现了抉择，究竟要杀了他，还是放过他？</p>\n<p>【你？】听我的，杀了他，这又有什么关系，难道不是很有趣吗？<br />\n【她】不要，不要听他的，放过他吧，孩子，遵从你内心的善良。</p>\n<p>-杀</p>\n<p>【她】乖孩子，你真的想杀了她吗，你正在为这个人而感到痛苦。<br />\n【你？】这可一点也不痛苦，要我说，不过你要是真的痛苦，为什么不当机立断一点，解决掉，然后就再也不会痛苦了~</p>\n<p>-杀</p>\n<p>【她】你确定吗，你确定要抛弃你最后的高贵？<br />\n【你？】抛弃掉！抛弃掉！抛弃掉！</p>\n<p>-杀</p>\n<p>你选择了杀戮，这是你第一次完成违背人性、道德的杀戮，遵从了你一直以来的欲望。这个男人在你手里毫无反抗之力，鲜血喷涌，他的眼神逐渐变得空洞。</p>\n<p>-等等，不要丢下我</p>\n<p>然而没有回应。</p>\n<p>【你？】看到了吗，这是你酿就的后果啊，伤心吗？害怕吗？第一次犯了罪？可是那又如何呢，你将你的身心交付给我了，我会带领我们的未来，走向无穷无尽的堕落——哈哈哈哈哈哈……</p>\n<p>你仍然在呼唤，呼唤，然而却只有笑声的回音。她彻底离开了你，让你背负着罪恶的代价。过去遗留的爱也将随着时光流逝。这下真的没有任何后悔的机会了。</p>\n<p>你嚎啕大哭，像孩子一样，可是再没有人来。</p>\n"
+  },
+  {
+    "slug": "03",
+    "title": "一言 03",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>“那你待在屋子里干什么。”</p>\n<p>“躺着，发呆。我在床上看着天花板，那时候脑袋里几乎什么都没有，只有我看到的，有点昏暗的天花板，熄灭的灯，蓝色的墙壁，木头的门，在我思绪里一帧一帧的，就像幻灯片，翻过，翻过……我抬起手，五指张开，覆盖在我眼前的天花板上，它们交错着变得模糊又清晰，我觉得很温暖，小小的空间，而我躺在里面，昏暗，幸福。”</p>\n<p>“听上去就像妈妈的子宫。”</p>\n<p>“……确实有点像，但是为什么呢？”</p>\n"
+  },
+  {
+    "slug": "04",
+    "title": "一言 04",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>经常给自己下带有“必须”的命令，你必须活下去，你必须上完大学，你必须想办法生存，必须竭尽全力，因为一失足你就会摔下去，再也起不来，就这样浑浑噩噩的，但仍然听从着这样强制的命令，把自己活成了自己的奴隶，不明白生存的意义，但总想着会有所改变，毕竟我现在挺开心的不是吗，我拥有那么多，只要我不再抛弃掉。</p>\n"
+  },
+  {
+    "slug": "05",
+    "title": "一言 05",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>他既没有成为蟑螂，也没有成为蚊蝇，他躲起来了，躲在过去家族遗址里。干涸的骷髅在地下沉眠，伴随这个即将死去的男人。疯长的杂草冲破天际，掩盖了一切男人在这世上存活的痕迹。尽管有人知道他活着，他却认为自己的灵魂垂垂老矣，在失去色彩的无有乡，昨天叨念着上帝，今天悼念起妻子，明天梦到了母亲。</p>\n"
+  },
+  {
+    "slug": "post-20261201-wj44",
+    "title": "消解疯狂(依旧是游戏文本脑洞)",
+    "date": "2026-12-01",
+    "series": "随笔",
+    "tags": [],
+    "summary": "",
+    "body": "<p>所有人看着被太阳暴晒在土地上的尸体，十分惨烈，令人不忍直视。</p>\n<p>（当主角是洛佩兹）<br />\n你迸射出无与伦比的激情，那一瞬，你抓住了它，就好像口齿干涸的流浪者终于见到了水，然后你明白这尸体是你造成的。对，你不知怎么的，在所有人沉睡的时候，杀死了一名无辜者，此前他并未与你发生任何冲突，但他确实于你而言毫无用处。</p>\n<p>（如果回忆成功的话）<br />\n昨晚发生的事被你揭开，如同创伤在大脑上狠狠作痛。你很厌烦这个家伙，恰好，你又需要一剂振作剂，让你从无源无头无尽无穷的疯狂中解脱。所以你杀了他，对吗？那天晚上你犯下了杀戮，扼住此人尖剧而恐怖的惨叫声，你甚至没想到要收拾惨剧，就沉沉睡去了。</p>\n<p>（队友有Hayley Barnett赫利·巴尼特）<br />\n他双眉紧皱，一眨不眨地盯着眼前这片狼藉，按平时，他会很严谨地分析一遍，接着迅速地给出结论，可现在却毫无动静。其他人似乎都在等着赫利发号施令，然而，赫利这次并没这个打算。<br />\n“好了，既然大家都不知道是怎么一回事，那就先放在这儿吧。”<br />\n这句话结束后，其他人就耸耸肩都走开了，只剩下你和赫利。</p>\n<p>你知道他完全看出来了，你根本没有做任何掩饰手段，甚至你手腕上还残留着一点黏腻湿滑的感觉。赫利为什么不说呢，向所有人告知这都是你造成的，无论是不在场证明，现场的线索还是你这段时间极其恶劣的精神状态，无一例外，除了你不会是别人。他深爱着你，以至于违背了以往的原则，去包庇你。</p>\n<p>（选择：诚实）<br />\n“我，我做了……”太糟糕了，太糟糕了，这样的回答。你感到赫利看着你的视线，仿佛你赤身裸体，仿佛回到幼时被妈妈发现第一次撒谎那时，身体急躁地慌张，背部也好像在颤抖。你急切的用你的眼神投向对方，看到他面色有一瞬间释怀。<br />\n“不必担心，我不会说出去的。”<br />\n但是，真的吗？只要你还处在如此濒临崩溃的疯狂状态，你就不可能一直控制下去，你很有可能会再一次犯下错误，到时候，他还能继续这样宽容你？还是会抛弃你、舍弃你、对你感到失望透顶。<br />\n不能再有下一次了，你决定。<br />\n「所有疯狂全部消解」</p>\n<p>（选择：撒谎）<br />\n难道你撒谎他就能把你怎么样了吗？不会的，你们彼此牵绊的太深太深了，你之于他，就如同他之于你，就算你犯下在可恶的行径，赫利也不会真的对你做的那么彻底。也就是说，你还有继续这样放纵的机会，即使所有人离开，他仍会陪伴。<br />\n“你相信我，对吗？”<br />\n你的眼神饱含恳切，你看见，他神情变得有些无奈。但他只是点了点头，再也未表达什么。</p>\n"
   },
   {
     "slug": "post-20261201-3ofs",
@@ -1324,31 +1594,13 @@ window.GOBI_POSTS = [
     "body": "<p class=\"article-lead\">苏丹的游戏随笔</p><p>空气连同动作在此刻静止一瞬。阿尔图抬高脑袋，把眼神藏进额发下。踊跃的欢悦随微微张开的嘴唇露出。梅姬仿佛看见阿尔图的身体迸射出某种激烈的能量，它在这之前一直潜伏着，于是她感觉她更加爱这个人了。激情在房间内蔓延，无数崇高的爱情不及此时这般令人欣喜若狂。随后他们便扭动，缠绕在一起，像两股永不挣开的绳子。阿尔图不禁产生了疑问，这是爱吗，或许确实是最真实的爱。他倒在梅姬怀里的时候，温热柔软的乳房令他安心。即使这还不够纯粹，也无法称之为高尚，可他难掩心脏波动荡漾，如猛虎，如凶兽。而梅姬只感受到无尽的爱意充实了内部，并且即将就要达到巅峰……</p>\n"
   },
   {
-    "slug": "post-20261201-33x2",
-    "title": "苔藓",
+    "slug": "post-20261201-nc8i",
+    "title": "我不想起标题了",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>潮湿伴随了一生<br />\n也是生命的底色</p>\n"
-  },
-  {
-    "slug": "2025",
-    "title": "2025的戈壁滩",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>戈壁滩上来了清水，天磅礴下了大雨，雨滴风席卷草地，浸湿细沙，浸湿空气。小小的树木临危不惧，过两天，长出了屋子。</p>\n<p>从那个视野去眺望，漫无边际的针茅、羊草，风吹过草面荡漾，波动，涟漪四散，天暗沉下来，草绿得发黄，似乎要来第二场风暴。</p>\n<p>可它迟迟未来，风一阵又一阵袭来，冰冷，自由放纵。</p>\n<p>太阳从未正视过这面半球，或许因为这里是世界永不存在的寒苦之地，冷吗？很冷，但心有所属。这辈子也离不开这个地方，即使不愿脚下生根，宁愿自己飘荡进永无止境的空茫茫一片，翱翔，在天空盘旋，不遇任何人烟。</p>\n<p>过去，即使是天空极昼，也无法带来安全感，难道阴影笼罩时我却能安然度日？永恒草原永远凝固，万物不复苏，不死亡，时间戛然而止，落在片刻之间。</p>\n<p>那是我的世界吗？是我的极乐之地？应该躺下还是逃离此地？我可以在这里沉睡，这里太适合沉睡，可我对现实的依恋，无法让我安然地躺下去。</p>\n"
-  },
-  {
-    "slug": "2023",
-    "title": "2023年的戈壁滩",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>我看见一片荒芜的灰色戈壁，吹的变形了的岩石四处乱堆，沙子层层叠叠。风尚未卷动沙尘，在我想着我不用担心被威胁的时候，猛然想起我在这个地方没有生命，这一整个一望无际的沙漠就是我的所有灵魂。<br />\n连一丝丝生命也没有，看不到任何动物存在的痕迹，也没有任何的植物，植物不会在这里生根发芽，动物也不会在这里繁衍生存，孤零零空落落，像一片没有经过的土地。<br />\n或许这里需要一些滋养，尽管太阳在一整天都照耀着这个地方，天上也从来没有一片云朵停留，大地也是空的，天也是空的。<br />\n这里没有什么不是空的，如果把地扒开，把天撕烂，可能甚至还会发现这背后什么的没有，一切都不存在，都没有意义。</p>\n"
+    "body": "<p>花园里，从房屋走出两个人，前面的衣着奢华的男人脸色紧绷，后面穿饰俭朴，面容清秀的男人小跑追上。他还一边喊着，塞缪尔，塞缪尔。</p>\n<p>那个叫塞缪尔的男人终于止步，回过头，却没有抬起来看着对方：“你别再追我了，我们不该这样，太过了，太逾矩……”</p>\n<p>“可是，可是……我爱你，我爱你。我的理想。你虽然放荡，肆意，总是惹我令我羞恼，可我知道你心底里，和我一样保留着一片净土，你能听到我的理想、我的呼喊，我们只是披了不同外衣的同类人。”</p>\n<p>索恩如此表露，捉捕着塞缪尔的目光，他要和他对视。所以他牵起对方的手。</p>\n<p>“你说的我都知道，可我……就算这样又如何呢，我不敢和你更进一步了。只要我看着你的眼睛，我的心就开始震颤，它说：‘我不该这样做’，我问‘为什么，明明我们的肉体彼此吸引，灵魂也在共鸣’，‘但是不可以，难道你不觉得……’”</p>\n<p>他的眼神颤抖，泛光的目珠，似乎试图用湿润去浇洗热烈的火。而索恩也如此，他恳切着，迫切渴望火熊熊燃烧，却不得不为爱人的止步而忍受饥渴，于水火中停留。</p>\n<p>“怎么不说了……我的塞缪尔？”</p>\n<p>在静待中，塞缪尔放下交握的手。“……我这是在玷污你……玷污，我们的理想。”</p>\n<p>“我不这样认为。”索恩又抓起来，紧紧握住，“来，感受到我手温了吗。我们的爱意不会因肉欲被玷污，只会因此而升华，我的爱人……我都能想象到，在床榻上，你我双双共乘着爱恋与理想的小船，穿过海浪、海啸，被头顶明艳的阳光照射到……”</p>\n<p>“停，停，你怎么说这些？”塞缪尔被这大胆的发言惊讶住，换做别人，他可能就笑一笑，可没想到索恩竟在他面前说出这样的话，“你之前不是这么的。”他面红耳赤，身体又燥热不安了起来。</p>\n<p>“我也只不过是个普通人，无法摆脱欲望的诱惑。可即便这样，你也知道，我们所做的不都是在为人类福祉奋斗吗？”索恩说。</p>\n"
   },
   {
     "slug": "06",
@@ -1360,49 +1612,25 @@ window.GOBI_POSTS = [
     "body": "<p>“真的吗，我想问你，你既然说你爱我，那在你爱我的过程中是不是夹带许多的幻想？在你爱我的初始，你又是因什么爱上我的？外貌，地位，欲望？你爱我是无私的还是自私的呢？那么我可不可以说，你根本不爱我，你只是没有得到我，没有真正占有我。所以你如此费尽心思的迷恋着我，只是为了满足你未被满足的执念。对你来说，我是不是只是填补你需要满足情感需求的工具，而真正的我其实并不重要呢？”</p>\n"
   },
   {
-    "slug": "05",
-    "title": "一言 05",
+    "slug": "post-20261201-33x2",
+    "title": "苔藓",
     "date": "2026-12-01",
     "series": "随笔",
     "tags": [],
     "summary": "",
-    "body": "<p>他既没有成为蟑螂，也没有成为蚊蝇，他躲起来了，躲在过去家族遗址里。干涸的骷髅在地下沉眠，伴随这个即将死去的男人。疯长的杂草冲破天际，掩盖了一切男人在这世上存活的痕迹。尽管有人知道他活着，他却认为自己的灵魂垂垂老矣，在失去色彩的无有乡，昨天叨念着上帝，今天悼念起妻子，明天梦到了母亲。</p>\n"
+    "body": "<p>潮湿伴随了一生<br />\n也是生命的底色</p>\n"
   },
   {
-    "slug": "04",
-    "title": "一言 04",
+    "slug": "post-20261201-zf4m",
+    "title": "永远不会知晓“爱”",
     "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>经常给自己下带有“必须”的命令，你必须活下去，你必须上完大学，你必须想办法生存，必须竭尽全力，因为一失足你就会摔下去，再也起不来，就这样浑浑噩噩的，但仍然听从着这样强制的命令，把自己活成了自己的奴隶，不明白生存的意义，但总想着会有所改变，毕竟我现在挺开心的不是吗，我拥有那么多，只要我不再抛弃掉。</p>\n"
-  },
-  {
-    "slug": "03",
-    "title": "一言 03",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>“那你待在屋子里干什么。”</p>\n<p>“躺着，发呆。我在床上看着天花板，那时候脑袋里几乎什么都没有，只有我看到的，有点昏暗的天花板，熄灭的灯，蓝色的墙壁，木头的门，在我思绪里一帧一帧的，就像幻灯片，翻过，翻过……我抬起手，五指张开，覆盖在我眼前的天花板上，它们交错着变得模糊又清晰，我觉得很温暖，小小的空间，而我躺在里面，昏暗，幸福。”</p>\n<p>“听上去就像妈妈的子宫。”</p>\n<p>“……确实有点像，但是为什么呢？”</p>\n"
-  },
-  {
-    "slug": "02",
-    "title": "一言 02",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>苍天浑浊，漫无边际。荒草漫野。他步履蹒跚，愈陷愈深。</p>\n"
-  },
-  {
-    "slug": "01",
-    "title": "一言 01",
-    "date": "2026-12-01",
-    "series": "随笔",
-    "tags": [],
-    "summary": "",
-    "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
+    "series": "同人",
+    "tags": [
+      "伏哈",
+      "短打"
+    ],
+    "summary": "过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。",
+    "body": "<p class=\"article-lead\">过去磕伏哈心血来潮写的，现在虽然已经不磕了，但回忆留了下来。</p><p>汤姆和哈利二人扭打在一起，两人都撞倒在地上，撞翻了餐桌和椅子。汤姆略显优势，先一步控制住了哈利。他们如此长时间的相处却在交谈了短短十分钟后就惨遭崩溃。透过汤姆·里德尔那双眼睛，哈利看到了什么。他借机踩着桌子借力，用力将汤姆翻倒在下。哈利这次终于看清了。他终于撕开了汤姆一直以来伪装的所谓“爱意”：那栖伏于汤姆胸腔内不断跳动的心脏，本应灌满鲜血，如今却欲壑难填。而他们之间建立的羁绊，没有成为连结彼此的纽带，却变成了刺痛他的荆棘。哈利对汤姆下手的力气更重了，生生在其脖上掐出了痕迹。他感觉到自己身体从未有过如此之悲伤，以至于撕心裂肺，痛彻心扉。豆大的泪珠不断从眼眶滑落……他栽倒在了一个永远不会知晓“爱”的怪物身上。</p>\n"
   },
   {
     "slug": "w-2611-us-china-ai",
