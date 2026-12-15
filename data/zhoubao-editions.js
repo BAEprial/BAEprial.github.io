@@ -1161,5 +1161,195 @@ window.GOBI_ZHOUBAO = [
         ]
       }
     ]
+  },
+  {
+    "issue": 4,
+    "date": "2026-12-15",
+    "range": [
+      "2026-12-15",
+      "2026-12-15"
+    ],
+    "stories": [
+      {
+        "slug": "c-2026-12-15-apple-intelligence-china",
+        "title": "等了 785 天，国行 Apple 智能终于上线",
+        "dek": "迟到不代表没准备好，但用户等的从来不只是功能列表。",
+        "excerpt": "这篇在做什么 “为 Apple 智能预备好”这句发布于 2024 年 9 月的文案，终于不再只是预告。国行 Apple 智能随新系统上线，端侧模型接管了一批日常小功能，阿里千问负责需要更多推理的请求，百度则提供识图搜索。它填上的是苹果在中国市场缺失的一块体验拼图，不过此时用户对 AI 手机的期待已经不只是帮你改邮件。",
+        "date": "2026-12-15",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "苹果",
+          "AI",
+          "iOS"
+        ]
+      },
+      {
+        "slug": "c-2026-12-15-cat-sized-crocodile",
+        "title": "一亿年前北美出现过家猫大小的鳄鱼",
+        "dek": "不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。",
+        "excerpt": "这篇在做什么 一亿年前，北美的鳄类并不都像今天的鳄鱼那样守着沼泽。古生物学家在爱达荷州找到了一个只有家猫大小、腿却很长的小型陆生鳄类，以及一个体长可达七米的巨型亲戚。它们生活在同一片更广阔的生态图景里，也让人重新认识白垩纪鳄类的体型与生活方式有多多样。 关键结论 研究人员在美国爱达荷州东南部的 Bonneville 县和 Caribou 县发现两件化石标本，埋藏于粉砂岩和砾岩地层中，年代约为一亿年前。相关描述让这一地区过去较少被了解的鳄形类动物群进入了视野。",
+        "date": "2026-12-15",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "古生物",
+          "化石"
+        ]
+      },
+      {
+        "slug": "c-2026-12-15-monkeys-knapsack",
+        "title": "猴子也会做背包问题：多数走贪心，偶尔比较组合",
+        "dek": "会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。",
+        "excerpt": "这篇在做什么 把有限的容量装满、又要让总价值最大，这就是背包问题；它听起来像计算机课上的练习，却也是动物在觅食和资源分配时可能遇到的抉择。研究人员记录猴子大脑时发现，它们并非只会每次都选眼前最值钱的那个：多数时候确实如此，但有时会停下来考虑几种组合，把电极植入脑内后，团队观察了背外侧前额叶皮层 202 个神经元在决策时的电活动，试图理解大脑如何在两种方式之间切换。",
+        "date": "2026-12-15",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "神经科学",
+          "认知"
+        ]
+      },
+      {
+        "slug": "c-2026-12-15-wikimedia-hardware-costs",
+        "title": "AI 热潮传导到维基百科：硬件年支出涨到三倍",
+        "dek": "当算力变成稀缺资源，连免费的知识基础设施也要重新算账。",
+        "excerpt": "这篇在做什么 维基百科看起来只是一页页文字，背后仍有约 2500 台服务器撑着全球访问。现在，AI 基础设施对芯片和内存的抢购，把这家依赖捐款的非营利机构的硬件账单推高了好几倍；与此同时，机器人流量还在增加。当算力成为全行业的稀缺资源，免费的知识基础设施也不得不重新计算自己的可持续性。 关键结论 维基媒体基金会称，自 2025 年 12 月以来，硬件成本已增至三倍，相关年度支出从原来的 400 万至 500 万美元上升到约 1300 万美元。",
+        "date": "2026-12-15",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "维基百科",
+          "硬件",
+          "AI"
+        ]
+      },
+      {
+        "slug": "paper-2612-18501",
+        "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+        "dek": "Can autonomous AI agents make verifiable advances on open problems in physics?",
+        "excerpt": "这篇在做什么 Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 res",
+        "date": "2026-12-15",
+        "section": "综合",
+        "arxiv": "2612.18501",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-19038",
+        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "dek": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding…",
+        "excerpt": "这篇在做什么 Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-ce",
+        "date": "2026-12-15",
+        "section": "综合",
+        "arxiv": "2612.19038",
+        "tags": [
+          "ai生成",
+          "论文",
+          "multimodal-large-language-models-mllms",
+          "visual-language-understanding",
+          "3d-native-mllm"
+        ]
+      },
+      {
+        "slug": "paper-2612-20313",
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "dek": "The cost of advancing frontier intelligence depends as much on software as on hardware.",
+        "excerpt": "这篇在做什么 The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional de",
+        "date": "2026-12-15",
+        "section": "综合",
+        "arxiv": "2612.20313",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-21728",
+        "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "dek": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.",
+        "excerpt": "这篇在做什么 World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and ",
+        "date": "2026-12-15",
+        "section": "综合",
+        "arxiv": "2612.21728",
+        "tags": [
+          "ai生成",
+          "论文",
+          "world-action-models-wams",
+          "robotic-manipulation",
+          "joint-visual-prediction-and-action-generation"
+        ]
+      },
+      {
+        "slug": "w-2026-12-15-ai-doctor-clones",
+        "title": "时薪 500 美元：医生开始训练自己的 AI 克隆体",
+        "dek": "医生最值钱的经验，正在被做成可以反复出租的数字替身。",
+        "excerpt": "这篇在做什么 药企每年花数十亿美元了解医生如何开药，一批初创公司于是请医生把自己的处方思路教给 AI。医生说，训练一个替身并不轻松：要接受访谈或通过电话回答问题，再反复纠正克隆体的错误；收费则因科室和参与深度而异。但公司给出的准确率宣传，与独立研究更谨慎的结论并不一致。 关键结论 市场调研是这门生意的起点：药企每年为此投入数十亿美元，希望更具体地了解医生如何做处方选择。",
+        "date": "2026-12-15",
+        "section": "AI",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "AI",
+          "医疗"
+        ]
+      },
+      {
+        "slug": "w-2026-12-15-guggenheim-abu-dhabi",
+        "title": "古根海姆的阿布扎比豪赌：纽约旗舰馆为何在收缩",
+        "dek": "一座新馆的开幕照，也把老牌美术馆的账本照进了光里。",
+        "excerpt": "这篇在做什么 新馆在沙漠城市开幕的灯光，与纽约旗舰馆的紧缩同时发生。阿布扎比分馆是古根海姆全球扩张最昂贵的一步，但它的资金和协议如何反过来塑造母馆，是这笔交易更容易被忽略的一面。文章没有把它简单归为“艺术全球化”，而是追问当品牌被授权到远方，国内馆藏、员工与游客又在承担什么。 关键结论 阿布扎比分馆由 Frank Gehry 设计，经过二十多年终于揭幕，耗资超过 10 亿美元，规模接近纽约古根海姆的十倍。",
+        "date": "2026-12-15",
+        "section": "文化",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "文化",
+          "美术馆"
+        ]
+      },
+      {
+        "slug": "w-2026-12-15-robots-learn-to-move",
+        "title": "AI 教会了机器人思考，接下来得学会动起来",
+        "dek": "会写计划书的脑袋，不一定端得稳一杯水。",
+        "excerpt": "这篇在做什么 越来越多的机器人演示能听懂指令、规划步骤，却在实际拿起东西、拧开瓶盖时露怯。MIT 副教授 Pulkit Agrawal 把这个缺口概括为两种系统的分工：慢思考可以由大模型负责，快速反应和接触控制却必须在机器人自己的身体上练出来。从人类视频里模仿动作远远不够，因为每个机械手、每次接触的力学细节都不同。 关键结论 Agrawal 将前沿模型的规划能力比作需要停顿推理的“系统 2”，而稳定行走、抓握、在滑移瞬间调整力道属于快速反应的“系统 1”。",
+        "date": "2026-12-15",
+        "section": "AI",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "机器人",
+          "AI"
+        ]
+      },
+      {
+        "slug": "w-2026-12-15-space-data-centers-energy",
+        "title": "把数据中心送上太空，先算清这笔能源账",
+        "dek": "把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。",
+        "excerpt": "这篇在做什么 把数据中心搬到太空，听上去一举解决电力和土地问题：没有夜晚，没有云层，太阳能管够。Wired 的测算却先把镜头从电费拉到发射与维持整个系统所需的总账。文章明确说这是偏乐观的下限估算——若连这笔账都已经如此庞大，那么“太空算力无限便宜”的说法就还缺很多页计算。 关键结论 文章称 SpaceX 已获 FCC 批准部署 100 万个太空数据中心，并计划用 Starship 送上去。",
+        "date": "2026-12-15",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "太空",
+          "能源"
+        ]
+      }
+    ]
   }
 ];

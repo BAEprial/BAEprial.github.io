@@ -1,5 +1,233 @@
 window.GOBI_POSTS = [
   {
+    "slug": "w-2026-12-15-space-data-centers-energy",
+    "title": "把数据中心送上太空，先算清这笔能源账",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "科技",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "太空",
+      "能源"
+    ],
+    "summary": "按文章说法，SpaceX 已获 FCC 批准部署百万颗太空数据中心，支持者看中的是轨道上几乎不间断的太阳能。",
+    "body": "<p class=\"article-lead\">把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。</p><h2>这篇在做什么</h2><p>把数据中心搬到太空，听上去一举解决电力和土地问题：没有夜晚，没有云层，太阳能管够。Wired 的测算却先把镜头从电费拉到发射与维持整个系统所需的总账。文章明确说这是偏乐观的下限估算——若连这笔账都已经如此庞大，那么“太空算力无限便宜”的说法就还缺很多页计算。</p><h2>关键结论</h2><ul><li>文章称 SpaceX 已获 FCC 批准部署 100 万个太空数据中心，并计划用 Starship 送上去。太空的好处是太阳同步轨道上每平方米约可获得 1000 瓦的稳定日照；但真空中没有空气帮你对流散热，热量只能靠红外辐射带走，设备还需要更强的抗辐射设计和几乎无法上门的远程维护。</li><li>作者按尽可能低的门槛算单颗卫星：质量 4000 公斤、位于 500 公里圆轨道。把它从地面送到那里，仅增加的重力势能约 1.9×10^10 焦耳；而获得绕地速度所需的动能约 1.17×10^11 焦耳，是前者的六倍多。以 2040 年部署 100 万颗、分摊在 15 年为例，仅这些能量下限合计就约 1.36×10^17 焦耳，平摊到 15 年相当于持续约 287 兆瓦——这还没算火箭自身质量、空气阻力和制造配套所需的能源。</li><li>如果 Starship 每次能送 20 万公斤有效载荷，大约 50 颗卫星一趟，100 万颗就需约 2 万次发射，平均超过每天三次。按每趟约 75 万公斤甲烷估算，两万次就是约 1500 万吨甲烷；它本身是强温室气体，而火箭排放发生在高空，对气候的影响不能只拿二氧化碳账本比较。</li><li>发射只是开始。百万颗卫星在近地轨道退役、失效或被撞碎，可能形成越来越密的碎片链，也就是凯斯勒综合征的风险；大量物体再入大气燃烧，释放的氧化铝颗粒还可能损耗臭氧层。文章没有算这些外部成本，而是用最乐观的下限提醒：太空数据中心不是免费使用宇宙的阳光。</li></ul><h2>为什么值得看</h2><p>把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。这篇文章的价值在于给出可以自己复核的数量级：不是一句“发射太贵”带过，而是从势能、动能一路算到甲烷和再入化学；它也没有假装 287 兆瓦就是真实总耗，明确标注了省略了哪些东西。对 AI 用电的讨论同理——真正需要问的不是某一次训练用了多少电，而是存储、冷却、更新硬件和把算力送上任何地方的全生命周期成本。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.wired.com/story/elon-musk-space-data-center-energy-math/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-robots-learn-to-move",
+    "title": "AI 教会了机器人思考，接下来得学会动起来",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "机器人",
+      "AI"
+    ],
+    "summary": "MIT 副教授 Pulkit Agrawal 认为，前沿模型擅长慢规划，却还不能让机器人可靠地完成快速、依赖接触的身体控制。",
+    "body": "<p class=\"article-lead\">会写计划书的脑袋，不一定端得稳一杯水。</p><h2>这篇在做什么</h2><p>越来越多的机器人演示能听懂指令、规划步骤，却在实际拿起东西、拧开瓶盖时露怯。MIT 副教授 Pulkit Agrawal 把这个缺口概括为两种系统的分工：慢思考可以由大模型负责，快速反应和接触控制却必须在机器人自己的身体上练出来。从人类视频里模仿动作远远不够，因为每个机械手、每次接触的力学细节都不同。</p><h2>关键结论</h2><ul><li>Agrawal 将前沿模型的规划能力比作需要停顿推理的“系统 2”，而稳定行走、抓握、在滑移瞬间调整力道属于快速反应的“系统 1”。后者在人类或动物身上经过长期身体经验打磨，语言模型和看人类动作学来的策略并不能自动获得同样的控制能力；他的实验室和初创公司 Eka Robotics 正在尝试补上这一层。</li><li>人的视频、遥操作和传感手套能提供数据，但人的手和机械手在尺寸、刚度、重量、自由度与响应速度上不同。同一个接触动作，速度一变，所需力矩也会变；因此即使遥操作员很会做任务，也不能假设机械手照抄轨迹就能掌握其中的力反馈。</li><li>仿真强化学习让机器人可以在短时间内经历大量试错：Agrawal 说实验室里约 3 小时的仿真训练，能抵得上约 100 天的实机经验。团队在模拟器中随机化摩擦、刚度和重量，让策略学会感知接触并自我纠错。他的实验显示，只用完美示范做模仿学习，训练到十万次也会在约 80% 成功率附近停住；允许机器人主动试错、修正后可达约 90%，而强化学习控制器练习接触任务时，成功率从仅给 50 个示范提高到 98%。</li><li>大模型并非被排除在外，而是各自补位。谷歌声称 Gemini 4 Argon 能凭一张照片生成物理合理的台面仿真场景，用超过 4500 个训练回合改进机器人策略，把一项真实任务的成功率从 56% 提升到 75%——这是公司给出的结果，还需要更多独立复现。Agrawal 看好的终局是：前沿模型负责缓慢而灵活的规划，经过身体训练的快速控制器负责把握每次接触。</li></ul><h2>为什么值得看</h2><p>会写计划书的脑袋，不一定端得稳一杯水。这篇观点文最有用的地方，是把“给机器人上大模型”拆成了规划与身体控制两道题：语言和视觉的进步不会自动生成摩擦力与平衡感。值得保留的还有那些实验对照——纯模仿卡在约 80%，允许自我纠错能走到约 90%，说明示范给出的是起点，不是可以把物理交互直接外包给数据的理由。读数字时也该记住，作者同时在实验室和创业公司推进这条路线，而谷歌的 56%→75% 目前仍是公司自报。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-guggenheim-abu-dhabi",
+    "title": "古根海姆的阿布扎比豪赌：纽约旗舰馆为何在收缩",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "文化",
+    "source": "Artforum",
+    "url": "https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "文化",
+      "美术馆"
+    ],
+    "summary": "古根海姆阿布扎比分馆历经二十余年建设后揭幕，耗资超过 10 亿美元，体量接近纽约主馆的十倍。",
+    "body": "<p class=\"article-lead\">一座新馆的开幕照，也把老牌美术馆的账本照进了光里。</p><h2>这篇在做什么</h2><p>新馆在沙漠城市开幕的灯光，与纽约旗舰馆的紧缩同时发生。阿布扎比分馆是古根海姆全球扩张最昂贵的一步，但它的资金和协议如何反过来塑造母馆，是这笔交易更容易被忽略的一面。文章没有把它简单归为“艺术全球化”，而是追问当品牌被授权到远方，国内馆藏、员工与游客又在承担什么。</p><h2>关键结论</h2><ul><li>阿布扎比分馆由 Frank Gehry 设计，经过二十多年终于揭幕，耗资超过 10 亿美元，规模接近纽约古根海姆的十倍。报道称，为支持这座海外馆，资源持续从纽约主馆抽走：纽约馆体量本就有限，如今在展览与运营上进一步收缩。</li><li>紧缩体现在具体开支上：纽约馆今年提前终止下曼哈顿长期办公室的租约，支付约 440 万美元解约费；新冠疫情后削减了员工，年度参观人数从 2019 年的约 130 万降至去年的约 80 万。与此同时，阿布扎比分馆的庞大体量和维护需求，仍让人担心资源天平会继续倾斜。</li><li>财务上，古根海姆自 2018 年起从阿布扎比协议获得相当于纽约馆运营成本约 12% 的资金。纽约馆 2025 年末的捐赠基金为约 1.27 亿美元，此前四年已从基金提取约 4000 万美元；《纽约时报》拿惠特尼美术馆和费城美术馆作比较，它们的基金规模约为古根海姆的四倍。</li><li>这段合作跨越三任负责人：2006 年 Thomas Krens 签下最初协议，2015 年继任的 Richard Armstrong 重谈规模和成本；2024 年上任的馆长兼 CEO Mariët Westermann 表示将启动 1937 年建馆以来首次认真的大规模募资。阿布扎比方面还暗示，2037 年协议到期后可能把馆名改成阿布扎比当代艺术博物馆，而古根海姆称并未收到通知。</li></ul><h2>为什么值得看</h2><p>一座新馆的开幕照，也把老牌美术馆的账本照进了光里。阿布扎比付钱买下的是古根海姆的策展能力、馆藏信用和全球品牌，纽约得到的则是能在经费紧绷时续命的收入；但当一个品牌在海外扩张得比在本土更豪华，就难免出现“用分馆养主馆，主馆却越来越装不下自己”的张力。比揭幕更值得继续看的是，新馆长能否补上捐赠基金，以及 2037 年之后这个名字还属不属于古根海姆。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-15-ai-doctor-clones",
+    "title": "时薪 500 美元：医生开始训练自己的 AI 克隆体",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 4,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "AI",
+      "医疗"
+    ],
+    "summary": "药企每年投入数十亿美元做市场调研，一批初创公司因此请医生训练自己的 AI 数字替身。",
+    "body": "<p class=\"article-lead\">医生最值钱的经验，正在被做成可以反复出租的数字替身。</p><h2>这篇在做什么</h2><p>药企每年花数十亿美元了解医生如何开药，一批初创公司于是请医生把自己的处方思路教给 AI。医生说，训练一个替身并不轻松：要接受访谈或通过电话回答问题，再反复纠正克隆体的错误；收费则因科室和参与深度而异。但公司给出的准确率宣传，与独立研究更谨慎的结论并不一致。</p><h2>关键结论</h2><ul><li>市场调研是这门生意的起点：药企每年为此投入数十亿美元，希望更具体地了解医生如何做处方选择。Brox 等公司把医生的回答做成可以反复提问的数字替身，称已有超过 1000 名医生参与；肿瘤科克隆体的报价约为 3000 美元，皮肤科略低，顶级药企的年度订阅费可达 200 万美元。</li><li>肾科医生 Brian Michel 起初接受了一小时访谈，后来改为多次打电话训练 AI；他估计首次访谈拿到约 400 美元，累计约 700 美元。Brox 首席执行官 Hamish Brocklebank 把这套流程比作给医生建一个能回答问题的数字分身，公司还声称其克隆体的回答准确率可达 87%，而只拿到基本人口信息的通用模型只有 48%。</li><li>哥伦比亚大学教授 Olivier Toubia 做了 2000 个数字分身来测试类似说法，发现克隆体确实更准，但提升并没有那么大——给通用模型配上基本人口信息后，表现就接近了。Brox 给每个回答标了“有依据”的等级，然而报道记录的演示中，克隆体生成的报告仍写出了真实医生从未说过的话。</li><li>这些替身已经开始反过来影响医生本人：有人和自己的克隆体对话，检查它是否曲解了自己的观点；还有人把它带进求职面试。对药企来说，这意味着可以看到医生在具体情境中的偏好；对医生来说，一旦一个会替自己说话的模型被租出去，准确性和责任归属就不再只是技术细节。</li></ul><h2>为什么值得看</h2><p>医生最值钱的经验，正在被做成可以反复出租的数字替身。文章最值得读的并不是报价，而是它对照了公司的准确率宣传和独立研究：给通用模型补上基本信息，就能抹掉相当一部分所谓“克隆优势”。这不代表数字替身没有价值，而是提醒我们，把一个职业判断拆成可计费的问答之前，必须先有办法验证它有没有替医生说过没说过的话。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "paper-2612-21728",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.21728",
+    "tags": [
+      "ai生成",
+      "论文",
+      "world-action-models-wams",
+      "robotic-manipulation",
+      "joint-visual-prediction-and-action-generation"
+    ],
+    "summary": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "body": "<p class=\"article-lead\">World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.</p><h2>这篇在做什么</h2><p>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.21728\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.21728\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo<br>发布于 2026-12-14 · 推荐于 2026-12-15 · 39 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-20313",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.20313",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "body": "<p class=\"article-lead\">The cost of advancing frontier intelligence depends as much on software as on hardware.</p><h2>这篇在做什么</h2><p>The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.20313\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.20313\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://physionlabs.ai/nexcloud\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zhengqing Yuan, Jiahao Li, Qin Zhang<br>发布于 2026-12-12 · 推荐于 2026-12-15 · 30 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-19038",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "tags": [
+      "ai生成",
+      "论文",
+      "multimodal-large-language-models-mllms",
+      "visual-language-understanding",
+      "3d-native-mllm"
+    ],
+    "summary": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "body": "<p class=\"article-lead\">Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding…</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.19038\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.19038\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/ArcheOne-AI/ArcheOne-3D\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://archeone-ai.github.io/ArcheOne-3D/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 56 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "body": "<p class=\"article-lead\">Can autonomous AI agents make verifiable advances on open problems in physics?</p><h2>这篇在做什么</h2><p>Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18501\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18501\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/OpenRSI-Foundation/openphysics-bench\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://openrsi.foundation/openrsi-physics/#leaderboard\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 88 ↑</p>"
+  },
+  {
+    "slug": "c-2026-12-15-wikimedia-hardware-costs",
+    "title": "AI 热潮传导到维基百科：硬件年支出涨到三倍",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86166",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "维基百科",
+      "硬件",
+      "AI"
+    ],
+    "summary": "维基媒体基金会表示，自 2025 年 12 月以来，其硬件成本已涨到原来的三倍，年度支出从 400–500 万美元升至 1300 万美元。",
+    "body": "<p class=\"article-lead\">当算力变成稀缺资源，连免费的知识基础设施也要重新算账。</p><h2>这篇在做什么</h2><p>维基百科看起来只是一页页文字，背后仍有约 2500 台服务器撑着全球访问。现在，AI 基础设施对芯片和内存的抢购，把这家依赖捐款的非营利机构的硬件账单推高了好几倍；与此同时，机器人流量还在增加。当算力成为全行业的稀缺资源，免费的知识基础设施也不得不重新计算自己的可持续性。</p><h2>关键结论</h2><ul><li>维基媒体基金会称，自 2025 年 12 月以来，硬件成本已增至三倍，相关年度支出从原来的 400 万至 500 万美元上升到约 1300 万美元。基金会警告，这一变化会影响未来数年的预算规划，而不是一笔可以轻松吸收的一次性超支。</li><li>涨价来自两条同时收紧的线：一方面，全球 AI 数据中心建设抢走了大量内存芯片、处理器和存储设备，推高采购价格；另一方面，自动化机器人和抓取程序不断请求维基百科页面，给服务器、带宽和缓存基础设施带来额外压力。</li><li>维基百科的运营高度精简，约 2500 台服务器承担着庞大的全球访问量。基金会表示，其总预算约有一半用于技术及相关人员；硬件开支翻倍后，就要在新增服务器、维持现有冗余以及把资源留给其他项目之间做更难的取舍。</li><li>除了维持站点，基金会还计划向受信任的社区开发者提供 LLM 支持，例如帮助他们核对维基百科条目中的引用来源是否准确。这类应用需要额外的服务器和 GPU，而它们正是本轮涨价和短缺最集中的品类，因此这项计划也加深了预算的不确定性。</li></ul><h2>为什么值得看</h2><p>当算力变成稀缺资源，连免费的知识基础设施也要重新算账。维基百科的特别之处在于，它不是拿 AI 去和对手抢市场，而是想用语言模型帮志愿者做引用核查；好处是提高可靠性，代价是又要买 GPU。更大的问题是，AI 公司生产内容与抓取知识的成本，正在通过内存价格和机器人流量转嫁给一个靠小额捐款运转的公共品。这台机器能否继续便宜地开放，值得每个每天免费查资料的人关心。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86166\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-monkeys-knapsack",
+    "title": "猴子也会做背包问题：多数走贪心，偶尔比较组合",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86171",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "神经科学",
+      "认知"
+    ],
+    "summary": "背包问题要求在容量限制内挑出总价值最高的组合，选项一多，可能组合就指数增长。",
+    "body": "<p class=\"article-lead\">会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。</p><h2>这篇在做什么</h2><p>把有限的容量装满、又要让总价值最大，这就是背包问题；它听起来像计算机课上的练习，却也是动物在觅食和资源分配时可能遇到的抉择。研究人员记录猴子大脑时发现，它们并非只会每次都选眼前最值钱的那个：多数时候确实如此，但有时会停下来考虑几种组合，把电极植入脑内后，团队观察了背外侧前额叶皮层 202 个神经元在决策时的电活动，试图理解大脑如何在两种方式之间切换。</p><h2>关键结论</h2><ul><li>背包问题是组合优化里的经典难题：要在总重量不超过限制的前提下，从若干件不同价值和重量的物品中选出一个总价值最高的子集。它属于 NP 完全问题，随着候选物品增加，需要比较的组合数量呈指数增长，连人类往往也靠估而不做穷举。</li><li>在这项研究里，猴子面对的是需要自己做取舍的选项任务。多数试验中，它们的行为符合“贪心算法”：先挑当下价值最高或性价比最好的那个，再在剩下的容量里继续挑。这样决策快，但不能保证得到全局最优解。</li><li>约 30% 的试验中，猴子的选择不能用简单的贪心规则解释，反而更符合先构建多个可行组合、再在它们之间比较价值的模型。出现这种更复杂的决策时，猴子会花更长时间权衡；它们不是总能做对，但行为模式说明大脑有时愿意为更优的组合多付一点时间。</li><li>研究者把电极植入猴子的背外侧前额叶皮层，记录到 202 个神经元的电活动。这个脑区与工作记忆、计划和高级认知密切相关；通过比较不同选项价值和组合时神经活动的变化，研究试图找出大脑如何在“快而省力”的贪心与“慢而更可能最优”的组合比较之间切换。</li></ul><h2>为什么值得看</h2><p>会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。这项研究有趣的地方不是宣称猴子懂背包问题算法，而是把行为上的两种策略与具体脑区的神经元活动对应起来：贪心是默认的低成本模式，组合比较则像一种需要工作记忆和时间的备用模式。如果类似机制在人类身上也成立，我们既不用为“算错”过度惊讶，也可以更具体地追问，是什么让大脑愿意慢下来多想一步。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86171\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-cat-sized-crocodile",
+    "title": "一亿年前北美出现过家猫大小的鳄鱼",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86165",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "古生物",
+      "化石"
+    ],
+    "summary": "研究人员在美国爱达荷州东南部发现了两类约一亿年前的鳄类化石，其中一种属于已经灭绝的 Gobiosuchidae，体格只有家猫大小，体长略超过一米。",
+    "body": "<p class=\"article-lead\">不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。</p><h2>这篇在做什么</h2><p>一亿年前，北美的鳄类并不都像今天的鳄鱼那样守着沼泽。古生物学家在爱达荷州找到了一个只有家猫大小、腿却很长的小型陆生鳄类，以及一个体长可达七米的巨型亲戚。它们生活在同一片更广阔的生态图景里，也让人重新认识白垩纪鳄类的体型与生活方式有多多样。</p><h2>关键结论</h2><ul><li>研究人员在美国爱达荷州东南部的 Bonneville 县和 Caribou 县发现两件化石标本，埋藏于粉砂岩和砾岩地层中，年代约为一亿年前。相关描述让这一地区过去较少被了解的鳄形类动物群进入了视野。</li><li>其中一种属于已灭绝的 Gobiosuchidae 类群，体型只有家猫大小，体长略超过一米。它的四肢较长，骨骼特征显示其行动活跃，可能像猫一样在陆地追逐昆虫或小型脊椎动物，而不是趴在水底等待猎物靠近。</li><li>这种小个子鳄类的体型与今天的沼泽鳄、湿地鳄相去甚远，更接近一种敏捷的陆生捕食者。此前类似的 Gobiosuchidae 标本主要发现于中国、蒙古和西班牙，如今在北美也有发现，为追踪这个类群的分布与演化提供了新线索。</li><li>另一件标本属于 Paluxysuchidae 类群，体长约七米，略大于现存最大的鳄鱼。它与家猫大小的小型鳄类出现在同一项研究里，构成鲜明反差：白垩纪北美并不只有一种鳄鱼，而是同时容纳了小而灵巧的陆地型与体型庞大的巨型型。</li></ul><h2>为什么值得看</h2><p>不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。这些零散骨头之所以有意思，是因为它们提醒我们，现代鳄鱼那套半水生伏击的生活方式只是这个支系的一个分支，并非从一开始就注定。把一个一米出头的捕食者和一个七米的庞然大物放在同一张地图上，看到的不只是“最大”或“最小”的纪录，而是古代生态系统如何在体型与食性上腾出许多不同的位置。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86165\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-15-apple-intelligence-china",
+    "title": "等了 785 天，国行 Apple 智能终于上线",
+    "date": "2026-12-15",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 4,
+    "section": "科技",
+    "source": "少数派",
+    "url": "https://sspai.com/post/118404",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "苹果",
+      "AI",
+      "iOS"
+    ],
+    "summary": "从 iPhone 16 发布时那句“为 Apple 智能预备好”算起，国行用户等了 785 天，Apple 智能才随 iOS 27.",
+    "body": "<p class=\"article-lead\">迟到不代表没准备好，但用户等的从来不只是功能列表。</p><h2>这篇在做什么</h2><p>“为 Apple 智能预备好”这句发布于 2024 年 9 月的文案，终于不再只是预告。国行 Apple 智能随新系统上线，端侧模型接管了一批日常小功能，阿里千问负责需要更多推理的请求，百度则提供识图搜索。它填上的是苹果在中国市场缺失的一块体验拼图，不过此时用户对 AI 手机的期待已经不只是帮你改邮件。</p><h2>关键结论</h2><ul><li>从 2024 年 9 月 10 日 iPhone 16 发布时官网写下“为 Apple 智能预备好”，到 785 天后正式上线，等待横跨了苹果好几代产品。可用的设备包括 iPhone 15 Pro 与 15 Pro Max、iPhone 16 以后各款以及 16e、17e，iPad 需要 M1 及以上芯片（mini 为 A17 Pro 及以上），Apple Silicon Mac 也在支持范围内。</li><li>首批功能多是本地模型擅长的任务：改写和润色文字的写作工具、圈掉路人或杂物的照片消除、实时翻译与视觉智能、用自然语言搜索照片、根据描述生成表情，以及把一长串通知压缩成摘要。作者实测开启后 Apple 智能的资源占用约为 5.92 GB，并提到最大可能需要下载约 7 GB；这部分模型取代不了云端的复杂推理。</li><li>遇到复杂的生成或推理请求时，用户可以手动启用阿里千问。按作者的说法，每次调用都要单独同意，数据不会用于训练、广告或跟踪；百度则主要负责识图搜索。这种把不同能力交给不同合作方的安排，是苹果在中国提供生成式 AI 的合规路径，也意味着用户面对的并不是一个始终由同一云端模型驱动的助手。</li><li>少数派的上手结论是“可用，但还不够惊喜”：Siri 的语言理解有进步，实时翻译能应付多数日常对话却仍显生硬；照片消除在简单背景上很干净，碰到复杂纹理就容易露馅；照片搜索也未必能准确理解所有自然语言描述。通知摘要被认为是实用的一项，但把整台手机上的许多小修小补放在同行大谈 Agent 的节点上，迟来的观感很难完全消除。</li></ul><h2>为什么值得看</h2><p>迟到不代表没准备好，但用户等的从来不只是功能列表。苹果这次选择端侧处理日常任务、云端按需调用合作模型，路径很务实，也把“何时把数据交给谁”摆到了每次授权里；真正需要观察的是权限设计会不会变成频繁打扰。另一个悬念是生态：当其他厂商让助手跨应用执行任务时，Siri 能否仅凭更好的文字和照片工具追上，而不让 785 天变成下一次等待的起点。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/118404\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
     "slug": "paper-2612-18627",
     "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
     "date": "2026-12-14",

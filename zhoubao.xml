@@ -5,8 +5,164 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>把数据中心送上太空，先算清这笔能源账</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-15-space-data-centers-energy</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-space-data-centers-energy</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>按文章说法，SpaceX 已获 FCC 批准部署百万颗太空数据中心，支持者看中的是轨道上几乎不间断的太阳能。</description>
+<content:encoded><![CDATA[<p class="article-lead">把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。</p><h2>这篇在做什么</h2><p>把数据中心搬到太空，听上去一举解决电力和土地问题：没有夜晚，没有云层，太阳能管够。Wired 的测算却先把镜头从电费拉到发射与维持整个系统所需的总账。文章明确说这是偏乐观的下限估算——若连这笔账都已经如此庞大，那么“太空算力无限便宜”的说法就还缺很多页计算。</p><h2>关键结论</h2><ul><li>文章称 SpaceX 已获 FCC 批准部署 100 万个太空数据中心，并计划用 Starship 送上去。太空的好处是太阳同步轨道上每平方米约可获得 1000 瓦的稳定日照；但真空中没有空气帮你对流散热，热量只能靠红外辐射带走，设备还需要更强的抗辐射设计和几乎无法上门的远程维护。</li><li>作者按尽可能低的门槛算单颗卫星：质量 4000 公斤、位于 500 公里圆轨道。把它从地面送到那里，仅增加的重力势能约 1.9×10^10 焦耳；而获得绕地速度所需的动能约 1.17×10^11 焦耳，是前者的六倍多。以 2040 年部署 100 万颗、分摊在 15 年为例，仅这些能量下限合计就约 1.36×10^17 焦耳，平摊到 15 年相当于持续约 287 兆瓦——这还没算火箭自身质量、空气阻力和制造配套所需的能源。</li><li>如果 Starship 每次能送 20 万公斤有效载荷，大约 50 颗卫星一趟，100 万颗就需约 2 万次发射，平均超过每天三次。按每趟约 75 万公斤甲烷估算，两万次就是约 1500 万吨甲烷；它本身是强温室气体，而火箭排放发生在高空，对气候的影响不能只拿二氧化碳账本比较。</li><li>发射只是开始。百万颗卫星在近地轨道退役、失效或被撞碎，可能形成越来越密的碎片链，也就是凯斯勒综合征的风险；大量物体再入大气燃烧，释放的氧化铝颗粒还可能损耗臭氧层。文章没有算这些外部成本，而是用最乐观的下限提醒：太空数据中心不是免费使用宇宙的阳光。</li></ul><h2>为什么值得看</h2><p>把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。这篇文章的价值在于给出可以自己复核的数量级：不是一句“发射太贵”带过，而是从势能、动能一路算到甲烷和再入化学；它也没有假装 287 兆瓦就是真实总耗，明确标注了省略了哪些东西。对 AI 用电的讨论同理——真正需要问的不是某一次训练用了多少电，而是存储、冷却、更新硬件和把算力送上任何地方的全生命周期成本。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.wired.com/story/elon-musk-space-data-center-energy-math/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>太空</category>
+<category>能源</category>
+</item>
+<item>
+<title>AI 教会了机器人思考，接下来得学会动起来</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-15-robots-learn-to-move</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-robots-learn-to-move</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>MIT 副教授 Pulkit Agrawal 认为，前沿模型擅长慢规划，却还不能让机器人可靠地完成快速、依赖接触的身体控制。</description>
+<content:encoded><![CDATA[<p class="article-lead">会写计划书的脑袋，不一定端得稳一杯水。</p><h2>这篇在做什么</h2><p>越来越多的机器人演示能听懂指令、规划步骤，却在实际拿起东西、拧开瓶盖时露怯。MIT 副教授 Pulkit Agrawal 把这个缺口概括为两种系统的分工：慢思考可以由大模型负责，快速反应和接触控制却必须在机器人自己的身体上练出来。从人类视频里模仿动作远远不够，因为每个机械手、每次接触的力学细节都不同。</p><h2>关键结论</h2><ul><li>Agrawal 将前沿模型的规划能力比作需要停顿推理的“系统 2”，而稳定行走、抓握、在滑移瞬间调整力道属于快速反应的“系统 1”。后者在人类或动物身上经过长期身体经验打磨，语言模型和看人类动作学来的策略并不能自动获得同样的控制能力；他的实验室和初创公司 Eka Robotics 正在尝试补上这一层。</li><li>人的视频、遥操作和传感手套能提供数据，但人的手和机械手在尺寸、刚度、重量、自由度与响应速度上不同。同一个接触动作，速度一变，所需力矩也会变；因此即使遥操作员很会做任务，也不能假设机械手照抄轨迹就能掌握其中的力反馈。</li><li>仿真强化学习让机器人可以在短时间内经历大量试错：Agrawal 说实验室里约 3 小时的仿真训练，能抵得上约 100 天的实机经验。团队在模拟器中随机化摩擦、刚度和重量，让策略学会感知接触并自我纠错。他的实验显示，只用完美示范做模仿学习，训练到十万次也会在约 80% 成功率附近停住；允许机器人主动试错、修正后可达约 90%，而强化学习控制器练习接触任务时，成功率从仅给 50 个示范提高到 98%。</li><li>大模型并非被排除在外，而是各自补位。谷歌声称 Gemini 4 Argon 能凭一张照片生成物理合理的台面仿真场景，用超过 4500 个训练回合改进机器人策略，把一项真实任务的成功率从 56% 提升到 75%——这是公司给出的结果，还需要更多独立复现。Agrawal 看好的终局是：前沿模型负责缓慢而灵活的规划，经过身体训练的快速控制器负责把握每次接触。</li></ul><h2>为什么值得看</h2><p>会写计划书的脑袋，不一定端得稳一杯水。这篇观点文最有用的地方，是把“给机器人上大模型”拆成了规划与身体控制两道题：语言和视觉的进步不会自动生成摩擦力与平衡感。值得保留的还有那些实验对照——纯模仿卡在约 80%，允许自我纠错能走到约 90%，说明示范给出的是起点，不是可以把物理交互直接外包给数据的理由。读数字时也该记住，作者同时在实验室和创业公司推进这条路线，而谷歌的 56%→75% 目前仍是公司自报。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>机器人</category>
+<category>AI</category>
+</item>
+<item>
+<title>古根海姆的阿布扎比豪赌：纽约旗舰馆为何在收缩</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-15-guggenheim-abu-dhabi</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-guggenheim-abu-dhabi</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>古根海姆阿布扎比分馆历经二十余年建设后揭幕，耗资超过 10 亿美元，体量接近纽约主馆的十倍。</description>
+<content:encoded><![CDATA[<p class="article-lead">一座新馆的开幕照，也把老牌美术馆的账本照进了光里。</p><h2>这篇在做什么</h2><p>新馆在沙漠城市开幕的灯光，与纽约旗舰馆的紧缩同时发生。阿布扎比分馆是古根海姆全球扩张最昂贵的一步，但它的资金和协议如何反过来塑造母馆，是这笔交易更容易被忽略的一面。文章没有把它简单归为“艺术全球化”，而是追问当品牌被授权到远方，国内馆藏、员工与游客又在承担什么。</p><h2>关键结论</h2><ul><li>阿布扎比分馆由 Frank Gehry 设计，经过二十多年终于揭幕，耗资超过 10 亿美元，规模接近纽约古根海姆的十倍。报道称，为支持这座海外馆，资源持续从纽约主馆抽走：纽约馆体量本就有限，如今在展览与运营上进一步收缩。</li><li>紧缩体现在具体开支上：纽约馆今年提前终止下曼哈顿长期办公室的租约，支付约 440 万美元解约费；新冠疫情后削减了员工，年度参观人数从 2019 年的约 130 万降至去年的约 80 万。与此同时，阿布扎比分馆的庞大体量和维护需求，仍让人担心资源天平会继续倾斜。</li><li>财务上，古根海姆自 2018 年起从阿布扎比协议获得相当于纽约馆运营成本约 12% 的资金。纽约馆 2025 年末的捐赠基金为约 1.27 亿美元，此前四年已从基金提取约 4000 万美元；《纽约时报》拿惠特尼美术馆和费城美术馆作比较，它们的基金规模约为古根海姆的四倍。</li><li>这段合作跨越三任负责人：2006 年 Thomas Krens 签下最初协议，2015 年继任的 Richard Armstrong 重谈规模和成本；2024 年上任的馆长兼 CEO Mariët Westermann 表示将启动 1937 年建馆以来首次认真的大规模募资。阿布扎比方面还暗示，2037 年协议到期后可能把馆名改成阿布扎比当代艺术博物馆，而古根海姆称并未收到通知。</li></ul><h2>为什么值得看</h2><p>一座新馆的开幕照，也把老牌美术馆的账本照进了光里。阿布扎比付钱买下的是古根海姆的策展能力、馆藏信用和全球品牌，纽约得到的则是能在经费紧绷时续命的收入；但当一个品牌在海外扩张得比在本土更豪华，就难免出现“用分馆养主馆，主馆却越来越装不下自己”的张力。比揭幕更值得继续看的是，新馆长能否补上捐赠基金，以及 2037 年之后这个名字还属不属于古根海姆。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>文化</category>
+<category>美术馆</category>
+</item>
+<item>
+<title>时薪 500 美元：医生开始训练自己的 AI 克隆体</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-15-ai-doctor-clones</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-ai-doctor-clones</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>药企每年投入数十亿美元做市场调研，一批初创公司因此请医生训练自己的 AI 数字替身。</description>
+<content:encoded><![CDATA[<p class="article-lead">医生最值钱的经验，正在被做成可以反复出租的数字替身。</p><h2>这篇在做什么</h2><p>药企每年花数十亿美元了解医生如何开药，一批初创公司于是请医生把自己的处方思路教给 AI。医生说，训练一个替身并不轻松：要接受访谈或通过电话回答问题，再反复纠正克隆体的错误；收费则因科室和参与深度而异。但公司给出的准确率宣传，与独立研究更谨慎的结论并不一致。</p><h2>关键结论</h2><ul><li>市场调研是这门生意的起点：药企每年为此投入数十亿美元，希望更具体地了解医生如何做处方选择。Brox 等公司把医生的回答做成可以反复提问的数字替身，称已有超过 1000 名医生参与；肿瘤科克隆体的报价约为 3000 美元，皮肤科略低，顶级药企的年度订阅费可达 200 万美元。</li><li>肾科医生 Brian Michel 起初接受了一小时访谈，后来改为多次打电话训练 AI；他估计首次访谈拿到约 400 美元，累计约 700 美元。Brox 首席执行官 Hamish Brocklebank 把这套流程比作给医生建一个能回答问题的数字分身，公司还声称其克隆体的回答准确率可达 87%，而只拿到基本人口信息的通用模型只有 48%。</li><li>哥伦比亚大学教授 Olivier Toubia 做了 2000 个数字分身来测试类似说法，发现克隆体确实更准，但提升并没有那么大——给通用模型配上基本人口信息后，表现就接近了。Brox 给每个回答标了“有依据”的等级，然而报道记录的演示中，克隆体生成的报告仍写出了真实医生从未说过的话。</li><li>这些替身已经开始反过来影响医生本人：有人和自己的克隆体对话，检查它是否曲解了自己的观点；还有人把它带进求职面试。对药企来说，这意味着可以看到医生在具体情境中的偏好；对医生来说，一旦一个会替自己说话的模型被租出去，准确性和责任归属就不再只是技术细节。</li></ul><h2>为什么值得看</h2><p>医生最值钱的经验，正在被做成可以反复出租的数字替身。文章最值得读的并不是报价，而是它对照了公司的准确率宣传和独立研究：给通用模型补上基本信息，就能抹掉相当一部分所谓“克隆优势”。这不代表数字替身没有价值，而是提醒我们，把一个职业判断拆成可计费的问答之前，必须先有办法验证它有没有替医生说过没说过的话。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>AI</category>
+<category>医疗</category>
+</item>
+<item>
+<title>AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-21728</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-21728</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</description>
+<content:encoded><![CDATA[<p class="article-lead">World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.</p><h2>这篇在做什么</h2><p>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.21728" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.21728" target="_blank" rel="noopener">Hugging Face</a></li></ul><p class="paper-source">作者：ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo<br>发布于 2026-12-14 · 推荐于 2026-12-15 · 39 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>world-action-models-wams</category>
+<category>robotic-manipulation</category>
+<category>joint-visual-prediction-and-action-generation</category>
+</item>
+<item>
+<title>NexTron: Next-Generation Training Engine for Frontier Models</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-20313</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-20313</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>NexTron: Next-Generation Training Engine for Frontier Models</description>
+<content:encoded><![CDATA[<p class="article-lead">The cost of advancing frontier intelligence depends as much on software as on hardware.</p><h2>这篇在做什么</h2><p>The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.20313" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.20313" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://physionlabs.ai/nexcloud" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zhengqing Yuan, Jiahao Li, Qin Zhang<br>发布于 2026-12-12 · 推荐于 2026-12-15 · 30 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>ArcheOne-3D: Grounding Any 3D Object in the Wild</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-19038</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-19038</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>ArcheOne-3D: Grounding Any 3D Object in the Wild</description>
+<content:encoded><![CDATA[<p class="article-lead">Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding…</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.19038" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.19038" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/ArcheOne-AI/ArcheOne-3D" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://archeone-ai.github.io/ArcheOne-3D/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 56 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>multimodal-large-language-models-mllms</category>
+<category>visual-language-understanding</category>
+<category>3d-native-mllm</category>
+</item>
+<item>
+<title>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-18501</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-18501</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</description>
+<content:encoded><![CDATA[<p class="article-lead">Can autonomous AI agents make verifiable advances on open problems in physics?</p><h2>这篇在做什么</h2><p>Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.18501" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.18501" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/OpenRSI-Foundation/openphysics-bench" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://openrsi.foundation/openrsi-physics/#leaderboard" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 88 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>AI 热潮传导到维基百科：硬件年支出涨到三倍</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-15-wikimedia-hardware-costs</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-wikimedia-hardware-costs</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>维基媒体基金会表示，自 2025 年 12 月以来，其硬件成本已涨到原来的三倍，年度支出从 400–500 万美元升至 1300 万美元。</description>
+<content:encoded><![CDATA[<p class="article-lead">当算力变成稀缺资源，连免费的知识基础设施也要重新算账。</p><h2>这篇在做什么</h2><p>维基百科看起来只是一页页文字，背后仍有约 2500 台服务器撑着全球访问。现在，AI 基础设施对芯片和内存的抢购，把这家依赖捐款的非营利机构的硬件账单推高了好几倍；与此同时，机器人流量还在增加。当算力成为全行业的稀缺资源，免费的知识基础设施也不得不重新计算自己的可持续性。</p><h2>关键结论</h2><ul><li>维基媒体基金会称，自 2025 年 12 月以来，硬件成本已增至三倍，相关年度支出从原来的 400 万至 500 万美元上升到约 1300 万美元。基金会警告，这一变化会影响未来数年的预算规划，而不是一笔可以轻松吸收的一次性超支。</li><li>涨价来自两条同时收紧的线：一方面，全球 AI 数据中心建设抢走了大量内存芯片、处理器和存储设备，推高采购价格；另一方面，自动化机器人和抓取程序不断请求维基百科页面，给服务器、带宽和缓存基础设施带来额外压力。</li><li>维基百科的运营高度精简，约 2500 台服务器承担着庞大的全球访问量。基金会表示，其总预算约有一半用于技术及相关人员；硬件开支翻倍后，就要在新增服务器、维持现有冗余以及把资源留给其他项目之间做更难的取舍。</li><li>除了维持站点，基金会还计划向受信任的社区开发者提供 LLM 支持，例如帮助他们核对维基百科条目中的引用来源是否准确。这类应用需要额外的服务器和 GPU，而它们正是本轮涨价和短缺最集中的品类，因此这项计划也加深了预算的不确定性。</li></ul><h2>为什么值得看</h2><p>当算力变成稀缺资源，连免费的知识基础设施也要重新算账。维基百科的特别之处在于，它不是拿 AI 去和对手抢市场，而是想用语言模型帮志愿者做引用核查；好处是提高可靠性，代价是又要买 GPU。更大的问题是，AI 公司生产内容与抓取知识的成本，正在通过内存价格和机器人流量转嫁给一个靠小额捐款运转的公共品。这台机器能否继续便宜地开放，值得每个每天免费查资料的人关心。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86166" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>维基百科</category>
+<category>硬件</category>
+<category>AI</category>
+</item>
+<item>
+<title>猴子也会做背包问题：多数走贪心，偶尔比较组合</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-15-monkeys-knapsack</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-monkeys-knapsack</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>背包问题要求在容量限制内挑出总价值最高的组合，选项一多，可能组合就指数增长。</description>
+<content:encoded><![CDATA[<p class="article-lead">会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。</p><h2>这篇在做什么</h2><p>把有限的容量装满、又要让总价值最大，这就是背包问题；它听起来像计算机课上的练习，却也是动物在觅食和资源分配时可能遇到的抉择。研究人员记录猴子大脑时发现，它们并非只会每次都选眼前最值钱的那个：多数时候确实如此，但有时会停下来考虑几种组合，把电极植入脑内后，团队观察了背外侧前额叶皮层 202 个神经元在决策时的电活动，试图理解大脑如何在两种方式之间切换。</p><h2>关键结论</h2><ul><li>背包问题是组合优化里的经典难题：要在总重量不超过限制的前提下，从若干件不同价值和重量的物品中选出一个总价值最高的子集。它属于 NP 完全问题，随着候选物品增加，需要比较的组合数量呈指数增长，连人类往往也靠估而不做穷举。</li><li>在这项研究里，猴子面对的是需要自己做取舍的选项任务。多数试验中，它们的行为符合“贪心算法”：先挑当下价值最高或性价比最好的那个，再在剩下的容量里继续挑。这样决策快，但不能保证得到全局最优解。</li><li>约 30% 的试验中，猴子的选择不能用简单的贪心规则解释，反而更符合先构建多个可行组合、再在它们之间比较价值的模型。出现这种更复杂的决策时，猴子会花更长时间权衡；它们不是总能做对，但行为模式说明大脑有时愿意为更优的组合多付一点时间。</li><li>研究者把电极植入猴子的背外侧前额叶皮层，记录到 202 个神经元的电活动。这个脑区与工作记忆、计划和高级认知密切相关；通过比较不同选项价值和组合时神经活动的变化，研究试图找出大脑如何在“快而省力”的贪心与“慢而更可能最优”的组合比较之间切换。</li></ul><h2>为什么值得看</h2><p>会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。这项研究有趣的地方不是宣称猴子懂背包问题算法，而是把行为上的两种策略与具体脑区的神经元活动对应起来：贪心是默认的低成本模式，组合比较则像一种需要工作记忆和时间的备用模式。如果类似机制在人类身上也成立，我们既不用为“算错”过度惊讶，也可以更具体地追问，是什么让大脑愿意慢下来多想一步。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86171" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>神经科学</category>
+<category>认知</category>
+</item>
+<item>
+<title>一亿年前北美出现过家猫大小的鳄鱼</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-15-cat-sized-crocodile</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-cat-sized-crocodile</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>研究人员在美国爱达荷州东南部发现了两类约一亿年前的鳄类化石，其中一种属于已经灭绝的 Gobiosuchidae，体格只有家猫大小，体长略超过一米。</description>
+<content:encoded><![CDATA[<p class="article-lead">不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。</p><h2>这篇在做什么</h2><p>一亿年前，北美的鳄类并不都像今天的鳄鱼那样守着沼泽。古生物学家在爱达荷州找到了一个只有家猫大小、腿却很长的小型陆生鳄类，以及一个体长可达七米的巨型亲戚。它们生活在同一片更广阔的生态图景里，也让人重新认识白垩纪鳄类的体型与生活方式有多多样。</p><h2>关键结论</h2><ul><li>研究人员在美国爱达荷州东南部的 Bonneville 县和 Caribou 县发现两件化石标本，埋藏于粉砂岩和砾岩地层中，年代约为一亿年前。相关描述让这一地区过去较少被了解的鳄形类动物群进入了视野。</li><li>其中一种属于已灭绝的 Gobiosuchidae 类群，体型只有家猫大小，体长略超过一米。它的四肢较长，骨骼特征显示其行动活跃，可能像猫一样在陆地追逐昆虫或小型脊椎动物，而不是趴在水底等待猎物靠近。</li><li>这种小个子鳄类的体型与今天的沼泽鳄、湿地鳄相去甚远，更接近一种敏捷的陆生捕食者。此前类似的 Gobiosuchidae 标本主要发现于中国、蒙古和西班牙，如今在北美也有发现，为追踪这个类群的分布与演化提供了新线索。</li><li>另一件标本属于 Paluxysuchidae 类群，体长约七米，略大于现存最大的鳄鱼。它与家猫大小的小型鳄类出现在同一项研究里，构成鲜明反差：白垩纪北美并不只有一种鳄鱼，而是同时容纳了小而灵巧的陆地型与体型庞大的巨型型。</li></ul><h2>为什么值得看</h2><p>不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。这些零散骨头之所以有意思，是因为它们提醒我们，现代鳄鱼那套半水生伏击的生活方式只是这个支系的一个分支，并非从一开始就注定。把一个一米出头的捕食者和一个七米的庞然大物放在同一张地图上，看到的不只是“最大”或“最小”的纪录，而是古代生态系统如何在体型与食性上腾出许多不同的位置。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86165" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>古生物</category>
+<category>化石</category>
+</item>
+<item>
+<title>等了 785 天，国行 Apple 智能终于上线</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-15-apple-intelligence-china</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-apple-intelligence-china</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>从 iPhone 16 发布时那句“为 Apple 智能预备好”算起，国行用户等了 785 天，Apple 智能才随 iOS 27.</description>
+<content:encoded><![CDATA[<p class="article-lead">迟到不代表没准备好，但用户等的从来不只是功能列表。</p><h2>这篇在做什么</h2><p>“为 Apple 智能预备好”这句发布于 2024 年 9 月的文案，终于不再只是预告。国行 Apple 智能随新系统上线，端侧模型接管了一批日常小功能，阿里千问负责需要更多推理的请求，百度则提供识图搜索。它填上的是苹果在中国市场缺失的一块体验拼图，不过此时用户对 AI 手机的期待已经不只是帮你改邮件。</p><h2>关键结论</h2><ul><li>从 2024 年 9 月 10 日 iPhone 16 发布时官网写下“为 Apple 智能预备好”，到 785 天后正式上线，等待横跨了苹果好几代产品。可用的设备包括 iPhone 15 Pro 与 15 Pro Max、iPhone 16 以后各款以及 16e、17e，iPad 需要 M1 及以上芯片（mini 为 A17 Pro 及以上），Apple Silicon Mac 也在支持范围内。</li><li>首批功能多是本地模型擅长的任务：改写和润色文字的写作工具、圈掉路人或杂物的照片消除、实时翻译与视觉智能、用自然语言搜索照片、根据描述生成表情，以及把一长串通知压缩成摘要。作者实测开启后 Apple 智能的资源占用约为 5.92 GB，并提到最大可能需要下载约 7 GB；这部分模型取代不了云端的复杂推理。</li><li>遇到复杂的生成或推理请求时，用户可以手动启用阿里千问。按作者的说法，每次调用都要单独同意，数据不会用于训练、广告或跟踪；百度则主要负责识图搜索。这种把不同能力交给不同合作方的安排，是苹果在中国提供生成式 AI 的合规路径，也意味着用户面对的并不是一个始终由同一云端模型驱动的助手。</li><li>少数派的上手结论是“可用，但还不够惊喜”：Siri 的语言理解有进步，实时翻译能应付多数日常对话却仍显生硬；照片消除在简单背景上很干净，碰到复杂纹理就容易露馅；照片搜索也未必能准确理解所有自然语言描述。通知摘要被认为是实用的一项，但把整台手机上的许多小修小补放在同行大谈 Agent 的节点上，迟来的观感很难完全消除。</li></ul><h2>为什么值得看</h2><p>迟到不代表没准备好，但用户等的从来不只是功能列表。苹果这次选择端侧处理日常任务、云端按需调用合作模型，路径很务实，也把“何时把数据交给谁”摆到了每次授权里；真正需要观察的是权限设计会不会变成频繁打扰。另一个悬念是生态：当其他厂商让助手跨应用执行任务时，Siri 能否仅凭更好的文字和照片工具追上，而不让 785 天变成下一次等待的起点。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://sspai.com/post/118404" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>苹果</category>
+<category>AI</category>
+<category>iOS</category>
+</item>
 <item>
 <title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-18627</link>
@@ -234,171 +390,6 @@
 <category>large-language-model-agents</category>
 <category>llm-agents</category>
 <category>research-loop</category>
-</item>
-<item>
-<title>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-09708</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-09708</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<description>ZGCM-1.</description>
-<content:encoded><![CDATA[<p class="article-lead">We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly co…</p><h2>这篇在做什么</h2><p>We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and infrastructure code to support further research on post-training.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.09708" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.09708" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/zgcagi/ZGCM-1.5" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://zgcagi.github.io/ZGCM-1.5/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu<br>发布于 2026-12-06 · 推荐于 2026-12-10 · 76 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>benchmaxxing</category>
-<category>post-training</category>
-<category>contamination-screening</category>
-</item>
-<item>
-<title>ECOS: Exploration-Calibrated On-Policy Self-Distillation</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-09310</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-09310</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<description>ECOS: Exploration-Calibrated On-Policy Self-Distillation</description>
-<content:encoded><![CDATA[<p class="article-lead">On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories.</p><h2>这篇在做什么</h2><p>On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.09310" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.09310" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/AMAP-ML/ECOS" target="_blank" rel="noopener">GitHub</a></li></ul><p class="paper-source">作者：Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz<br>发布于 2026-12-06 · 推荐于 2026-12-10 · 86 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>on-policy-self-distillation</category>
-<category>opsd</category>
-<category>dense-token-level-supervision</category>
-</item>
-<item>
-<title>怀旧科技为什么在这一年变成主流</title>
-<link>https://baeprial.github.io/post.html?p=w-2612-retro-tech</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-retro-tech</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>MIT Technology Review 盘点这一年的复古回潮：DVD 与蓝光、有线耳机、胶片机、拓麻歌子、街机厅一起回来了。</description>
-<content:encoded><![CDATA[<p class="article-lead">文章里有一句话我很喜欢：「悖论式的安慰来自反抗。</p><h2>这篇在做什么</h2><p>MIT Technology Review 盘点这一年的复古回潮：DVD 与蓝光、有线耳机、胶片机、拓麻歌子、街机厅一起回来了。文章给出的解释不只是审美，还有一层与 AI 有关的疲惫——超过一半的受访者说，老是听到 AI 已经开始让人烦。</p><h2>关键结论</h2><ul><li>复古硬件在这一年集体回潮：DVD 与蓝光销量上升，有线耳机、胶片机、傻瓜机重新变成「新」的身份符号；拓麻歌子累计卖出 1 亿台，靠的是想和 Alpha 世代分享童年的「kidult」，街机厅与「无手机节」也在各地出现。</li><li>机械键盘市场从 2017 年的 7.05 亿美元长到 2025 年的 27 亿美元，预计 2026 至 2035 年每年还要增近 6%——键帽的「咔哒」本身成了卖点。</li><li>Harris Poll、4As 与 Infillion 的调查里，54% 的人说「老是听到 AI」已经开始让人烦；NBC 调查的近半数 Z 世代说想活在过去，一位受访者的说法是「那时的科技一次只做一件事」。</li><li>解释之一来自心理学家 James J. Gibson 的「affordance」：楼梯邀请你去爬，厚重的按键邀请你去按，而玻璃触屏并不邀请。</li></ul><h2>为什么值得看</h2><p>文章里有一句话我很喜欢：「悖论式的安慰来自反抗。」买一台胶片机当然拦不住 AI，但手感和声音会给人一个确认——刚才那一下，是我按下去的。这两年「复古」从一种审美变成了一种立场，大概就是因为这个。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>科技文化</category>
-<category>消费</category>
-<category>怀旧</category>
-</item>
-<item>
-<title>内核里一个跳过检查的缓存，让普通用户抢走任意 TCP 端口</title>
-<link>https://baeprial.github.io/post.html?p=w-2612-linux-port-hijack</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-linux-port-hijack</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>研究者公开了 Linux 内核里一个从 4.</description>
-<content:encoded><![CDATA[<p class="article-lead">这类漏洞最难受的地方不是严重性，而是它安静：服务没挂、端口没报错，连接却换了主人。</p><h2>这篇在做什么</h2><p>研究者公开了 Linux 内核里一个从 4.11（2017）起就存在的端口劫持漏洞：利用 SO_REUSEPORT 快路径上缓存的那个 socket，攻击者先绑一个「不会冲突」的 IPv6-only socket 骗过检查，再绑 dual-stack socket 抢走 0.0.0.0 上的端口。不需要 root，受害者进程也不会中断，配合 SO_BINDTODEVICE 和 SO_INCOMING_CPU 还能比受害者更精准地接走新连接。</p><h2>关键结论</h2><ul><li>CVE-2026-143532，CVSS 7.8；漏洞随 4.11（2017 年）引入，7.4-rc4（2026-11-22）修复，稳定版修在 6.1.194、6.6.164、6.12.121、6.18.67、7.3.8。</li><li>成因是 SO_REUSEPORT 快路径把一个 socket 缓存下来之后不再走完整的端口冲突检查，连 SO_BINDTODEVICE 与 IPV6_V6ONLY 这类约束也一并忽略。</li><li>攻击分两步：先绑一个不可能冲突的 IPv6-only socket 占住缓存位，再绑 dual-stack socket 免检拿下 0.0.0.0 的端口，然后用 SO_BINDTODEVICE、SO_INCOMING_CPU 让内核认定它比受害者更匹配新连接，把新流量整个接走。</li><li>全程不需要特权，受害者进程照常运行、日志里也没有异常；目前没有通用缓解手段，只能升级内核，PoC 的 Python 脚本已经公开。</li></ul><h2>为什么值得看</h2><p>这类漏洞最难受的地方不是严重性，而是它安静：服务没挂、端口没报错，连接却换了主人。快路径为了性能抄近路跳过的检查，往往就是最容易漏掉的那一步；这次跳过的恰好是一个用七年的老代码。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>Linux</category>
-<category>内核</category>
-<category>安全漏洞</category>
-</item>
-<item>
-<title>拉蒙特·扬：把嗡鸣当成音乐的人走了</title>
-<link>https://baeprial.github.io/post.html?p=w-2612-lamonte-young</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-lamonte-young</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>极简主义音乐的开创者拉蒙特·扬 12 月 4 日在纽约家中去世，91 岁。</description>
-<content:encoded><![CDATA[<p class="article-lead">他生前说过一句很像笑话的话：「我死后，人们会说，他是音乐诞生以来最重要的作曲家。</p><h2>这篇在做什么</h2><p>极简主义音乐的开创者拉蒙特·扬 12 月 4 日在纽约家中去世，91 岁。Artforum 的讣闻从他 1958 年的《Trio for Strings》写到 Church Street 的 Dream House，也写到了那句他给自己准备的墓志铭式的预言。</p><h2>关键结论</h2><ul><li>他 1935 年 10 月 14 日生于爱达荷州 Bern 的一间小木屋，12 月 4 日在纽约家中去世，消息由他的学生、合作者 Jung Hee Choi 公布。</li><li>1958 年的《Trio for Strings》被很多人视为极简主义的起点；此后他用「dream chord」模仿变压器 60Hz 的嗡鸣，把持续音本身当成作曲材料。</li><li>1960 年的《Compositions 1960》里有一条是「在舞台上画一条直线，然后跟着它走」，还有一条是「把干草喂给钢琴」；1962 年他与 Marian Zazeela、Angus MacLise、Billy Name 组成 Theater of Eternal Music，John Cale 在其中拉中提琴，后来去了 Velvet Underground。</li><li>1964 年起的《The Well-Tuned Piano》在 1987 年发行了五小时版本；他与 Zazeela 在 Church Street 的 Dream House 持续数十年，也在全球四十多个地方展出过，背后有 Dia 艺术基金会的支持。Brian Eno、Lou Reed、Sonic Youth、Sunn O))) 都在他的影响名单上。</li></ul><h2>为什么值得看</h2><p>他生前说过一句很像笑话的话：「我死后，人们会说，他是音乐诞生以来最重要的作曲家。」现在这句话开始兑现了，而兑现的方式很安静——大概就是一段没有人演奏、却一直在响的嗡鸣。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>极简主义</category>
-<category>音乐</category>
-<category>讣闻</category>
-</item>
-<item>
-<title>资本主义不是欧洲的独角戏</title>
-<link>https://baeprial.github.io/post.html?p=w-2612-capitalism-asia</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2612-capitalism-asia</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。</description>
-<content:encoded><![CDATA[<p class="article-lead">这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。</p><h2>这篇在做什么</h2><p>历史学家 Sven Beckert 在 Aeon 上写了一篇长文，反对把资本主义讲成欧洲的发明。他从亚丁、杭州、苏拉特的商人资本讲起，用信用工具、船队、城市的规模说明这套东西是多地长期共造的；再用产出份额与专利数据说明，所谓「欧洲奇迹」在统计上早已退潮。</p><h2>关键结论</h2><ul><li>主流叙事把资本主义写成欧洲发明——Weber、Brenner、Ferguson、Landes、Mokyr，连 Marx 都留了一个「亚细亚生产方式」的位置；Beckert 说这更像是十九世纪欧洲人写给自己看的历史。</li><li>反例是具体的：亚丁在 10 至 15 世纪连接三大洲的商路，13 世纪的杭州已有百万人口，飞钱、飞钞、hawāla、suftaja 这些信用工具早就在运转；1663 年的苏拉特有十万人口，商人 Mulla Abd al-Ghafur 名下就有二十艘船。</li><li>数据方面，2024 年全球 72% 的产出发生在欧洲与美国之外；中国、印度、印尼、韩国合计约占世界产出的三分之一、制造业增加值的 36%（欧美合计 34%，英国 1.81%）；全球七成专利在亚洲，G7 按购买力平价只剩 29%，1980 年代还是一倍于此。</li><li>欧洲及其衍生国的 GDP 份额从 1950 年的 70% 一路降到 1975 年 63%、2000 年 51%、2023 年 39%；而 1800 年亚洲仍占约六成。Beckert 认为转折点是殖民摧毁了本地资本与国家权力的联结，而 1947 年印度独立那一批去殖民化，是二十世纪资本主义最重要的事件。</li></ul><h2>为什么值得看</h2><p>这篇文章的说服力不在数据，而在它把「资本主义」从一个地名改成了一个网络名：谁都可以是节点，只要你握着商路、信用和船。读完之后再看「西方发明了现代经济」这套说法，会觉得它像一份没有附录的简历。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>经济史</category>
-<category>资本主义</category>
-<category>亚洲</category>
-</item>
-<item>
-<title>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-11222</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-11222</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</description>
-<content:encoded><![CDATA[<p class="article-lead">For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on stree…</p><h2>这篇在做什么</h2><p>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.11222" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.11222" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/naver-ai/seoul-drive-model" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://seoul-drive-model.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun<br>发布于 2026-12-07 · 推荐于 2026-12-08 · 90 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>world-models</category>
-<category>video-generation</category>
-<category>street-view-images</category>
-</item>
-<item>
-<title>ManyUp: Multi-View Any Feature Upsampling</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-10935</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-10935</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>ManyUp: Multi-View Any Feature Upsampling</description>
-<content:encoded><![CDATA[<p class="article-lead">Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling parad…</p><h2>这篇在做什么</h2><p>Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.10935" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.10935" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/cvlab-kaist/ManyUp" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://cvlab-kaist.github.io/ManyUp/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung, Honggyu An, Minseop Kwak, Jisang Han, Yeji Choi, Minkyeong Jeon, Seungryong Kim<br>发布于 2026-12-04 · 推荐于 2026-12-08 · 36 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-05701</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-05701</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots</description>
-<content:encoded><![CDATA[<p class="article-lead">We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems…</p><h2>这篇在做什么</h2><p>We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.05701" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.05701" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Roban-AI/levels-of-embodied-intelligence" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://roban-ai.github.io/blog/levels-of-embodied-intelligence/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song, Ieng Hou U, Peiyan Li, Yifan Xie, Jinkun Liu, Wen-Tse Chen, Huixuan Cheng<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 80 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>levels-of-embodied-intelligence</category>
-<category>embodied-systems</category>
-<category>learning-autonomy</category>
-</item>
-<item>
-<title>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-05429</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-05429</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</description>
-<content:encoded><![CDATA[<p class="article-lead">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming.</p><h2>这篇在做什么</h2><p>We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.05429" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.05429" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu<br>发布于 2026-12-03 · 推荐于 2026-12-08 · 142 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>mixture-of-experts-backbone</category>
-<category>streaming-video-model</category>
-<category>character-interaction</category>
-</item>
-<item>
-<title>天问二号在小行星上取到样：一次「碰一下就走」的成功</title>
-<link>https://baeprial.github.io/post.html?p=c-2612-tianwen2</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-tianwen2</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>12 月 5 日，国家航天局宣布天问二号完成首次小行星采样，中国成为第三个从小行星取回样本的国家。</description>
-<content:encoded><![CDATA[<p class="article-lead">小行星采样真正难的不是「飞过去」，而是「几乎不落地就把土装回来」：目标小、自转快、表面还可能是整块石头。</p><h2>这篇在做什么</h2><p>12 月 5 日，国家航天局宣布天问二号完成首次小行星采样，中国成为第三个从小行星取回样本的国家。目标是一颗只有 18 米、28 分钟转一圈的小行星，探测器在它旁边悬停数月才选定落点，用「触碰即离」的方式把样品带走。</p><h2>关键结论</h2><ul><li>12 月 5 日国家航天局宣布天问二号首次小行星采样成功，中国成为继日本（2005、2019 年）与美国（2020 年）之后第三个从小行星取回样本的国家。</li><li>探测器 2025 年 5 月发射，累计飞行约 10 亿公里，2026 年 7 月追上编号 469219 的 Kamoʻoalewa（中文名「振荡天星」）：直径约 18 米，28 分钟自转一圈，夏威夷语的意思是「摇摆的天体」。</li><li>它在目标附近悬停数月挑选落点，最终用「触碰即离」的方式完成采样——这是中国第一次做成这种动作，而这颗小行星更像一整块岩石而不是松散的碎石堆，采样难度比预想更高。</li><li>按计划 2027 年 4 月离开，同年把样本舱送回地球，之后继续飞往一颗彗星，并在那里至少再采一次样。</li></ul><h2>为什么值得看</h2><p>小行星采样真正难的不是「飞过去」，而是「几乎不落地就把土装回来」：目标小、自转快、表面还可能是整块石头。日本的隼鸟、美国的 OSIRIS-REx 各踩过一次坑，这次轮到第三家，接下来就看 2027 年那个样本舱能不能安稳落地。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>航天</category>
-<category>小行星</category>
-<category>天问二号</category>
-</item>
-<item>
-<title>论文写完只是开始：一份投稿前的自查清单</title>
-<link>https://baeprial.github.io/post.html?p=c-2612-paper-submission</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2612-paper-submission</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>少数派这篇长文从自己被导师打回来的论文写起，把投稿前的准备拆成四步：建好文件夹、让 AI 扮审稿人预审、统一术语与排版、给导师写一封能回答问题的信。</description>
-<content:encoded><![CDATA[<p class="article-lead">这篇最有用的不是那四步，而是它承认了一件事：投稿前的自查，本质上就是把自己换到审稿人的位置上再读一遍。</p><h2>这篇在做什么</h2><p>少数派这篇长文从自己被导师打回来的论文写起，把投稿前的准备拆成四步：建好文件夹、让 AI 扮审稿人预审、统一术语与排版、给导师写一封能回答问题的信。作者还把参考文献跳号、条目未被引用、堆砌引用这些「审稿人一眼就能看见」的问题逐条列了出来。</p><h2>关键结论</h2><ul><li>第一步是给论文建一个别人也能看懂的结构：01_正文与修订稿、02_图表、03_参考文献、04_投稿材料、05_Meta，而不是「最终版_final_v3_真的最终」那一套。</li><li>让 ChatGPT 扮演「Reviewer 2」做预审，提示词要限定四个维度：证据是否越界、评述有没有深度、数据与过程是否透明、概念是否严谨，并要求不许客套、按严重程度分级、每条都指出具体句子。</li><li>术语和排版是返修里最容易被抓的部分：学名首次出现要写全称并斜体、中英文标点用查找替换统一、数值与单位之间留空格，最后导出 PDF 用双页视图检查版式。</li><li>跟导师沟通要带文件名（姓名加日期）、说明目标期刊、附一到两个具体问题，最好带 A/B 两套方案；回传修订稿时保留修订痕迹，另附一份修改汇总。</li></ul><h2>为什么值得看</h2><p>这篇最有用的不是那四步，而是它承认了一件事：投稿前的自查，本质上就是把自己换到审稿人的位置上再读一遍。能让 AI 扮审稿人，也是因为「挑毛病」这件事本来就有章可循。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://sspai.com/post/120065" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>科研</category>
-<category>写作</category>
-<category>投稿</category>
 </item>
 </channel>
 </rss>
