@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "range": [
       "2026-12-15",
-      "2026-12-15"
+      "2026-12-16"
     ],
     "stories": [
       {
@@ -1348,6 +1348,64 @@ window.GOBI_ZHOUBAO = [
           "外网热点",
           "太空",
           "能源"
+        ]
+      },
+      {
+        "slug": "paper-2612-21487",
+        "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+        "dek": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines.",
+        "excerpt": "这篇在做什么 Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation fo",
+        "date": "2026-12-16",
+        "section": "综合",
+        "arxiv": "2612.21487",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-22396",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "dek": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal conseque…",
+        "excerpt": "这篇在做什么 Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complem",
+        "date": "2026-12-16",
+        "section": "综合",
+        "arxiv": "2612.22396",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-22573",
+        "title": "360°-JEPA: Latent Prediction Is All You Need",
+        "dek": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone?",
+        "excerpt": "这篇在做什么 Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physic",
+        "date": "2026-12-16",
+        "section": "综合",
+        "arxiv": "2612.22573",
+        "tags": [
+          "ai生成",
+          "论文",
+          "visual-encoders",
+          "latent-prediction",
+          "360-panoramic-geometry"
+        ]
+      },
+      {
+        "slug": "paper-2612-22951",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "dek": "We aim for a world that is not authored in advance but grows wherever the user goes.",
+        "excerpt": "这篇在做什么 We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Vide",
+        "date": "2026-12-16",
+        "section": "综合",
+        "arxiv": "2612.22951",
+        "tags": [
+          "ai生成",
+          "论文",
+          "agentic-world-model",
+          "coding-agents",
+          "streaming-video-model"
         ]
       }
     ]

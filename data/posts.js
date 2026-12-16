@@ -1,5 +1,79 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-22951",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "date": "2026-12-16",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.22951",
+    "tags": [
+      "ai生成",
+      "论文",
+      "agentic-world-model",
+      "coding-agents",
+      "streaming-video-model"
+    ],
+    "summary": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "body": "<p class=\"article-lead\">We aim for a world that is not authored in advance but grows wherever the user goes.</p><h2>这篇在做什么</h2><p>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.22951\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.22951\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/TencentARC/JiT-World\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://volcverse.github.io/JiT-World/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 52 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-22573",
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "date": "2026-12-16",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.22573",
+    "tags": [
+      "ai生成",
+      "论文",
+      "visual-encoders",
+      "latent-prediction",
+      "360-panoramic-geometry"
+    ],
+    "summary": "360°-JEPA: Latent Prediction Is All You Need",
+    "body": "<p class=\"article-lead\">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone?</p><h2>这篇在做什么</h2><p>Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.22573\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.22573\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：Yao Zhang, Shijie Lian, Bin Yu, Haishan Liu, Changti Wu, Hang Phung, Zheng Hu, Kai Hu, Yichao Du, Zhirui Zhang, Zhaoyang Zeng, Yu Wu<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 128 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-22396",
+    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "date": "2026-12-16",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.22396",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interacti…",
+    "body": "<p class=\"article-lead\">Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal conseque…</p><h2>这篇在做什么</h2><p>Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.22396\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.22396\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/HiDream-ai/API-World\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 55 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-21487",
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "date": "2026-12-16",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.21487",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "body": "<p class=\"article-lead\">Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines.</p><h2>这篇在做什么</h2><p>Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.21487\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.21487\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/facebookresearch/flex\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://zwcolin.github.io/flex/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye, Shixing Yu, Yichuan Wang, Qiuyang Mang, Tianyi Jin, Junwei Yu, Jiaxin Ge, Qi Qi, Vishrav Chaudhary<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 52 ↑</p>"
+  },
+  {
     "slug": "w-2026-12-15-space-data-centers-energy",
     "title": "把数据中心送上太空，先算清这笔能源账",
     "date": "2026-12-15",
