@@ -1,5 +1,76 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-25958",
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "date": "2026-12-17",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.25958",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "body": "<p class=\"article-lead\">We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second v…</p><h2>这篇在做什么</h2><p>We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.25958\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.25958\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/DAGroup-PKU/PixVerse-Omni\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, Henry Huang, Yuchen Jia, Zeyu Jiang<br>发布于 2026-12-16 · 推荐于 2026-12-17 · 46 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-24800",
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "date": "2026-12-17",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.24800",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "body": "<p class=\"article-lead\">Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surface…</p><h2>这篇在做什么</h2><p>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.24800\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.24800\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/InternLM/Sage-Evolve\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://sage-evolve.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong, Xintian Shen, Hanyu Sun, Yanan Sun, Yinhao Tang, Yue Wu, Yicheng Xu, Lin Yang, Zhuo Zhang<br>发布于 2026-12-15 · 推荐于 2026-12-17 · 37 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-21936",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "date": "2026-12-17",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.21936",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "body": "<p class=\"article-lead\">As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before r…</p><h2>这篇在做什么</h2><p>As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.21936\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.21936\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://safeai-lab-x.github.io/embodied-safeworld\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu, You Wu, Yuanbo Zhao, Chenxi Li, Litian Zhang, Yiming Hei, Lin Shi, Zhiwei Yu<br>发布于 2026-12-14 · 推荐于 2026-12-17 · 36 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-11568",
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "date": "2026-12-17",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.11568",
+    "tags": [
+      "ai生成",
+      "论文",
+      "user-attention-prediction",
+      "large-language-models",
+      "llms"
+    ],
+    "summary": "What Matters Right Now?",
+    "body": "<p class=\"article-lead\">AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users t…</p><h2>这篇在做什么</h2><p>AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.11568\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.11568\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Linxi000/attention-misalignment\" target=\"_blank\" rel=\"noopener\">GitHub</a></li></ul><p class=\"paper-source\">作者：Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng<br>发布于 2026-12-07 · 推荐于 2026-12-17 · 84 ↑</p>"
+  },
+  {
     "slug": "paper-2612-22951",
     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
     "date": "2026-12-16",

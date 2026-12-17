@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "range": [
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-17"
     ],
     "stories": [
       {
@@ -1406,6 +1406,61 @@ window.GOBI_ZHOUBAO = [
           "agentic-world-model",
           "coding-agents",
           "streaming-video-model"
+        ]
+      },
+      {
+        "slug": "paper-2612-11568",
+        "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+        "dek": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users t…",
+        "excerpt": "这篇在做什么 AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative",
+        "date": "2026-12-17",
+        "section": "综合",
+        "arxiv": "2612.11568",
+        "tags": [
+          "ai生成",
+          "论文",
+          "user-attention-prediction",
+          "large-language-models",
+          "llms"
+        ]
+      },
+      {
+        "slug": "paper-2612-21936",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "dek": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before r…",
+        "excerpt": "这篇在做什么 As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses o",
+        "date": "2026-12-17",
+        "section": "综合",
+        "arxiv": "2612.21936",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-24800",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "dek": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surface…",
+        "excerpt": "这篇在做什么 Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming",
+        "date": "2026-12-17",
+        "section": "综合",
+        "arxiv": "2612.24800",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-25958",
+        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+        "dek": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second v…",
+        "excerpt": "这篇在做什么 We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal refer",
+        "date": "2026-12-17",
+        "section": "综合",
+        "arxiv": "2612.25958",
+        "tags": [
+          "ai生成",
+          "论文"
         ]
       }
     ]
