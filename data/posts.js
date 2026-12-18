@@ -1,5 +1,73 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-29238",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "date": "2026-12-18",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.29238",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "body": "<p class=\"article-lead\">World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physi…</p><h2>这篇在做什么</h2><p>World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.29238\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.29238\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/OpenEnvision/WorldAtlas\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://openenvision.org/WorldAtlas\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin<br>发布于 2026-12-18 · 推荐于 2026-12-18 · 50 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-27404",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "date": "2026-12-18",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "body": "<p class=\"article-lead\">Are current embodied policies ready to collaborate with real humans?</p><h2>这篇在做什么</h2><p>Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.27404\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.27404\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/worv-ai/COOK-E\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://worv-ai.github.io/COOK-E/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim, MinSeo Kim, Jiwon Kang, Junhyeok Choi, Suhwan Choi, Jaeyoon Jung, Woojin Cheong, Jaeeun Lee<br>发布于 2026-12-17 · 推荐于 2026-12-18 · 44 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-26709",
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "date": "2026-12-18",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.26709",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "body": "<p class=\"article-lead\">In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a vid…</p><h2>这篇在做什么</h2><p>In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.26709\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.26709\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/NoizAI/AuraWorld\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://auraworld-project.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu<br>发布于 2026-12-16 · 推荐于 2026-12-18 · 37 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-23279",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "date": "2026-12-18",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.23279",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "body": "<p class=\"article-lead\">Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and…</p><h2>这篇在做什么</h2><p>Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.23279\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.23279\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/lab260ai/AASIST4\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://bitmanagerai-speech-lab.github.io/aasist4_release/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin, Ksenia Lysikova, Nikita Vasiliev, Ivan Viakhirev, Grach Mkrtchian<br>发布于 2026-12-14 · 推荐于 2026-12-18 · 150 ↑</p>"
+  },
+  {
     "slug": "paper-2612-25958",
     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
     "date": "2026-12-17",
@@ -1724,6 +1792,17 @@ window.GOBI_POSTS = [
     "body": "<p>我看见一片荒芜的灰色戈壁，吹的变形了的岩石四处乱堆，沙子层层叠叠。风尚未卷动沙尘，在我想着我不用担心被威胁的时候，猛然想起我在这个地方没有生命，这一整个一望无际的沙漠就是我的所有灵魂。<br />\n连一丝丝生命也没有，看不到任何动物存在的痕迹，也没有任何的植物，植物不会在这里生根发芽，动物也不会在这里繁衍生存，孤零零空落落，像一片没有经过的土地。<br />\n或许这里需要一些滋养，尽管太阳在一整天都照耀着这个地方，天上也从来没有一片云朵停留，大地也是空的，天也是空的。<br />\n这里没有什么不是空的，如果把地扒开，把天撕烂，可能甚至还会发现这背后什么的没有，一切都不存在，都没有意义。</p>\n"
   },
   {
+    "slug": "2",
+    "title": "【恶搞】哈利波特与不重要的配角 2",
+    "date": "2026-12-01",
+    "series": "同人",
+    "tags": [
+      "哈利波特与不重要的配角"
+    ],
+    "summary": "恶搞文",
+    "body": "<p class=\"article-lead\">恶搞文</p>\n<p>哈利波特已不胜其扰，想不到自己在魔法界竟如此有名，从破釜酒吧到对角巷，从火车到霍格沃茨，到处有人喊他的大名，且一定要加上各种花里胡哨的形容词。<br>\n“那是哈利波特吗！”<br>\n“救世主！”<br>\n“他的绿眼睛好好看！”<br>\n哈利恼火地争辩：“我一直是蓝灰色的眼睛，除非我色盲了！”<br>\n“说什么呢？”他同一张格兰芬多长桌上的一个女生，嘻嘻地笑着，让哈利更恼火了，“你这明显是绿色眼睛啊，祖母绿，湿漉漉的，像小鹿一样……”紧接着，其他的女孩男孩也开始附和，嘴里不断吐出“他长得好像汤姆·霍兰德啊”“他的睫毛好长，感觉可以把我扇感冒……”<br>\n哈利不再想跟这些疯子讲话了。<br>\n所幸，他还是遇到了两个正常的朋友，一个是纯血叛徒家庭的男·不重要·红发，他膘肥体壮，看上去家里把他喂的很好。另一个是有色皮肤，麻瓜出身的女·不重要·黑发，看起来有点唯唯诺诺。他们两个让哈利感觉人间有真情，人间有真爱——至少不会嘴里随时吐出“前途无量大男主”这种词。<br>\n这段时间，哈利已基本琢磨清楚自己父母的来历，和他们是怎么死的。老实说，这滋味真不好受，明明这里的人都知道他父母怎么死的，可却都说不重要，而且那个杀了他父母的仇人，他还杀了更多，他们居然也觉得不重要。哈利感觉自己好像从一个奇怪的极端，来到了另一个奇怪的极端。那种被忽视的孤独感，永远挥之不去。<br>\n【难道我真的很不堪吗？在麻瓜世界，他们都把我看作异类、坏小孩、邪恶的，在魔法世界，我又被当作是神圣的，伟大的——真实的我如此不堪入目？也许他们只想要一个可以崇拜的哈利波特，而不是真正的我。如果他们真的在乎我，那为什么我认为重要的人们，他们都认为不重要呢？】<br>\n哈利不安地睡去了。</p>\n<p>第二天，哈利走出寝室，闲言碎语又在他身边弥漫。所有人都想一睹他真容，看到他的人就向其他人传播他的“美貌”，他今早上仔细从镜子面前看了看自己，完全没琢磨出来自己哪里长得像他们说的那样好看。他挤开簇拥的人群，集中精力找去教室的路，发誓早晚有一天想出办法来躲开他们。<br>\n至少他发现，魔法本身还是很有意思的，其他人的水平似乎跟他差不多。可哈利觉得自己不得不比其他人学的更卖力些，教授和同学们对他总抱有过多不切实际的期待。<br>\n星期五，哈利和他的一位朋友在餐厅吃早饭时，哈利问道：“今天我们都有哪些课？”<br>\n“跟不重要的学院的学生们一起上两节魔药课。”霍格沃茨只有两个学院，格兰芬多和不重要的学院。<br>\n哈利到现在都没记住所有教授，包括魔药学的教授，他一直都患有脸盲症，分不清别人的脸。到了魔药课上，他仔细观察，终于发现魔药学教授不一样的地方——他是个黑人，他此前一直以为这应当是个白人呢！<br>\n魔药学教授似乎在所有不重要的人里，是最不重要的那个。哈利左看看，右看看，发现大家都在走神发愣，因为教授讲的话，物理意义上从他们左耳朵进右耳朵出了，不过，哈利仍然听到一句，只见教授语气温和，表情若有笑意，说了一句“也许这位名人，还不习惯在聚光灯下。”说的太让哈利感动了，他理解了他！<br>\n“他恨你！”<br>\n下了课，所有人都对哈利说，他们形容魔药学教授多么阴险狡诈，上课时如何言语欺凌他，可哈利完全没感觉到。<br>\n甚至还有个更莫名其妙的：“哈利，我相信你不是因为种族歧视才讨厌他的，这里没有人种族歧视！”到底是什么鬼？？？他压根没这么想，可同学们已经替他都想完了。<br>\n是的，现在，他见到的每个人，都会对他的言行进行无底线地解读——全是往死里夸的，某些他认为算不上的，别人也都认为是赞美，哈利自己的话传达不出去，他们只会按照自己喜欢的方式去理解他。霍格沃茨有一条除了哈利波特人人都在遵守的潜规则——必须赞美哈利波特。<br>\n哈利从中感觉出不对劲。<br>\n“啊——！”他突然听见谁在尖叫，立刻神经紧张起来，这声音他有些熟悉，是……是……他想起来了，是 H̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗e̴̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗r̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗m̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗i̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗ơ̵̡̢̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗n̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗e̴̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗  ！</p>\n<p>谁？<br>\n哈利又忘了是谁了，然后他穿过走廊，经过一处许多人围在一块的地方，哈利担心自己又被他们围起来，赶紧找地方躲起来。那被众人围殴，踩踏的，是他的某位朋友，不过她并不重要。</p>\n\n<aside class=\"author-note\"><p><strong>作者的话</strong></p><p>作者是谁不重要</p></aside>"
+  },
+  {
     "slug": "06",
     "title": "一言 06",
     "date": "2026-12-01",
@@ -1776,17 +1855,6 @@ window.GOBI_POSTS = [
     "tags": [],
     "summary": "",
     "body": "<p>总是习惯把我很多以前的东西给删了<br />\n当时觉得没什么<br />\n触景生情的时候，只有脑子在叹息。</p>\n"
-  },
-  {
-    "slug": "2",
-    "title": "【恶搞】哈利波特与不重要的配角 2",
-    "date": "2026-12-01",
-    "series": "同人",
-    "tags": [
-      "哈利波特与不重要的配角"
-    ],
-    "summary": "恶搞文",
-    "body": "<p class=\"article-lead\">恶搞文</p>\n<p>哈利波特已不胜其扰，想不到自己在魔法界竟如此有名，从破釜酒吧到对角巷，从火车到霍格沃茨，到处有人喊他的大名，且一定要加上各种花里胡哨的形容词。<br>\n“那是哈利波特吗！”<br>\n“救世主！”<br>\n“他的绿眼睛好好看！”<br>\n哈利恼火地争辩：“我一直是蓝灰色的眼睛，除非我色盲了！”<br>\n“说什么呢？”他同一张格兰芬多长桌上的一个女生，嘻嘻地笑着，让哈利更恼火了，“你这明显是绿色眼睛啊，祖母绿，湿漉漉的，像小鹿一样……”紧接着，其他的女孩男孩也开始附和，嘴里不断吐出“他长得好像汤姆·霍兰德啊”“他的睫毛好长，感觉可以把我扇感冒……”<br>\n哈利不再想跟这些疯子讲话了。<br>\n所幸，他还是遇到了两个正常的朋友，一个是纯血叛徒家庭的男·不重要·红发，他膘肥体壮，看上去家里把他喂的很好。另一个是有色皮肤，麻瓜出身的女·不重要·黑发，看起来有点唯唯诺诺。他们两个让哈利感觉人间有真情，人间有真爱——至少不会嘴里随时吐出“前途无量大男主”这种词。<br>\n这段时间，哈利已基本琢磨清楚自己父母的来历，和他们是怎么死的。老实说，这滋味真不好受，明明这里的人都知道他父母怎么死的，可却都说不重要，而且那个杀了他父母的仇人，他还杀了更多，他们居然也觉得不重要。哈利感觉自己好像从一个奇怪的极端，来到了另一个奇怪的极端。那种被忽视的孤独感，永远挥之不去。<br>\n【难道我真的很不堪吗？在麻瓜世界，他们都把我看作异类、坏小孩、邪恶的，在魔法世界，我又被当作是神圣的，伟大的——真实的我如此不堪入目？也许他们只想要一个可以崇拜的哈利波特，而不是真正的我。如果他们真的在乎我，那为什么我认为重要的人们，他们都认为不重要呢？】<br>\n哈利不安地睡去了。</p>\n<p>第二天，哈利走出寝室，闲言碎语又在他身边弥漫。所有人都想一睹他真容，看到他的人就向其他人传播他的“美貌”，他今早上仔细从镜子面前看了看自己，完全没琢磨出来自己哪里长得像他们说的那样好看。他挤开簇拥的人群，集中精力找去教室的路，发誓早晚有一天想出办法来躲开他们。<br>\n至少他发现，魔法本身还是很有意思的，其他人的水平似乎跟他差不多。可哈利觉得自己不得不比其他人学的更卖力些，教授和同学们对他总抱有过多不切实际的期待。<br>\n星期五，哈利和他的一位朋友在餐厅吃早饭时，哈利问道：“今天我们都有哪些课？”<br>\n“跟不重要的学院的学生们一起上两节魔药课。”霍格沃茨只有两个学院，格兰芬多和不重要的学院。<br>\n哈利到现在都没记住所有教授，包括魔药学的教授，他一直都患有脸盲症，分不清别人的脸。到了魔药课上，他仔细观察，终于发现魔药学教授不一样的地方——他是个黑人，他此前一直以为这应当是个白人呢！<br>\n魔药学教授似乎在所有不重要的人里，是最不重要的那个。哈利左看看，右看看，发现大家都在走神发愣，因为教授讲的话，物理意义上从他们左耳朵进右耳朵出了，不过，哈利仍然听到一句，只见教授语气温和，表情若有笑意，说了一句“也许这位名人，还不习惯在聚光灯下。”说的太让哈利感动了，他理解了他！<br>\n“他恨你！”<br>\n下了课，所有人都对哈利说，他们形容魔药学教授多么阴险狡诈，上课时如何言语欺凌他，可哈利完全没感觉到。<br>\n甚至还有个更莫名其妙的：“哈利，我相信你不是因为种族歧视才讨厌他的，这里没有人种族歧视！”到底是什么鬼？？？他压根没这么想，可同学们已经替他都想完了。<br>\n是的，现在，他见到的每个人，都会对他的言行进行无底线地解读——全是往死里夸的，某些他认为算不上的，别人也都认为是赞美，哈利自己的话传达不出去，他们只会按照自己喜欢的方式去理解他。霍格沃茨有一条除了哈利波特人人都在遵守的潜规则——必须赞美哈利波特。<br>\n哈利从中感觉出不对劲。<br>\n“啊——！”他突然听见谁在尖叫，立刻神经紧张起来，这声音他有些熟悉，是……是……他想起来了，是 H̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗e̴̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗r̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗m̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗i̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗ơ̵̡̢̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗n̵̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗e̴̡̢̛̛̛̖̖̟͚̰̟̱͓̪̮̝̖̦̲̱̖̳̖̪̗̩̟̱̭̫̪̹͉̹̘̗͍̳̠̩̟̬̠̙̙̟̪̰̙̝͖͖̜̗͙̭̩͖̖̬͔̗̙̗̺̬̠̟̙̫̗  ！</p>\n<p>谁？<br>\n哈利又忘了是谁了，然后他穿过走廊，经过一处许多人围在一块的地方，哈利担心自己又被他们围起来，赶紧找地方躲起来。那被众人围殴，踩踏的，是他的某位朋友，不过她并不重要。</p>\n\n<aside class=\"author-note\"><p><strong>作者的话</strong></p><p>作者是谁不重要</p></aside>"
   },
   {
     "slug": "w-2611-us-china-ai",

@@ -2,31 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://baeprial.github.io/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/articles.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/series.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/about.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/archive.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/tags.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/zhoubao.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://baeprial.github.io/post.html?p=paper-2612-29238</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://baeprial.github.io/post.html?p=paper-2612-27404</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://baeprial.github.io/post.html?p=paper-2612-26709</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://baeprial.github.io/post.html?p=paper-2612-23279</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://baeprial.github.io/post.html?p=paper-2612-25958</loc>
@@ -421,6 +437,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://baeprial.github.io/post.html?p=2</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://baeprial.github.io/post.html?p=06</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -442,10 +462,6 @@
   </url>
   <url>
     <loc>https://baeprial.github.io/post.html?p=01</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://baeprial.github.io/post.html?p=2</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>

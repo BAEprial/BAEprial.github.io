@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "range": [
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-18"
     ],
     "stories": [
       {
@@ -1458,6 +1458,58 @@ window.GOBI_ZHOUBAO = [
         "date": "2026-12-17",
         "section": "综合",
         "arxiv": "2612.25958",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-23279",
+        "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+        "dek": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and…",
+        "excerpt": "这篇在做什么 Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalise",
+        "date": "2026-12-18",
+        "section": "综合",
+        "arxiv": "2612.23279",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-26709",
+        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "dek": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a vid…",
+        "excerpt": "这篇在做什么 In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible f",
+        "date": "2026-12-18",
+        "section": "综合",
+        "arxiv": "2612.26709",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-27404",
+        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "dek": "Are current embodied policies ready to collaborate with real humans?",
+        "excerpt": "这篇在做什么 Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typica",
+        "date": "2026-12-18",
+        "section": "综合",
+        "arxiv": "2612.27404",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-29238",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "dek": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physi…",
+        "excerpt": "这篇在做什么 World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-condit",
+        "date": "2026-12-18",
+        "section": "综合",
+        "arxiv": "2612.29238",
         "tags": [
           "ai生成",
           "论文"
