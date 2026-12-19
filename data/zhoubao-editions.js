@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "range": [
       "2026-12-15",
-      "2026-12-18"
+      "2026-12-19"
     ],
     "stories": [
       {
@@ -1510,6 +1510,58 @@ window.GOBI_ZHOUBAO = [
         "date": "2026-12-18",
         "section": "综合",
         "arxiv": "2612.29238",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-25628",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "dek": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpre…",
+        "excerpt": "这篇在做什么 AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy require",
+        "date": "2026-12-19",
+        "section": "综合",
+        "arxiv": "2612.25628",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-28817",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "dek": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments?",
+        "excerpt": "这篇在做什么 How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary ax",
+        "date": "2026-12-19",
+        "section": "综合",
+        "arxiv": "2612.28817",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-29005",
+        "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+        "dek": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal d…",
+        "excerpt": "这篇在做什么 In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classific",
+        "date": "2026-12-19",
+        "section": "综合",
+        "arxiv": "2612.29005",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-29408",
+        "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+        "dek": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demandin…",
+        "excerpt": "这篇在做什么 Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering",
+        "date": "2026-12-19",
+        "section": "综合",
+        "arxiv": "2612.29408",
         "tags": [
           "ai生成",
           "论文"
