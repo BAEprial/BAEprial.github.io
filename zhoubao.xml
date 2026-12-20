@@ -5,8 +5,61 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-29130</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-29130</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+<description>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</description>
+<content:encoded><![CDATA[<p class="article-lead">Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions vis…</p><h2>这篇在做什么</h2><p>Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch's own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator's weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method's applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it reduces multi-view inconsistency by 18-22% in real-video conversion, and generates stereo videos from text in less than half the time.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.29130" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.29130" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/IsraelBenDavid/StereoGraft" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.ibendavid.com/stereograft/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski<br>发布于 2026-12-18 · 推荐于 2026-12-20 · 23 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>training-free-method</category>
+<category>frozen-text-to-video-models</category>
+<category>stereo-video-generation</category>
+</item>
+<item>
+<title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-25928</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-25928</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+<description>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Sco…</description>
+<content:encoded><![CDATA[<p class="article-lead">In open-ended bioinformatics research, several analyses can support defensible conclusions.</p><h2>这篇在做什么</h2><p>In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Across 15 configurations (300 runs), the spread in mean scores is 34.61 points for eight agents on DeepSeek-V4.1-Flash-1017 (44.70-79.32) and 34.68 for eight models in Codar (57.09-91.76), using unrounded means. Of 160 runs in the model comparison, 120 score at least 70, but only 95 also meet the validation requirements for a strict pass. Across agents, reproducibility trails question framing by 46.9 percentage points on average, and figure legibility trails chart selection by 29.4 percentage points. Aggregate scores alone cannot establish whether an agent performed the required validation checks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.25928" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.25928" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/SpeedAI-Lab/Codar-Bio-Bench" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://speedai.com/research/codar-bio-bench" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang, Yuen Zeng, Wenhao Fang, Peilin Li, Junye Zhang, Tao Zhou, Chenyang Wang, Chenhui Zhu, Yilin Zhang, Tianyang Gao<br>发布于 2026-12-16 · 推荐于 2026-12-20 · 19 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-22854</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-22854</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+<description>Can Text-LLMs Directly Read and Write Audio?</description>
+<content:encoded><![CDATA[<p class="article-lead">Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound?</p><h2>这篇在做什么</h2><p>Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.22854" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.22854" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/MM-Speech/AudioGram" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://david-pigeon.github.io/audiogram_proj_page" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang, Tianxiang Li, Chun Wang, Shengpeng Ji, Zhuan Zhou, Ke Lei, Zhou Zhao<br>发布于 2026-12-14 · 推荐于 2026-12-20 · 20 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>large-language-models-llms</category>
+<category>spectrograms</category>
+<category>speech-synthesis</category>
+</item>
+<item>
+<title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-21677</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-21677</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+<description>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</description>
+<content:encoded><![CDATA[<p class="article-lead">Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to ext…</p><h2>这篇在做什么</h2><p>Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts. Existing methods mainly exploit the inherited visual-language understanding ability of VLMs for object- or semantic-level generalization, but often struggle with action-related generalization, such as variations in robot initial states and camera views. We attribute this limitation to the representation gap between VLM pretraining and VLA requirements: VLMs learn object- and semantic-centric representations, while VLA tasks require action-aware representations that capture discriminative action-related information. To bridge this gap, we propose ActAlign, a method for learning action-aware representations without additional annotations. First, ActAlign leverages action embeddings as dense supervision to explicitly align VLM representations with action-aware structures through a decoder-based reconstruction objective. Second, it shares the action decoder between the alignment module and the diffusion action head, combining representation alignment and action generation within a unified action-aware latent space for better generation. Extensive experiments on simulation and real-robot benchmarks show that ActAlign improves VLA performance and generalization.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.21677" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.21677" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Lydia-yang/ActAlign" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://lydia-yang.github.io/ActAlign/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yiyuan Yang, Guodong Long, Xiangpeng Yang, Dikai Liu, Qinghua Lu, Jing Jiang<br>发布于 2026-12-14 · 推荐于 2026-12-20 · 19 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>vision-language-models-vlms</category>
+<category>vision-language-action-models-vlas</category>
+<category>pretrained-vlms</category>
+</item>
 <item>
 <title>AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-29408</link>
@@ -320,55 +373,6 @@
 <category>中文热点</category>
 <category>神经科学</category>
 <category>认知</category>
-</item>
-<item>
-<title>一亿年前北美出现过家猫大小的鳄鱼</title>
-<link>https://baeprial.github.io/post.html?p=c-2026-12-15-cat-sized-crocodile</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-cat-sized-crocodile</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>研究人员在美国爱达荷州东南部发现了两类约一亿年前的鳄类化石，其中一种属于已经灭绝的 Gobiosuchidae，体格只有家猫大小，体长略超过一米。</description>
-<content:encoded><![CDATA[<p class="article-lead">不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。</p><h2>这篇在做什么</h2><p>一亿年前，北美的鳄类并不都像今天的鳄鱼那样守着沼泽。古生物学家在爱达荷州找到了一个只有家猫大小、腿却很长的小型陆生鳄类，以及一个体长可达七米的巨型亲戚。它们生活在同一片更广阔的生态图景里，也让人重新认识白垩纪鳄类的体型与生活方式有多多样。</p><h2>关键结论</h2><ul><li>研究人员在美国爱达荷州东南部的 Bonneville 县和 Caribou 县发现两件化石标本，埋藏于粉砂岩和砾岩地层中，年代约为一亿年前。相关描述让这一地区过去较少被了解的鳄形类动物群进入了视野。</li><li>其中一种属于已灭绝的 Gobiosuchidae 类群，体型只有家猫大小，体长略超过一米。它的四肢较长，骨骼特征显示其行动活跃，可能像猫一样在陆地追逐昆虫或小型脊椎动物，而不是趴在水底等待猎物靠近。</li><li>这种小个子鳄类的体型与今天的沼泽鳄、湿地鳄相去甚远，更接近一种敏捷的陆生捕食者。此前类似的 Gobiosuchidae 标本主要发现于中国、蒙古和西班牙，如今在北美也有发现，为追踪这个类群的分布与演化提供了新线索。</li><li>另一件标本属于 Paluxysuchidae 类群，体长约七米，略大于现存最大的鳄鱼。它与家猫大小的小型鳄类出现在同一项研究里，构成鲜明反差：白垩纪北美并不只有一种鳄鱼，而是同时容纳了小而灵巧的陆地型与体型庞大的巨型型。</li></ul><h2>为什么值得看</h2><p>不是所有鳄鱼都趴在水边等猎物；一亿年前的爱达荷，也有长腿的小个子在陆地上追着跑。这些零散骨头之所以有意思，是因为它们提醒我们，现代鳄鱼那套半水生伏击的生活方式只是这个支系的一个分支，并非从一开始就注定。把一个一米出头的捕食者和一个七米的庞然大物放在同一张地图上，看到的不只是“最大”或“最小”的纪录，而是古代生态系统如何在体型与食性上腾出许多不同的位置。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86165" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>古生物</category>
-<category>化石</category>
-</item>
-<item>
-<title>等了 785 天，国行 Apple 智能终于上线</title>
-<link>https://baeprial.github.io/post.html?p=c-2026-12-15-apple-intelligence-china</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-apple-intelligence-china</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>从 iPhone 16 发布时那句“为 Apple 智能预备好”算起，国行用户等了 785 天，Apple 智能才随 iOS 27.</description>
-<content:encoded><![CDATA[<p class="article-lead">迟到不代表没准备好，但用户等的从来不只是功能列表。</p><h2>这篇在做什么</h2><p>“为 Apple 智能预备好”这句发布于 2024 年 9 月的文案，终于不再只是预告。国行 Apple 智能随新系统上线，端侧模型接管了一批日常小功能，阿里千问负责需要更多推理的请求，百度则提供识图搜索。它填上的是苹果在中国市场缺失的一块体验拼图，不过此时用户对 AI 手机的期待已经不只是帮你改邮件。</p><h2>关键结论</h2><ul><li>从 2024 年 9 月 10 日 iPhone 16 发布时官网写下“为 Apple 智能预备好”，到 785 天后正式上线，等待横跨了苹果好几代产品。可用的设备包括 iPhone 15 Pro 与 15 Pro Max、iPhone 16 以后各款以及 16e、17e，iPad 需要 M1 及以上芯片（mini 为 A17 Pro 及以上），Apple Silicon Mac 也在支持范围内。</li><li>首批功能多是本地模型擅长的任务：改写和润色文字的写作工具、圈掉路人或杂物的照片消除、实时翻译与视觉智能、用自然语言搜索照片、根据描述生成表情，以及把一长串通知压缩成摘要。作者实测开启后 Apple 智能的资源占用约为 5.92 GB，并提到最大可能需要下载约 7 GB；这部分模型取代不了云端的复杂推理。</li><li>遇到复杂的生成或推理请求时，用户可以手动启用阿里千问。按作者的说法，每次调用都要单独同意，数据不会用于训练、广告或跟踪；百度则主要负责识图搜索。这种把不同能力交给不同合作方的安排，是苹果在中国提供生成式 AI 的合规路径，也意味着用户面对的并不是一个始终由同一云端模型驱动的助手。</li><li>少数派的上手结论是“可用，但还不够惊喜”：Siri 的语言理解有进步，实时翻译能应付多数日常对话却仍显生硬；照片消除在简单背景上很干净，碰到复杂纹理就容易露馅；照片搜索也未必能准确理解所有自然语言描述。通知摘要被认为是实用的一项，但把整台手机上的许多小修小补放在同行大谈 Agent 的节点上，迟来的观感很难完全消除。</li></ul><h2>为什么值得看</h2><p>迟到不代表没准备好，但用户等的从来不只是功能列表。苹果这次选择端侧处理日常任务、云端按需调用合作模型，路径很务实，也把“何时把数据交给谁”摆到了每次授权里；真正需要观察的是权限设计会不会变成频繁打扰。另一个悬念是生态：当其他厂商让助手跨应用执行任务时，Siri 能否仅凭更好的文字和照片工具追上，而不让 785 天变成下一次等待的起点。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://sspai.com/post/118404" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>苹果</category>
-<category>AI</category>
-<category>iOS</category>
-</item>
-<item>
-<title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-18627</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-18627</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>Lento 1.</description>
-<content:encoded><![CDATA[<p class="article-lead">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor…</p><h2>这篇在做什么</h2><p>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.18627" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.18627" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://lento-1.github.io" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu<br>发布于 2026-12-11 · 推荐于 2026-12-14 · 45 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-17541</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-17541</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</description>
-<content:encoded><![CDATA[<p class="article-lead">A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner…</p><h2>这篇在做什么</h2><p>A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.17541" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.17541" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/worv-ai/collaparte" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://worv-ai.github.io/collaparte/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee<br>发布于 2026-12-10 · 推荐于 2026-12-14 · 36 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
 </item>
 </channel>
 </rss>

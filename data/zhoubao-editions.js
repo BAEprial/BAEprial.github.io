@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "range": [
       "2026-12-15",
-      "2026-12-19"
+      "2026-12-20"
     ],
     "stories": [
       {
@@ -1565,6 +1565,67 @@ window.GOBI_ZHOUBAO = [
         "tags": [
           "ai生成",
           "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-21677",
+        "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+        "dek": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to ext…",
+        "excerpt": "这篇在做什么 Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, ",
+        "date": "2026-12-20",
+        "section": "综合",
+        "arxiv": "2612.21677",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-models-vlms",
+          "vision-language-action-models-vlas",
+          "pretrained-vlms"
+        ]
+      },
+      {
+        "slug": "paper-2612-22854",
+        "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "dek": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound?",
+        "excerpt": "这篇在做什么 Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified",
+        "date": "2026-12-20",
+        "section": "综合",
+        "arxiv": "2612.22854",
+        "tags": [
+          "ai生成",
+          "论文",
+          "large-language-models-llms",
+          "spectrograms",
+          "speech-synthesis"
+        ]
+      },
+      {
+        "slug": "paper-2612-25928",
+        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "dek": "In open-ended bioinformatics research, several analyses can support defensible conclusions.",
+        "excerpt": "这篇在做什么 In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We intr",
+        "date": "2026-12-20",
+        "section": "综合",
+        "arxiv": "2612.25928",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-29130",
+        "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+        "dek": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions vis…",
+        "excerpt": "这篇在做什么 Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into ",
+        "date": "2026-12-20",
+        "section": "综合",
+        "arxiv": "2612.29130",
+        "tags": [
+          "ai生成",
+          "论文",
+          "training-free-method",
+          "frozen-text-to-video-models",
+          "stereo-video-generation"
         ]
       }
     ]
