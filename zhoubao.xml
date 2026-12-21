@@ -5,8 +5,61 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Delta3R: Delta Memory for Streaming 3D Reconstruction</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-31363</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-31363</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<description>Delta3R: Delta Memory for Streaming 3D Reconstruction</description>
+<content:encoded><![CDATA[<p class="article-lead">Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.</p><h2>这篇在做什么</h2><p>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.31363" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.31363" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Wang-pengfei/WorldMirror-3" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://dekuliutesla.github.io/delta3r.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang<br>发布于 2026-12-18 · 推荐于 2026-12-21 · 44 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>delta3r</category>
+<category>frame-wise-delta-attention</category>
+<category>fda</category>
+</item>
+<item>
+<title>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-28863</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-28863</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<description>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptatio…</description>
+<content:encoded><![CDATA[<p class="article-lead">Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissiv…</p><h2>这篇在做什么</h2><p>Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.28863" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.28863" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/TraceLite-AI/TwinEnv-Bench" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://tracelite.ai/twinenv-bench" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, Siyuan Liu, Peng Fu, Zheng Lin, Weiping Wang, Ruqian Shi, Sicheng Zhou, Zhiyong Cao<br>发布于 2026-12-17 · 推荐于 2026-12-21 · 30 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+</item>
+<item>
+<title>Demystifying Thinking With Images</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-12272</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-12272</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<description>Demystifying Thinking With Images</description>
+<content:encoded><![CDATA[<p class="article-lead">Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in s…</p><h2>这篇在做什么</h2><p>Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.12272" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.12272" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Irisicy4/DemystifyingTWI" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://irisicy4.github.io/DemystifyingTWI/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu, Nuno Vasconcelos, Yijiang Li<br>发布于 2026-12-08 · 推荐于 2026-12-21 · 45 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>thinking-with-images-twi</category>
+<category>multimodal-intelligence</category>
+<category>supervised-fine-tuning-sft</category>
+</item>
+<item>
+<title>Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-10994</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-10994</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<description>Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</description>
+<content:encoded><![CDATA[<p class="article-lead">Environment scaling expands the set of executable tasks available for training terminal agents.</p><h2>这篇在做什么</h2><p>Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.10994" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.10994" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://recursive-task-evolution.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng, Siyu Qi, Qianyi Sun, Kaiyang Guo, Longfei Li, Yingxue Zhang, Feng Wen<br>发布于 2026-12-07 · 推荐于 2026-12-21 · 40 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>recursive-task-evolution</category>
+<category>terminal-agents</category>
+<category>skill-grafting</category>
+</item>
 <item>
 <title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-29130</link>
@@ -321,58 +374,6 @@
 <category>戈壁滩周报汇总</category>
 <category>ai生成</category>
 <category>论文</category>
-</item>
-<item>
-<title>ArcheOne-3D: Grounding Any 3D Object in the Wild</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-19038</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-19038</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>ArcheOne-3D: Grounding Any 3D Object in the Wild</description>
-<content:encoded><![CDATA[<p class="article-lead">Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding…</p><h2>这篇在做什么</h2><p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.19038" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.19038" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/ArcheOne-AI/ArcheOne-3D" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://archeone-ai.github.io/ArcheOne-3D/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 56 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>multimodal-large-language-models-mllms</category>
-<category>visual-language-understanding</category>
-<category>3d-native-mllm</category>
-</item>
-<item>
-<title>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-18501</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-18501</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</description>
-<content:encoded><![CDATA[<p class="article-lead">Can autonomous AI agents make verifiable advances on open problems in physics?</p><h2>这篇在做什么</h2><p>Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.18501" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.18501" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/OpenRSI-Foundation/openphysics-bench" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://openrsi.foundation/openrsi-physics/#leaderboard" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang<br>发布于 2026-12-11 · 推荐于 2026-12-15 · 88 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>AI 热潮传导到维基百科：硬件年支出涨到三倍</title>
-<link>https://baeprial.github.io/post.html?p=c-2026-12-15-wikimedia-hardware-costs</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-wikimedia-hardware-costs</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>维基媒体基金会表示，自 2025 年 12 月以来，其硬件成本已涨到原来的三倍，年度支出从 400–500 万美元升至 1300 万美元。</description>
-<content:encoded><![CDATA[<p class="article-lead">当算力变成稀缺资源，连免费的知识基础设施也要重新算账。</p><h2>这篇在做什么</h2><p>维基百科看起来只是一页页文字，背后仍有约 2500 台服务器撑着全球访问。现在，AI 基础设施对芯片和内存的抢购，把这家依赖捐款的非营利机构的硬件账单推高了好几倍；与此同时，机器人流量还在增加。当算力成为全行业的稀缺资源，免费的知识基础设施也不得不重新计算自己的可持续性。</p><h2>关键结论</h2><ul><li>维基媒体基金会称，自 2025 年 12 月以来，硬件成本已增至三倍，相关年度支出从原来的 400 万至 500 万美元上升到约 1300 万美元。基金会警告，这一变化会影响未来数年的预算规划，而不是一笔可以轻松吸收的一次性超支。</li><li>涨价来自两条同时收紧的线：一方面，全球 AI 数据中心建设抢走了大量内存芯片、处理器和存储设备，推高采购价格；另一方面，自动化机器人和抓取程序不断请求维基百科页面，给服务器、带宽和缓存基础设施带来额外压力。</li><li>维基百科的运营高度精简，约 2500 台服务器承担着庞大的全球访问量。基金会表示，其总预算约有一半用于技术及相关人员；硬件开支翻倍后，就要在新增服务器、维持现有冗余以及把资源留给其他项目之间做更难的取舍。</li><li>除了维持站点，基金会还计划向受信任的社区开发者提供 LLM 支持，例如帮助他们核对维基百科条目中的引用来源是否准确。这类应用需要额外的服务器和 GPU，而它们正是本轮涨价和短缺最集中的品类，因此这项计划也加深了预算的不确定性。</li></ul><h2>为什么值得看</h2><p>当算力变成稀缺资源，连免费的知识基础设施也要重新算账。维基百科的特别之处在于，它不是拿 AI 去和对手抢市场，而是想用语言模型帮志愿者做引用核查；好处是提高可靠性，代价是又要买 GPU。更大的问题是，AI 公司生产内容与抓取知识的成本，正在通过内存价格和机器人流量转嫁给一个靠小额捐款运转的公共品。这台机器能否继续便宜地开放，值得每个每天免费查资料的人关心。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86166" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>维基百科</category>
-<category>硬件</category>
-<category>AI</category>
-</item>
-<item>
-<title>猴子也会做背包问题：多数走贪心，偶尔比较组合</title>
-<link>https://baeprial.github.io/post.html?p=c-2026-12-15-monkeys-knapsack</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-15-monkeys-knapsack</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>背包问题要求在容量限制内挑出总价值最高的组合，选项一多，可能组合就指数增长。</description>
-<content:encoded><![CDATA[<p class="article-lead">会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。</p><h2>这篇在做什么</h2><p>把有限的容量装满、又要让总价值最大，这就是背包问题；它听起来像计算机课上的练习，却也是动物在觅食和资源分配时可能遇到的抉择。研究人员记录猴子大脑时发现，它们并非只会每次都选眼前最值钱的那个：多数时候确实如此，但有时会停下来考虑几种组合，把电极植入脑内后，团队观察了背外侧前额叶皮层 202 个神经元在决策时的电活动，试图理解大脑如何在两种方式之间切换。</p><h2>关键结论</h2><ul><li>背包问题是组合优化里的经典难题：要在总重量不超过限制的前提下，从若干件不同价值和重量的物品中选出一个总价值最高的子集。它属于 NP 完全问题，随着候选物品增加，需要比较的组合数量呈指数增长，连人类往往也靠估而不做穷举。</li><li>在这项研究里，猴子面对的是需要自己做取舍的选项任务。多数试验中，它们的行为符合“贪心算法”：先挑当下价值最高或性价比最好的那个，再在剩下的容量里继续挑。这样决策快，但不能保证得到全局最优解。</li><li>约 30% 的试验中，猴子的选择不能用简单的贪心规则解释，反而更符合先构建多个可行组合、再在它们之间比较价值的模型。出现这种更复杂的决策时，猴子会花更长时间权衡；它们不是总能做对，但行为模式说明大脑有时愿意为更优的组合多付一点时间。</li><li>研究者把电极植入猴子的背外侧前额叶皮层，记录到 202 个神经元的电活动。这个脑区与工作记忆、计划和高级认知密切相关；通过比较不同选项价值和组合时神经活动的变化，研究试图找出大脑如何在“快而省力”的贪心与“慢而更可能最优”的组合比较之间切换。</li></ul><h2>为什么值得看</h2><p>会挑香蕉，不等于会列方程；但这群猴子显然不只按眼前最贵的那一项做选择。这项研究有趣的地方不是宣称猴子懂背包问题算法，而是把行为上的两种策略与具体脑区的神经元活动对应起来：贪心是默认的低成本模式，组合比较则像一种需要工作记忆和时间的备用模式。如果类似机制在人类身上也成立，我们既不用为“算错”过度惊讶，也可以更具体地追问，是什么让大脑愿意慢下来多想一步。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86171" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>中文热点</category>
-<category>神经科学</category>
-<category>认知</category>
 </item>
 </channel>
 </rss>

@@ -1164,10 +1164,10 @@ window.GOBI_ZHOUBAO = [
   },
   {
     "issue": 4,
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "range": [
       "2026-12-15",
-      "2026-12-20"
+      "2026-12-21"
     ],
     "stories": [
       {
@@ -1626,6 +1626,67 @@ window.GOBI_ZHOUBAO = [
           "training-free-method",
           "frozen-text-to-video-models",
           "stereo-video-generation"
+        ]
+      },
+      {
+        "slug": "paper-2612-10994",
+        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+        "dek": "Environment scaling expands the set of executable tasks available for training terminal agents.",
+        "excerpt": "这篇在做什么 Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal age",
+        "date": "2026-12-21",
+        "section": "综合",
+        "arxiv": "2612.10994",
+        "tags": [
+          "ai生成",
+          "论文",
+          "recursive-task-evolution",
+          "terminal-agents",
+          "skill-grafting"
+        ]
+      },
+      {
+        "slug": "paper-2612-12272",
+        "title": "Demystifying Thinking With Images",
+        "dek": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in s…",
+        "excerpt": "这篇在做什么 Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) ",
+        "date": "2026-12-21",
+        "section": "综合",
+        "arxiv": "2612.12272",
+        "tags": [
+          "ai生成",
+          "论文",
+          "thinking-with-images-twi",
+          "multimodal-intelligence",
+          "supervised-fine-tuning-sft"
+        ]
+      },
+      {
+        "slug": "paper-2612-28863",
+        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "dek": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissiv…",
+        "excerpt": "这篇在做什么 Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely ad",
+        "date": "2026-12-21",
+        "section": "综合",
+        "arxiv": "2612.28863",
+        "tags": [
+          "ai生成",
+          "论文"
+        ]
+      },
+      {
+        "slug": "paper-2612-31363",
+        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+        "dek": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.",
+        "excerpt": "这篇在做什么 Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiti",
+        "date": "2026-12-21",
+        "section": "delta3r",
+        "arxiv": "2612.31363",
+        "tags": [
+          "ai生成",
+          "论文",
+          "delta3r",
+          "frame-wise-delta-attention",
+          "fda"
         ]
       }
     ]

@@ -1,5 +1,82 @@
 window.GOBI_POSTS = [
   {
+    "slug": "paper-2612-31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "date": "2026-12-21",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "delta3r",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.31363",
+    "tags": [
+      "ai生成",
+      "论文",
+      "delta3r",
+      "frame-wise-delta-attention",
+      "fda"
+    ],
+    "summary": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "body": "<p class=\"article-lead\">Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.</p><h2>这篇在做什么</h2><p>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.31363\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.31363\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Wang-pengfei/WorldMirror-3\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://dekuliutesla.github.io/delta3r.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang<br>发布于 2026-12-18 · 推荐于 2026-12-21 · 44 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-28863",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "date": "2026-12-21",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.28863",
+    "tags": [
+      "ai生成",
+      "论文"
+    ],
+    "summary": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptatio…",
+    "body": "<p class=\"article-lead\">Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissiv…</p><h2>这篇在做什么</h2><p>Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.28863\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.28863\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/TraceLite-AI/TwinEnv-Bench\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://tracelite.ai/twinenv-bench\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, Siyuan Liu, Peng Fu, Zheng Lin, Weiping Wang, Ruqian Shi, Sicheng Zhou, Zhiyong Cao<br>发布于 2026-12-17 · 推荐于 2026-12-21 · 30 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-12272",
+    "title": "Demystifying Thinking With Images",
+    "date": "2026-12-21",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.12272",
+    "tags": [
+      "ai生成",
+      "论文",
+      "thinking-with-images-twi",
+      "multimodal-intelligence",
+      "supervised-fine-tuning-sft"
+    ],
+    "summary": "Demystifying Thinking With Images",
+    "body": "<p class=\"article-lead\">Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in s…</p><h2>这篇在做什么</h2><p>Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.12272\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.12272\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Irisicy4/DemystifyingTWI\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://irisicy4.github.io/DemystifyingTWI/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu, Nuno Vasconcelos, Yijiang Li<br>发布于 2026-12-08 · 推荐于 2026-12-21 · 45 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-10994",
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "date": "2026-12-21",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 4,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.10994",
+    "tags": [
+      "ai生成",
+      "论文",
+      "recursive-task-evolution",
+      "terminal-agents",
+      "skill-grafting"
+    ],
+    "summary": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "body": "<p class=\"article-lead\">Environment scaling expands the set of executable tasks available for training terminal agents.</p><h2>这篇在做什么</h2><p>Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.10994\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.10994\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://recursive-task-evolution.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng, Siyu Qi, Qianyi Sun, Kaiyang Guo, Longfei Li, Yingxue Zhang, Feng Wen<br>发布于 2026-12-07 · 推荐于 2026-12-21 · 40 ↑</p>"
+  },
+  {
     "slug": "paper-2612-29130",
     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
     "date": "2026-12-20",
