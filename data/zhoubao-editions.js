@@ -1690,5 +1690,207 @@ window.GOBI_ZHOUBAO = [
         ]
       }
     ]
+  },
+  {
+    "issue": 5,
+    "date": "2026-12-22",
+    "range": [
+      "2026-12-22",
+      "2026-12-22"
+    ],
+    "stories": [
+      {
+        "slug": "c-2026-12-22-lil-babel",
+        "title": "小语种的「宗门败类」，造了一座收集不可译之词的小巴别塔",
+        "dek": "大模型倾向于把一切压平成可计算的词元，这款小产品却坚持守住词与词之间那点无法换算的差别。",
+        "excerpt": "这篇在做什么 大模型把翻译变成一句话的事，有人却反过来收集那些翻译不了的词。一位自称「小语种的宗门败类」的阿拉伯语毕业生，用一款小 App 给这些词留了座位。 关键结论 作者学阿拉伯语出身，毕业将近十年，现在做产品。他收的词大多不是生僻字，而是带着场景和情绪的「不可译」之处：阿拉伯语 تقبرني 字面是「请把我埋葬」，实际用来表达爱意；瑞典语 famn 指双臂环抱时围出的那一方空间；德语 Drachenfutter 是争吵后用来哄伴侣的小礼物。",
+        "date": "2026-12-22",
+        "section": "culture",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "语言文字",
+          "应用",
+          "少数派"
+        ]
+      },
+      {
+        "slug": "c-2026-12-22-loneliness-infrastructure",
+        "title": "孤独不只是你的问题：首尔的「心灵便利店」与一座城市的责任",
+        "dek": "这篇文章最有力的地方，是把「孤独」从励志书里的情绪管理，移回到公共议题的位置。",
+        "excerpt": "这篇在做什么 「多出去走走」是一句好意，但作者提醒：出去之后能去哪里、要不要花钱、有没有机会反复遇到同一批人，这些都不是个人靠自律能解决的。 关键结论 世卫组织把孤独定义为「渴望的链接与实际拥有的链接之间出现落差」的痛苦感受，把社会孤立定义为客观地缺少足够的社交连结。引用的 2025 年世卫报告估计，全球每六人中有一人受孤独影响，孤独每年与超过 87 万人的死亡相关；13 至 29 岁人中 17% 至 21% 感到孤独，低收入国家约 24%，是高收入国家约 11% 的两倍。",
+        "date": "2026-12-22",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "孤独",
+          "城市规划",
+          "公共卫生"
+        ]
+      },
+      {
+        "slug": "c-2026-12-22-meta-annas-archive",
+        "title": "Meta 被控下载 333 TiB 盗版电子书，并做种上传了 82 TiB",
+        "dek": "「我们只是读取了互联网上的公开内容」这句话，遇到能做种上传的 BitTorrent 记录时会变得很难说清。",
+        "excerpt": "这篇在做什么 出版商与作者的律师说，Meta 不只是下载了盗版书，还长期开机做种，把文件继续分给其他人。这场诉讼把大公司如何取得数据的旧问题，推到了新的量级。 关键结论 据 TorrentFreak 转述的最新法庭文件，Meta 通过 BitTorrent 从安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，并通过做种上传了 82 TiB。",
+        "date": "2026-12-22",
+        "section": "科技",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "Meta",
+          "版权",
+          "安娜的档案"
+        ]
+      },
+      {
+        "slug": "c-2026-12-22-taiwan-migrant-caregivers",
+        "title": "长照缺口下的「弱弱相残」：台湾外籍看护上街，雇主在对面喊「滚出去」",
+        "dek": "把外籍家事移工排除在《劳基法》之外，省下的是一个个家庭的照护费用，代价却由最虚弱的人共同承担。",
+        "excerpt": "这篇在做什么 一边是要求法定假期的外籍看护，一边是担心失去照护的失能者家庭。端传媒记录下台北车站前面对面的两场游行：他们争的是同一套长照制度留下的缺口，却被摆成了彼此的敌人。 关键结论 12 月 20 日，台湾照顾劳动产业工会（SBIPT）在台北车站发起游行，提出五大诉求：把外籍家事移工纳入《劳基法》、明定工时上限与休息时间、保障休假并惩罚阻挠者、给予公平薪资，以及把她们纳入长照体系并配置替代人力。",
+        "date": "2026-12-22",
+        "section": "社会",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "中文热点",
+          "长照",
+          "移工",
+          "台湾"
+        ]
+      },
+      {
+        "slug": "paper-2612-18102",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "dek": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is lim…",
+        "excerpt": "这篇在做什么 LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpo",
+        "date": "2026-12-22",
+        "section": "综合",
+        "arxiv": "2612.18102",
+        "tags": [
+          "ai生成",
+          "论文",
+          "llm-agents",
+          "agentic-vulnerability-discovery",
+          "pre-training-contamination"
+        ]
+      },
+      {
+        "slug": "paper-2612-19990",
+        "title": "Can Video Generation Models Really Learn to Reason?",
+        "dek": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-t…",
+        "excerpt": "这篇在做什么 Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn",
+        "date": "2026-12-22",
+        "section": "综合",
+        "arxiv": "2612.19990",
+        "tags": [
+          "ai生成",
+          "论文",
+          "pretrained-video-generation-models",
+          "visual-reasoning",
+          "post-training"
+        ]
+      },
+      {
+        "slug": "paper-2612-34071",
+        "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+        "dek": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience.",
+        "excerpt": "这篇在做什么 Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting ",
+        "date": "2026-12-22",
+        "section": "综合",
+        "arxiv": "2612.34071",
+        "tags": [
+          "ai生成",
+          "论文",
+          "vision-language-agent",
+          "autoregressive-video-diffusion-renderer",
+          "lpips"
+        ]
+      },
+      {
+        "slug": "paper-2612-34628",
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "dek": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the…",
+        "excerpt": "这篇在做什么 Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent sys",
+        "date": "2026-12-22",
+        "section": "综合",
+        "arxiv": "2612.34628",
+        "tags": [
+          "ai生成",
+          "论文",
+          "language-model-agents",
+          "multi-agent-systems",
+          "self-managing-agent-teams"
+        ]
+      },
+      {
+        "slug": "w-2026-12-22-anthropic-biology-conjectures",
+        "title": "Anthropic 让 Claude 提出 250 多个生物学猜想，生物学家为何不安",
+        "dek": "比「AI 能不能提出好问题」更现实的分歧是：谁来验证，以及提出问题的公司是否也在替学界挑选下一步方向。",
+        "excerpt": "这篇在做什么 一家 AI 公司宣布拿出最多 1 亿美元，请科学家验证模型提出的生物学猜想。MIT 科技评论记录下实验室里的两种情绪：机会难得，以及方向和话语权是否会让公司拿走的不安。 关键结论 Anthropic 上周四公布了 250 多条由 Claude 检查基因组数据后写出的「科学猜想」，公司形容它们新颖、不寻常或前所未有，话题从鲨鱼基因到自身免疫疾病。",
+        "date": "2026-12-22",
+        "section": "AI",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "AI",
+          "生物学",
+          "Anthropic"
+        ]
+      },
+      {
+        "slug": "w-2026-12-22-congress-ai-chip-act",
+        "title": "美国国会通过 AI 芯片出口管制新法，白宫对华售芯裁量权被收紧",
+        "dek": "美国对华芯片管制最敏感的开关原本握在白宫手里，这部法案想把它拆成一套更难绕开的程序。",
+        "excerpt": "这篇在做什么 这项跨党派法案在参众两院过关，接下来只等总统签字。它没有把出口管制写死成一张清单，而是把位置验证、去向数据库和向国会通报的义务，塞进未来每一笔敏感的 AI 芯片交易。 关键结论 参议院周日以无异议方式通过，众议院周一一致通过《出口管制现代化法案》。法案由共和党参议员 Tom Cotton 提出，Warren、Schumer 等两党议员联署；目前已移交白宫，特朗普尚未表态是否签署。",
+        "date": "2026-12-22",
+        "section": "政治",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "芯片",
+          "出口管制",
+          "美国国会"
+        ]
+      },
+      {
+        "slug": "w-2026-12-22-technocommunitarianism",
+        "title": "「技术社群主义」：奥黛丽·唐等人为 AI 提出第三条路",
+        "dek": "当 OpenAI 式的「富足」叙事遇上 46 比 1 的地方公投，「技术社群主义」试图把争论从要不要 AI 转向 AI 该属于谁。",
+        "excerpt": "这篇在做什么 面对选民用选票对数据中心说「不」，作者们没有在「加速」与「抵抗」之间站队，而是提出第三条路：把 AI 嵌回家庭、工会、教会、学校和地方共同体，让技术方向由社区来决定。 关键结论 文章开篇写 2026 年最大的政治海啸未必是蓝营的：全美 47 个关于数据中心的公投中，46 个选择了限制。NBC 的出口民调里，多数受访者说 AI 与数据中心是其投票中的重要议题，并以 2 比 1 认为 AI 更可能伤害而非帮助他们的生活与社区。",
+        "date": "2026-12-22",
+        "section": "ideas",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "技术治理",
+          "共同体",
+          "政治哲学"
+        ]
+      },
+      {
+        "slug": "w-2026-12-22-whole-brain-models",
+        "title": "全脑模型：把情绪与意识写进一张会运转的动态地图",
+        "dek": "全脑建模最吸引人的地方不是「读心」，而是它试图把神经科学从画地图推进到做因果实验。",
+        "excerpt": "这篇在做什么 如果把大脑当成一整台可以模拟的机器，我们也许能问：改变哪一个参数，抑郁、成瘾或意识状态会随之改变？两位神经科学家勾勒了这条路的野心，也列出了它的边界。 关键结论 作者是 Morten L. Kringelbach 和 Gustavo Deco。所谓 whole-brain modelling，结合全脑活动与解剖结构，用生物学、数学和物理学的原理构造具有因果解释力的计算模型，因此可以在模型里做「干预」、再观察后果。",
+        "date": "2026-12-22",
+        "section": "science",
+        "arxiv": "",
+        "tags": [
+          "ai生成",
+          "外网热点",
+          "神经科学",
+          "意识",
+          "全脑模型"
+        ]
+      }
+    ]
   }
 ];

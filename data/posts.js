@@ -1,5 +1,245 @@
 window.GOBI_POSTS = [
   {
+    "slug": "w-2026-12-22-whole-brain-models",
+    "title": "全脑模型：把情绪与意识写进一张会运转的动态地图",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 5,
+    "section": "science",
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "神经科学",
+      "意识",
+      "全脑模型"
+    ],
+    "summary": "神经科学家 Morten Kringelbach 与 Gustavo Deco 介绍「全脑建模」：把大脑的解剖连接、活动数据与数学和物理原理结合起来，造出能预测干预后果的计算机模型。",
+    "body": "<p class=\"article-lead\">全脑建模最吸引人的地方不是「读心」，而是它试图把神经科学从画地图推进到做因果实验。</p><h2>这篇在做什么</h2><p>如果把大脑当成一整台可以模拟的机器，我们也许能问：改变哪一个参数，抑郁、成瘾或意识状态会随之改变？两位神经科学家勾勒了这条路的野心，也列出了它的边界。</p><h2>关键结论</h2><ul><li>作者是 Morten L. Kringelbach 和 Gustavo Deco。所谓 whole-brain modelling，结合全脑活动与解剖结构，用生物学、数学和物理学的原理构造具有因果解释力的计算模型，因此可以在模型里做「干预」、再观察后果。</li><li>他们不喜欢把它叫作大脑的 digital twins，认为真实模型更像 distant cousins。文章把大脑放在秩序与混乱相变的临界地带，与气候系统有可比之处，但大脑是可以被扰动和改变的目标。大脑的整合不像单一 CEO 下令，更像一群 wise elderly conductors 共同指挥一个交响乐团。</li><li>作者用 turbulence 与 interference 描述大脑低能耗的计算方式，并认为不能只拿图灵机或冯 · 诺依曼架构来类比。情绪、干扰与层级纠缠：wanting 的失调可见于成瘾，liking 与 wanting 同时崩塌则与快感缺失、抑郁有关。模型可用来检验治疗会怎样重排这些层级。</li><li>他们提到，青少年的 interference 水平能预测一年后的抑郁、焦虑症状。文章借《Sea of Cortez》《浮士德博士》和弗兰肯斯坦的典故讨论创造的诱惑与责任，最后的姿态是谦卑：模型能告诉我们什么是可计算的「成本与可能性」，但不假装就此解开意识。</li></ul><h2>为什么值得看</h2><p>全脑建模最吸引人的地方不是「读心」，而是它试图把神经科学从画地图推进到做因果实验。 局部脑区与某项任务的对应，很容易讲成简洁的故事；动力学模型却要求把全脑连接、振荡和噪声放在同一张方程里，再用扰动去检验预测。这既是一种更谦虚、也更困难的解释观。杂音的比喻尤其值得记住：大脑并不是在安静的计算器里完成思考，它可能正是靠接近混沌边缘的波动，才能在变化的世界里灵活回应。当然，模型里每一次参数选择都是假设，地图画得再漂亮，也不等于已经知道地图外的疆域。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-22-technocommunitarianism",
+    "title": "「技术社群主义」：奥黛丽·唐等人为 AI 提出第三条路",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 5,
+    "section": "ideas",
+    "source": "Foreign Affairs",
+    "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "技术治理",
+      "共同体",
+      "政治哲学"
+    ],
+    "summary": "在 2026 年美国 47 项数据中心地方公投中 46 项倾向限制的背景下，奥黛丽·唐、帕特里克·德尼恩与格伦·韦尔提出「技术社群主义」：既不接受无条件加速，也不主张逃避技术，而要重塑技术，让它服务于家庭、工会、邻里和学校。",
+    "body": "<p class=\"article-lead\">当 OpenAI 式的「富足」叙事遇上 46 比 1 的地方公投，「技术社群主义」试图把争论从要不要 AI 转向 AI 该属于谁。</p><h2>这篇在做什么</h2><p>面对选民用选票对数据中心说「不」，作者们没有在「加速」与「抵抗」之间站队，而是提出第三条路：把 AI 嵌回家庭、工会、教会、学校和地方共同体，让技术方向由社区来决定。</p><h2>关键结论</h2><ul><li>文章开篇写 2026 年最大的政治海啸未必是蓝营的：全美 47 个关于数据中心的公投中，46 个选择了限制。NBC 的出口民调里，多数受访者说 AI 与数据中心是其投票中的重要议题，并以 2 比 1 认为 AI 更可能伤害而非帮助他们的生活与社区。</li><li>作者是圣母大学政治学教授 Patrick Deneen、台湾数字发展部前部长 Audrey Tang 和经济学家 E. Glen Weyl。他们称，硅谷的加速派、主张物质极大丰裕的一派，以及躲在技术官僚保护壳里的一派都不够；教宗良十四世 5 月的首通谕 Magnifica Humanitas 对技术未来的两条道路，给了他们一个重要参照。</li><li>他们指出现代社会失去的四种「社会生态」：脱离关系的身份、取代审议的奇观、被异化的工作、没有归属的多样性。文章还引用托克维尔与阿伦特，强调自由离不开地方结社、习俗与共同道德框架；AI 的快速进步没有配套的社会演进，因此生产率提升迟迟没有出现。</li><li>政策上，他们主张把私人平台重塑为社区公用设施、建立由市民代表参与的数字基础设施，并以公民审议、公民大会等「小公众」机制处理技术政策。日本 Team Mirai、印度的 India Stack 与台湾的 alignment assemblies 都被举为例子；密码学可以帮助身份验证不暴露全部背景，数据中心这样的实体基础设施更不能由社区被动接受。</li></ul><h2>为什么值得看</h2><p>当 OpenAI 式的「富足」叙事遇上 46 比 1 的地方公投，「技术社群主义」试图把争论从要不要 AI 转向 AI 该属于谁。 这篇宣言最有力量的地方，是拒绝把读不懂技术、被落在后面的人称作失败者，也拒绝放任市场代替政治。但它把「社区」放在驾驶座上时，仍然要回答社区由谁代表、算力和资金怎样分配、少数意见如何被保护；这些不是一句 federalism 或公民大会就能解决的。作为一个议程，它的价值也许不在于给出完整蓝图，而在于提醒科技公司：社会合法性不是靠模型参数涨出来的，而是要在具体的地方被重新赢得。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.foreignaffairs.com/case-technocommunitarianism\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-22-congress-ai-chip-act",
+    "title": "美国国会通过 AI 芯片出口管制新法，白宫对华售芯裁量权被收紧",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 5,
+    "section": "政治",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "芯片",
+      "出口管制",
+      "美国国会"
+    ],
+    "summary": "美国参众两院先后通过《出口管制现代化法案》，要让国会更多介入 AI 芯片能卖到哪里、卖给谁。",
+    "body": "<p class=\"article-lead\">美国对华芯片管制最敏感的开关原本握在白宫手里，这部法案想把它拆成一套更难绕开的程序。</p><h2>这篇在做什么</h2><p>这项跨党派法案在参众两院过关，接下来只等总统签字。它没有把出口管制写死成一张清单，而是把位置验证、去向数据库和向国会通报的义务，塞进未来每一笔敏感的 AI 芯片交易。</p><h2>关键结论</h2><ul><li>参议院周日以无异议方式通过，众议院周一一致通过《出口管制现代化法案》。法案由共和党参议员 Tom Cotton 提出，Warren、Schumer 等两党议员联署；目前已移交白宫，特朗普尚未表态是否签署。</li><li>法案要求商务部在一年内对某些海外 AI 芯片销售适用 location verification（如 ping-based 的位置验证）等手段，并建立芯片去向及使用者数据库。它没有要求强制装 kill switch；未来若向中国出售受管制的芯片，要先提前 15 天通知国会。</li><li>它还打算把 Blackwell 等现有出口限制写入法律，推动盟友限制向中国出售和维护芯片制造设备；把每项民事违规的罚款上限从 30 万美元提高到 120 万美元，把追诉期延长到 10 年，并至少派驻 30 名出口管制官员到海外。</li><li>另一条涉及大模型：被指大规模、未经授权蒸馏美国模型的外国公司可能面临制裁。背景是近期听证与报道对英伟达经新加坡 Megaspeed 转运芯片的追问，以及对商务部长 Lutnick 太过宽松的批评。布鲁金斯学会的 Kyle Chan 怀疑执行意愿：Trump is clearly not bought in。北京已表示会反制。</li></ul><h2>为什么值得看</h2><p>美国对华芯片管制最敏感的开关原本握在白宫手里，这部法案想把它拆成一套更难绕开的程序。 比起再列一张型号清单，更值得注意的是位置验证、去向数据库、盟友的设备维护和国会的事前知情：这些安排试图追踪一块芯片在售出之后去了哪里、由谁在用。它们也把执行难题摊开了——法案没有直接给 Commerce 一部万能工具箱，条款如何落地、总统签了之后是否积极执行，仍会决定它是一副真牙齿还是又一次政治姿态。对英伟达和它的客户来说，最贵的不一定是税率，而是每一笔交易的合规路径变得更长、更不确定。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "w-2026-12-22-anthropic-biology-conjectures",
+    "title": "Anthropic 让 Claude 提出 250 多个生物学猜想，生物学家为何不安",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "world",
+    "edition": 5,
+    "section": "AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "tags": [
+      "ai生成",
+      "外网热点",
+      "AI",
+      "生物学",
+      "Anthropic"
+    ],
+    "summary": "Anthropic 说，它让 Claude 扫描基因组数据，提出 250 多个「新颖、不寻常或前所未有」的科学猜想，并计划每个猜想最多资助 12 万美元，总额最高 1 亿美元。",
+    "body": "<p class=\"article-lead\">比「AI 能不能提出好问题」更现实的分歧是：谁来验证，以及提出问题的公司是否也在替学界挑选下一步方向。</p><h2>这篇在做什么</h2><p>一家 AI 公司宣布拿出最多 1 亿美元，请科学家验证模型提出的生物学猜想。MIT 科技评论记录下实验室里的两种情绪：机会难得，以及方向和话语权是否会让公司拿走的不安。</p><h2>关键结论</h2><ul><li>Anthropic 上周四公布了 250 多条由 Claude 检查基因组数据后写出的「科学猜想」，公司形容它们新颖、不寻常或前所未有，话题从鲨鱼基因到自身免疫疾病。Anthropic 计划为每个猜想提供最高 12 万美元的研究资助，总计最多 1 亿美元，另加 10 万美元的 Claude credits；获资助的实验室可自行设计并执行实验，公司称不会干预其发表。</li><li>资助附带 6 个月的发表期限，一些生物学家觉得这太短，许多猜想不可能用这点钱和这点时间检验。另有出题者层面更尖的质疑：Johns Hopkins 一位教授称这些不过是 trivialities，Google DeepMind 一位研究员则说，科学并不缺未经证实的猜想。</li><li>NYU 的 Nikolay Kukushkin 说自己既惊叹又警惕，像是有人走进了你家。还有人担心 Claude 从与科学家的对话中吸收点子；Anthropic 否认拿用户对话来生成这些猜想，并称被标记为生物安全风险的对话会被检视。</li><li>文章把这场争论放回特朗普政府大幅削减科研经费的背景：政府资金退场，Anthropic 这样的私企进场填空白。Kukushkin 说，学者似乎没什么筹码，「我们只有双手」。</li></ul><h2>为什么值得看</h2><p>比「AI 能不能提出好问题」更现实的分歧是：谁来验证，以及提出问题的公司是否也在替学界挑选下一步方向。 Anthropic 把「猜想」变成可以申请经费的题目，还承诺不干预实验和发表，这确实给缺钱的实验室开了一扇门。但议程设置本身就是权力：哪些猜想有人测、哪些只能搁置，都会受资助方兴趣的影响，何况 6 个月的时间限制可能催促研究者挑最容易验证的那些。文章没有给出定论，却提醒我们，评估一套「AI 做科学」的说辞，不能只看模型输出了多少条想法，还要看它是否让验证、批评和失败的空间变得更好，而不是更窄。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-22-taiwan-migrant-caregivers",
+    "title": "长照缺口下的「弱弱相残」：台湾外籍看护上街，雇主在对面喊「滚出去」",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 5,
+    "section": "社会",
+    "source": "端传媒",
+    "url": "https://theinitium.com/20261221-whatsnew-taiwan-sbipt-migrant-labor-march/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "长照",
+      "移工",
+      "台湾"
+    ],
+    "summary": "12 月 20 日，台湾照顾劳动产业工会到台北车站游行，要求把外籍家事移工纳入《劳基法》，明订工时、休假和薪资，并让他们进入长照体系。",
+    "body": "<p class=\"article-lead\">把外籍家事移工排除在《劳基法》之外，省下的是一个个家庭的照护费用，代价却由最虚弱的人共同承担。</p><h2>这篇在做什么</h2><p>一边是要求法定假期的外籍看护，一边是担心失去照护的失能者家庭。端传媒记录下台北车站前面对面的两场游行：他们争的是同一套长照制度留下的缺口，却被摆成了彼此的敌人。</p><h2>关键结论</h2><ul><li>12 月 20 日，台湾照顾劳动产业工会（SBIPT）在台北车站发起游行，提出五大诉求：把外籍家事移工纳入《劳基法》、明定工时上限与休息时间、保障休假并惩罚阻挠者、给予公平薪资，以及把她们纳入长照体系并配置替代人力。同一天，台湾失能者家庭暨看护雇主国际协会等团体在同一地点的对面集会，双方隔着警方的人墙。</li><li>2027 年 1 月起，台湾每月基本工资由 29,500 元调到 30,900 元新台币；但外籍家事移工被排除在基本工资的联动之外，法定月薪仅为 20,000 元，两者相差 10,900 元。工会理事长 Fajar 来台担任看护 14 年，她说许多移工连一个月休一天都争取不到。</li><li>工会干部 Ade 引述对约 200 名印尼家事移工的问卷：30.3% 自述出现抑郁症状或心理压力，69.7% 有肌肉骨骼或代谢方面的问题。劳动条件与健康状况的交叉，是「她们为什么上街」最直接的注脚。</li><li>对面的雇主团体喊出「拒当移工提款机」「自愿加班不是压榨」「拒绝失职看护，建立淘汰机制」。现场也有雇主说自己的看护不可替代；台联的周倪安则喊出「外劳滚出台湾」。文章没有把任何一方写成纯粹的恶人，而是放进台湾长照体系的长期缺口里看。</li></ul><h2>为什么值得看</h2><p>把外籍家事移工排除在《劳基法》之外，省下的是一个个家庭的照护费用，代价却由最虚弱的人共同承担。 这篇报道最值得读的是它对「弱弱相残」的具体描写：需要 24 小时照顾的失能者家庭怕失去看护，看护又怕没有休息、没有最低保障；双方都在一个把照护责任推回家庭的制度里求生。把他们变成对立面很容易，但真正缺的是公共长照、合理的工时安排和替代服务。任何一个文明社会怎么对待最需要照顾的人，也应该包括那些提供照顾的人。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://theinitium.com/20261221-whatsnew-taiwan-sbipt-migrant-labor-march/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-22-meta-annas-archive",
+    "title": "Meta 被控下载 333 TiB 盗版电子书，并做种上传了 82 TiB",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 5,
+    "section": "科技",
+    "source": "Solidot",
+    "url": "https://www.solidot.org/story?sid=86230",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "Meta",
+      "版权",
+      "安娜的档案"
+    ],
+    "summary": "根据图书作者和出版商提交的法庭文件，Meta 被指在 2022 年 10 月至 2024 年 6 月间，通过 BitTorrent 从影子图书馆「安娜的档案」下载了 333 TiB 盗版电子书，并做种上传了 82 TiB。",
+    "body": "<p class=\"article-lead\">「我们只是读取了互联网上的公开内容」这句话，遇到能做种上传的 BitTorrent 记录时会变得很难说清。</p><h2>这篇在做什么</h2><p>出版商与作者的律师说，Meta 不只是下载了盗版书，还长期开机做种，把文件继续分给其他人。这场诉讼把大公司如何取得数据的旧问题，推到了新的量级。</p><h2>关键结论</h2><ul><li>据 TorrentFreak 转述的最新法庭文件，Meta 通过 BitTorrent 从安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，并通过做种上传了 82 TiB。原告称，这是美国历史上已知规模最大的未授权版权作品文件共享行为，持续 21 个月，从 2022 年 10 月到 2024 年 6 月。</li><li>原告还指 Meta 一度动用超过 2000 台 AWS 服务器从事 torrenting，除了直接侵权，也因其上传行为构成协助侵权，应承担相应的法律责任。</li><li>Meta 须在 1 月 12 日前回应。递交这项法庭动议的同一天，安娜的档案因一项执法行动宣布关闭。</li></ul><h2>为什么值得看</h2><p>「我们只是读取了互联网上的公开内容」这句话，遇到能做种上传的 BitTorrent 记录时会变得很难说清。 这项指控的份量在于数字：333 TiB 下载之外还有 82 TiB 上传，如果法庭文件属实，就很难把它说成无心之失。它也再次暴露出，AI 时代的大公司对训练数据和知识的所有权，常常采取一种「先拿来再说」的姿态。安娜的档案是否违法、平台与用户各该承担什么责任，当然还要由法庭判断；但提醒是清楚的——当数据的来源是别人的作品，速度与规模不应该成为唯一被赞美的东西。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://www.solidot.org/story?sid=86230\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-22-loneliness-infrastructure",
+    "title": "孤独不只是你的问题：首尔的「心灵便利店」与一座城市的责任",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 5,
+    "section": "社会",
+    "source": "端传媒",
+    "url": "https://theinitium.com/the-fragment-exchange-forth-note/",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "孤独",
+      "城市规划",
+      "公共卫生"
+    ],
+    "summary": "端传媒「黑盒观测报告」的最后一封来信，从世卫组织 2025 年的报告写起：全球约每六个人就有一人受孤独影响，每年超过 87 万人的死亡与孤独有关。",
+    "body": "<p class=\"article-lead\">这篇文章最有力的地方，是把「孤独」从励志书里的情绪管理，移回到公共议题的位置。</p><h2>这篇在做什么</h2><p>「多出去走走」是一句好意，但作者提醒：出去之后能去哪里、要不要花钱、有没有机会反复遇到同一批人，这些都不是个人靠自律能解决的。</p><h2>关键结论</h2><ul><li>世卫组织把孤独定义为「渴望的链接与实际拥有的链接之间出现落差」的痛苦感受，把社会孤立定义为客观地缺少足够的社交连结。引用的 2025 年世卫报告估计，全球每六人中有一人受孤独影响，孤独每年与超过 87 万人的死亡相关；13 至 29 岁人中 17% 至 21% 感到孤独，低收入国家约 24%，是高收入国家约 11% 的两倍。</li><li>报告列出的成因包括健康、收入、教育、独居、社区基础设施与公共政策的不足，以及数字科技。身障者、难民或移民、LGBTQ+、原住民与少数族裔，还可能因为歧视而更难建立连结。作者写道，自己过去只责怪自己「不够自律」，后来才把镜头转向这些结构因素。</li><li>首尔把部分社福中心改成「心灵便利店」：里面可以吃即食面、做孤独自测、和有孤立经验的人聊天，需要时再转介到辅导或福利服务。到 2026 年 8 月已有 19 间；不叫诊所是为了避开求助的污名，免费食物也不是慈善，而是让人愿意坐下来。巴塞罗那 2020 至 2030 年的城市策略与多伦多规划师的想法，则要把可相遇的公共空间重新放回社区。</li><li>作者自己也做了一个匿名交换的网页：可以留一个词、一个 Emoji，甚至什么都不留。她反思，连结需要时间、地点和往来；匿名让开口容易，但一次交换难以延续。最后一句话是：「主动一点」可以是选项，却不该是我们留给孤单的人的全部答案。</li></ul><h2>为什么值得看</h2><p>这篇文章最有力的地方，是把「孤独」从励志书里的情绪管理，移回到公共议题的位置。 当「多出去走走」碰上消费门槛、通勤时间、行动不便与羞耻感，它就可能变成另一句责备。首尔与巴塞罗那做的事并不神秘：让人不必先证明自己值得被帮助，能有地方待着、反复遇见人。匿名网页的限制作者也没有回避。衡量一座城市是否友善，或许可以看它有没有认真为那些不知道「去哪」的人，留下一些免费、可以不用说话的小角落。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://theinitium.com/the-fragment-exchange-forth-note/\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "c-2026-12-22-lil-babel",
+    "title": "小语种的「宗门败类」，造了一座收集不可译之词的小巴别塔",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "cn",
+    "edition": 5,
+    "section": "culture",
+    "source": "少数派",
+    "url": "https://sspai.com/post/120416",
+    "tags": [
+      "ai生成",
+      "中文热点",
+      "语言文字",
+      "应用",
+      "少数派"
+    ],
+    "summary": "一位阿拉伯语专业毕业后做了近十年产品经理的创作者，把「无法直译的词」做成了名叫 lil babel（小巴别塔）的 App。",
+    "body": "<p class=\"article-lead\">大模型倾向于把一切压平成可计算的词元，这款小产品却坚持守住词与词之间那点无法换算的差别。</p><h2>这篇在做什么</h2><p>大模型把翻译变成一句话的事，有人却反过来收集那些翻译不了的词。一位自称「小语种的宗门败类」的阿拉伯语毕业生，用一款小 App 给这些词留了座位。</p><h2>关键结论</h2><ul><li>作者学阿拉伯语出身，毕业将近十年，现在做产品。他收的词大多不是生僻字，而是带着场景和情绪的「不可译」之处：阿拉伯语 تقبرني 字面是「请把我埋葬」，实际用来表达爱意；瑞典语 famn 指双臂环抱时围出的那一方空间；德语 Drachenfutter 是争吵后用来哄伴侣的小礼物。</li><li>lil babel 打开就是一张卡片：右滑下一张、左滑上一张、上滑收藏、下拉打开。第二个标签叫「漫游」，是一块坐标板：横轴从「自我」到「世界」，纵轴从「轻盈」到「深沉」。桌面小组件每隔几个小时换一个词，让相遇发生在没有打开 App 的时候。</li><li>新版为现代语言加了发音（古代语言不强求标准读音），从词还能进入语言页，看它的来历、使用地区和同语言的词。作者还做了 iPhone Duo 的内屏版式：横拿时像一本摊开的书，左页画、右页词，翻页有轻微震动；他自己还没有这台设备，是在模拟器里逐页调的。</li><li>这款产品坚持不用注册、不联网、不收集任何数据，词、画、读音都在手机里。全部词条免费可读；收藏、小组件和更多分享卡属于付费功能，一次买断、无订阅，优惠价 48 元到年底。</li></ul><h2>为什么值得看</h2><p>大模型倾向于把一切压平成可计算的词元，这款小产品却坚持守住词与词之间那点无法换算的差别。 它当然是一个带着作者个人处境的纪念品，但打动人的也是产品的克制：不登录、不联网、用滑动代替层层菜单，把内容留在设备里。那些词不提供知识增量，只是让人短暂感到另一个人的世界离自己没有那么远。在 AI 到处宣称能翻译一切的 2026 年，这种「小」反而是一种清楚的态度。</p><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://sspai.com/post/120416\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+  },
+  {
+    "slug": "paper-2612-34071",
+    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 5,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.34071",
+    "tags": [
+      "ai生成",
+      "论文",
+      "vision-language-agent",
+      "autoregressive-video-diffusion-renderer",
+      "lpips"
+    ],
+    "summary": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "body": "<p class=\"article-lead\">Real-world trial and error is costly, limiting opportunities for robots to acquire experience.</p><h2>这篇在做什么</h2><p>Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.34071\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.34071\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cyw-3d/CoSiT\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cyw-3d.github.io/projects/CoSiT/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yongwei Chen, Zexin He, Zhi Hou, Xingang Pan<br>发布于 2026-12-21 · 推荐于 2026-12-22 · 32 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-19990",
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 5,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.19990",
+    "tags": [
+      "ai生成",
+      "论文",
+      "pretrained-video-generation-models",
+      "visual-reasoning",
+      "post-training"
+    ],
+    "summary": "Can Video Generation Models Really Learn to Reason?",
+    "body": "<p class=\"article-lead\">Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-t…</p><h2>这篇在做什么</h2><p>Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.19990\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.19990\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/VideoGym/VideoGym\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://videogym.github.io/VideoGym/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li, Yurong Mou, Yongzhuo Yang, Haowei Zhang, Zile Wang, Zhide Xie, Shenling Qiu, Ke Chen, Xiaomeng Hu<br>发布于 2026-12-12 · 推荐于 2026-12-22 · 62 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-18102",
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 5,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.18102",
+    "tags": [
+      "ai生成",
+      "论文",
+      "llm-agents",
+      "agentic-vulnerability-discovery",
+      "pre-training-contamination"
+    ],
+    "summary": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "body": "<p class=\"article-lead\">LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is lim…</p><h2>这篇在做什么</h2><p>LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.18102\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.18102\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li><li><a href=\"https://github.com/cyberplayground-bench/cyberplayground\" target=\"_blank\" rel=\"noopener\">GitHub</a></li><li><a href=\"https://cyberplayground-bench.github.io/\" target=\"_blank\" rel=\"noopener\">项目页</a></li></ul><p class=\"paper-source\">作者：Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang<br>发布于 2026-12-11 · 推荐于 2026-12-22 · 72 ↑</p>"
+  },
+  {
+    "slug": "paper-2612-34628",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "date": "2026-12-22",
+    "series": "戈壁滩周报汇总",
+    "block": "paper",
+    "edition": 5,
+    "section": "综合",
+    "source": "",
+    "url": "https://arxiv.org/abs/2612.34628",
+    "tags": [
+      "ai生成",
+      "论文",
+      "language-model-agents",
+      "multi-agent-systems",
+      "self-managing-agent-teams"
+    ],
+    "summary": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "body": "<p class=\"article-lead\">Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the…</p><h2>这篇在做什么</h2><p>Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class=\"paper-links\"><li><a href=\"https://arxiv.org/abs/2612.34628\" target=\"_blank\" rel=\"noopener\">arXiv</a></li><li><a href=\"https://huggingface.co/papers/2612.34628\" target=\"_blank\" rel=\"noopener\">Hugging Face</a></li></ul><p class=\"paper-source\">作者：Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo, Xueting Han, Jing Bai<br>发布于 2026-12-21 · 推荐于 2026-12-22 · 77 ↑</p>"
+  },
+  {
     "slug": "paper-2612-31363",
     "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
     "date": "2026-12-21",

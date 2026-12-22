@@ -5,8 +5,176 @@
 <link>https://baeprial.github.io/zhoubao.html</link>
 <description>把值得看的论文、外网与中文报道，印成一期报纸。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
 <atom:link href="https://baeprial.github.io/zhoubao.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>全脑模型：把情绪与意识写进一张会运转的动态地图</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-22-whole-brain-models</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-22-whole-brain-models</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>神经科学家 Morten Kringelbach 与 Gustavo Deco 介绍「全脑建模」：把大脑的解剖连接、活动数据与数学和物理原理结合起来，造出能预测干预后果的计算机模型。</description>
+<content:encoded><![CDATA[<p class="article-lead">全脑建模最吸引人的地方不是「读心」，而是它试图把神经科学从画地图推进到做因果实验。</p><h2>这篇在做什么</h2><p>如果把大脑当成一整台可以模拟的机器，我们也许能问：改变哪一个参数，抑郁、成瘾或意识状态会随之改变？两位神经科学家勾勒了这条路的野心，也列出了它的边界。</p><h2>关键结论</h2><ul><li>作者是 Morten L. Kringelbach 和 Gustavo Deco。所谓 whole-brain modelling，结合全脑活动与解剖结构，用生物学、数学和物理学的原理构造具有因果解释力的计算模型，因此可以在模型里做「干预」、再观察后果。</li><li>他们不喜欢把它叫作大脑的 digital twins，认为真实模型更像 distant cousins。文章把大脑放在秩序与混乱相变的临界地带，与气候系统有可比之处，但大脑是可以被扰动和改变的目标。大脑的整合不像单一 CEO 下令，更像一群 wise elderly conductors 共同指挥一个交响乐团。</li><li>作者用 turbulence 与 interference 描述大脑低能耗的计算方式，并认为不能只拿图灵机或冯 · 诺依曼架构来类比。情绪、干扰与层级纠缠：wanting 的失调可见于成瘾，liking 与 wanting 同时崩塌则与快感缺失、抑郁有关。模型可用来检验治疗会怎样重排这些层级。</li><li>他们提到，青少年的 interference 水平能预测一年后的抑郁、焦虑症状。文章借《Sea of Cortez》《浮士德博士》和弗兰肯斯坦的典故讨论创造的诱惑与责任，最后的姿态是谦卑：模型能告诉我们什么是可计算的「成本与可能性」，但不假装就此解开意识。</li></ul><h2>为什么值得看</h2><p>全脑建模最吸引人的地方不是「读心」，而是它试图把神经科学从画地图推进到做因果实验。 局部脑区与某项任务的对应，很容易讲成简洁的故事；动力学模型却要求把全脑连接、振荡和噪声放在同一张方程里，再用扰动去检验预测。这既是一种更谦虚、也更困难的解释观。杂音的比喻尤其值得记住：大脑并不是在安静的计算器里完成思考，它可能正是靠接近混沌边缘的波动，才能在变化的世界里灵活回应。当然，模型里每一次参数选择都是假设，地图画得再漂亮，也不等于已经知道地图外的疆域。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>神经科学</category>
+<category>意识</category>
+<category>全脑模型</category>
+</item>
+<item>
+<title>「技术社群主义」：奥黛丽·唐等人为 AI 提出第三条路</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-22-technocommunitarianism</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-22-technocommunitarianism</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>在 2026 年美国 47 项数据中心地方公投中 46 项倾向限制的背景下，奥黛丽·唐、帕特里克·德尼恩与格伦·韦尔提出「技术社群主义」：既不接受无条件加速，也不主张逃避技术，而要重塑技术，让它服务于家庭、工会、邻里和学校。</description>
+<content:encoded><![CDATA[<p class="article-lead">当 OpenAI 式的「富足」叙事遇上 46 比 1 的地方公投，「技术社群主义」试图把争论从要不要 AI 转向 AI 该属于谁。</p><h2>这篇在做什么</h2><p>面对选民用选票对数据中心说「不」，作者们没有在「加速」与「抵抗」之间站队，而是提出第三条路：把 AI 嵌回家庭、工会、教会、学校和地方共同体，让技术方向由社区来决定。</p><h2>关键结论</h2><ul><li>文章开篇写 2026 年最大的政治海啸未必是蓝营的：全美 47 个关于数据中心的公投中，46 个选择了限制。NBC 的出口民调里，多数受访者说 AI 与数据中心是其投票中的重要议题，并以 2 比 1 认为 AI 更可能伤害而非帮助他们的生活与社区。</li><li>作者是圣母大学政治学教授 Patrick Deneen、台湾数字发展部前部长 Audrey Tang 和经济学家 E. Glen Weyl。他们称，硅谷的加速派、主张物质极大丰裕的一派，以及躲在技术官僚保护壳里的一派都不够；教宗良十四世 5 月的首通谕 Magnifica Humanitas 对技术未来的两条道路，给了他们一个重要参照。</li><li>他们指出现代社会失去的四种「社会生态」：脱离关系的身份、取代审议的奇观、被异化的工作、没有归属的多样性。文章还引用托克维尔与阿伦特，强调自由离不开地方结社、习俗与共同道德框架；AI 的快速进步没有配套的社会演进，因此生产率提升迟迟没有出现。</li><li>政策上，他们主张把私人平台重塑为社区公用设施、建立由市民代表参与的数字基础设施，并以公民审议、公民大会等「小公众」机制处理技术政策。日本 Team Mirai、印度的 India Stack 与台湾的 alignment assemblies 都被举为例子；密码学可以帮助身份验证不暴露全部背景，数据中心这样的实体基础设施更不能由社区被动接受。</li></ul><h2>为什么值得看</h2><p>当 OpenAI 式的「富足」叙事遇上 46 比 1 的地方公投，「技术社群主义」试图把争论从要不要 AI 转向 AI 该属于谁。 这篇宣言最有力量的地方，是拒绝把读不懂技术、被落在后面的人称作失败者，也拒绝放任市场代替政治。但它把「社区」放在驾驶座上时，仍然要回答社区由谁代表、算力和资金怎样分配、少数意见如何被保护；这些不是一句 federalism 或公民大会就能解决的。作为一个议程，它的价值也许不在于给出完整蓝图，而在于提醒科技公司：社会合法性不是靠模型参数涨出来的，而是要在具体的地方被重新赢得。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.foreignaffairs.com/case-technocommunitarianism" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>技术治理</category>
+<category>共同体</category>
+<category>政治哲学</category>
+</item>
+<item>
+<title>美国国会通过 AI 芯片出口管制新法，白宫对华售芯裁量权被收紧</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-22-congress-ai-chip-act</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-22-congress-ai-chip-act</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>美国参众两院先后通过《出口管制现代化法案》，要让国会更多介入 AI 芯片能卖到哪里、卖给谁。</description>
+<content:encoded><![CDATA[<p class="article-lead">美国对华芯片管制最敏感的开关原本握在白宫手里，这部法案想把它拆成一套更难绕开的程序。</p><h2>这篇在做什么</h2><p>这项跨党派法案在参众两院过关，接下来只等总统签字。它没有把出口管制写死成一张清单，而是把位置验证、去向数据库和向国会通报的义务，塞进未来每一笔敏感的 AI 芯片交易。</p><h2>关键结论</h2><ul><li>参议院周日以无异议方式通过，众议院周一一致通过《出口管制现代化法案》。法案由共和党参议员 Tom Cotton 提出，Warren、Schumer 等两党议员联署；目前已移交白宫，特朗普尚未表态是否签署。</li><li>法案要求商务部在一年内对某些海外 AI 芯片销售适用 location verification（如 ping-based 的位置验证）等手段，并建立芯片去向及使用者数据库。它没有要求强制装 kill switch；未来若向中国出售受管制的芯片，要先提前 15 天通知国会。</li><li>它还打算把 Blackwell 等现有出口限制写入法律，推动盟友限制向中国出售和维护芯片制造设备；把每项民事违规的罚款上限从 30 万美元提高到 120 万美元，把追诉期延长到 10 年，并至少派驻 30 名出口管制官员到海外。</li><li>另一条涉及大模型：被指大规模、未经授权蒸馏美国模型的外国公司可能面临制裁。背景是近期听证与报道对英伟达经新加坡 Megaspeed 转运芯片的追问，以及对商务部长 Lutnick 太过宽松的批评。布鲁金斯学会的 Kyle Chan 怀疑执行意愿：Trump is clearly not bought in。北京已表示会反制。</li></ul><h2>为什么值得看</h2><p>美国对华芯片管制最敏感的开关原本握在白宫手里，这部法案想把它拆成一套更难绕开的程序。 比起再列一张型号清单，更值得注意的是位置验证、去向数据库、盟友的设备维护和国会的事前知情：这些安排试图追踪一块芯片在售出之后去了哪里、由谁在用。它们也把执行难题摊开了——法案没有直接给 Commerce 一部万能工具箱，条款如何落地、总统签了之后是否积极执行，仍会决定它是一副真牙齿还是又一次政治姿态。对英伟达和它的客户来说，最贵的不一定是税率，而是每一笔交易的合规路径变得更长、更不确定。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>芯片</category>
+<category>出口管制</category>
+<category>美国国会</category>
+</item>
+<item>
+<title>Anthropic 让 Claude 提出 250 多个生物学猜想，生物学家为何不安</title>
+<link>https://baeprial.github.io/post.html?p=w-2026-12-22-anthropic-biology-conjectures</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-22-anthropic-biology-conjectures</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>Anthropic 说，它让 Claude 扫描基因组数据，提出 250 多个「新颖、不寻常或前所未有」的科学猜想，并计划每个猜想最多资助 12 万美元，总额最高 1 亿美元。</description>
+<content:encoded><![CDATA[<p class="article-lead">比「AI 能不能提出好问题」更现实的分歧是：谁来验证，以及提出问题的公司是否也在替学界挑选下一步方向。</p><h2>这篇在做什么</h2><p>一家 AI 公司宣布拿出最多 1 亿美元，请科学家验证模型提出的生物学猜想。MIT 科技评论记录下实验室里的两种情绪：机会难得，以及方向和话语权是否会让公司拿走的不安。</p><h2>关键结论</h2><ul><li>Anthropic 上周四公布了 250 多条由 Claude 检查基因组数据后写出的「科学猜想」，公司形容它们新颖、不寻常或前所未有，话题从鲨鱼基因到自身免疫疾病。Anthropic 计划为每个猜想提供最高 12 万美元的研究资助，总计最多 1 亿美元，另加 10 万美元的 Claude credits；获资助的实验室可自行设计并执行实验，公司称不会干预其发表。</li><li>资助附带 6 个月的发表期限，一些生物学家觉得这太短，许多猜想不可能用这点钱和这点时间检验。另有出题者层面更尖的质疑：Johns Hopkins 一位教授称这些不过是 trivialities，Google DeepMind 一位研究员则说，科学并不缺未经证实的猜想。</li><li>NYU 的 Nikolay Kukushkin 说自己既惊叹又警惕，像是有人走进了你家。还有人担心 Claude 从与科学家的对话中吸收点子；Anthropic 否认拿用户对话来生成这些猜想，并称被标记为生物安全风险的对话会被检视。</li><li>文章把这场争论放回特朗普政府大幅削减科研经费的背景：政府资金退场，Anthropic 这样的私企进场填空白。Kukushkin 说，学者似乎没什么筹码，「我们只有双手」。</li></ul><h2>为什么值得看</h2><p>比「AI 能不能提出好问题」更现实的分歧是：谁来验证，以及提出问题的公司是否也在替学界挑选下一步方向。 Anthropic 把「猜想」变成可以申请经费的题目，还承诺不干预实验和发表，这确实给缺钱的实验室开了一扇门。但议程设置本身就是权力：哪些猜想有人测、哪些只能搁置，都会受资助方兴趣的影响，何况 6 个月的时间限制可能催促研究者挑最容易验证的那些。文章没有给出定论，却提醒我们，评估一套「AI 做科学」的说辞，不能只看模型输出了多少条想法，还要看它是否让验证、批评和失败的空间变得更好，而不是更窄。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>外网热点</category>
+<category>AI</category>
+<category>生物学</category>
+<category>Anthropic</category>
+</item>
+<item>
+<title>长照缺口下的「弱弱相残」：台湾外籍看护上街，雇主在对面喊「滚出去」</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-22-taiwan-migrant-caregivers</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-22-taiwan-migrant-caregivers</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>12 月 20 日，台湾照顾劳动产业工会到台北车站游行，要求把外籍家事移工纳入《劳基法》，明订工时、休假和薪资，并让他们进入长照体系。</description>
+<content:encoded><![CDATA[<p class="article-lead">把外籍家事移工排除在《劳基法》之外，省下的是一个个家庭的照护费用，代价却由最虚弱的人共同承担。</p><h2>这篇在做什么</h2><p>一边是要求法定假期的外籍看护，一边是担心失去照护的失能者家庭。端传媒记录下台北车站前面对面的两场游行：他们争的是同一套长照制度留下的缺口，却被摆成了彼此的敌人。</p><h2>关键结论</h2><ul><li>12 月 20 日，台湾照顾劳动产业工会（SBIPT）在台北车站发起游行，提出五大诉求：把外籍家事移工纳入《劳基法》、明定工时上限与休息时间、保障休假并惩罚阻挠者、给予公平薪资，以及把她们纳入长照体系并配置替代人力。同一天，台湾失能者家庭暨看护雇主国际协会等团体在同一地点的对面集会，双方隔着警方的人墙。</li><li>2027 年 1 月起，台湾每月基本工资由 29,500 元调到 30,900 元新台币；但外籍家事移工被排除在基本工资的联动之外，法定月薪仅为 20,000 元，两者相差 10,900 元。工会理事长 Fajar 来台担任看护 14 年，她说许多移工连一个月休一天都争取不到。</li><li>工会干部 Ade 引述对约 200 名印尼家事移工的问卷：30.3% 自述出现抑郁症状或心理压力，69.7% 有肌肉骨骼或代谢方面的问题。劳动条件与健康状况的交叉，是「她们为什么上街」最直接的注脚。</li><li>对面的雇主团体喊出「拒当移工提款机」「自愿加班不是压榨」「拒绝失职看护，建立淘汰机制」。现场也有雇主说自己的看护不可替代；台联的周倪安则喊出「外劳滚出台湾」。文章没有把任何一方写成纯粹的恶人，而是放进台湾长照体系的长期缺口里看。</li></ul><h2>为什么值得看</h2><p>把外籍家事移工排除在《劳基法》之外，省下的是一个个家庭的照护费用，代价却由最虚弱的人共同承担。 这篇报道最值得读的是它对「弱弱相残」的具体描写：需要 24 小时照顾的失能者家庭怕失去看护，看护又怕没有休息、没有最低保障；双方都在一个把照护责任推回家庭的制度里求生。把他们变成对立面很容易，但真正缺的是公共长照、合理的工时安排和替代服务。任何一个文明社会怎么对待最需要照顾的人，也应该包括那些提供照顾的人。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://theinitium.com/20261221-whatsnew-taiwan-sbipt-migrant-labor-march/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>长照</category>
+<category>移工</category>
+<category>台湾</category>
+</item>
+<item>
+<title>Meta 被控下载 333 TiB 盗版电子书，并做种上传了 82 TiB</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-22-meta-annas-archive</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-22-meta-annas-archive</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>根据图书作者和出版商提交的法庭文件，Meta 被指在 2022 年 10 月至 2024 年 6 月间，通过 BitTorrent 从影子图书馆「安娜的档案」下载了 333 TiB 盗版电子书，并做种上传了 82 TiB。</description>
+<content:encoded><![CDATA[<p class="article-lead">「我们只是读取了互联网上的公开内容」这句话，遇到能做种上传的 BitTorrent 记录时会变得很难说清。</p><h2>这篇在做什么</h2><p>出版商与作者的律师说，Meta 不只是下载了盗版书，还长期开机做种，把文件继续分给其他人。这场诉讼把大公司如何取得数据的旧问题，推到了新的量级。</p><h2>关键结论</h2><ul><li>据 TorrentFreak 转述的最新法庭文件，Meta 通过 BitTorrent 从安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，并通过做种上传了 82 TiB。原告称，这是美国历史上已知规模最大的未授权版权作品文件共享行为，持续 21 个月，从 2022 年 10 月到 2024 年 6 月。</li><li>原告还指 Meta 一度动用超过 2000 台 AWS 服务器从事 torrenting，除了直接侵权，也因其上传行为构成协助侵权，应承担相应的法律责任。</li><li>Meta 须在 1 月 12 日前回应。递交这项法庭动议的同一天，安娜的档案因一项执法行动宣布关闭。</li></ul><h2>为什么值得看</h2><p>「我们只是读取了互联网上的公开内容」这句话，遇到能做种上传的 BitTorrent 记录时会变得很难说清。 这项指控的份量在于数字：333 TiB 下载之外还有 82 TiB 上传，如果法庭文件属实，就很难把它说成无心之失。它也再次暴露出，AI 时代的大公司对训练数据和知识的所有权，常常采取一种「先拿来再说」的姿态。安娜的档案是否违法、平台与用户各该承担什么责任，当然还要由法庭判断；但提醒是清楚的——当数据的来源是别人的作品，速度与规模不应该成为唯一被赞美的东西。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.solidot.org/story?sid=86230" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>Meta</category>
+<category>版权</category>
+<category>安娜的档案</category>
+</item>
+<item>
+<title>孤独不只是你的问题：首尔的「心灵便利店」与一座城市的责任</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-22-loneliness-infrastructure</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-22-loneliness-infrastructure</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>端传媒「黑盒观测报告」的最后一封来信，从世卫组织 2025 年的报告写起：全球约每六个人就有一人受孤独影响，每年超过 87 万人的死亡与孤独有关。</description>
+<content:encoded><![CDATA[<p class="article-lead">这篇文章最有力的地方，是把「孤独」从励志书里的情绪管理，移回到公共议题的位置。</p><h2>这篇在做什么</h2><p>「多出去走走」是一句好意，但作者提醒：出去之后能去哪里、要不要花钱、有没有机会反复遇到同一批人，这些都不是个人靠自律能解决的。</p><h2>关键结论</h2><ul><li>世卫组织把孤独定义为「渴望的链接与实际拥有的链接之间出现落差」的痛苦感受，把社会孤立定义为客观地缺少足够的社交连结。引用的 2025 年世卫报告估计，全球每六人中有一人受孤独影响，孤独每年与超过 87 万人的死亡相关；13 至 29 岁人中 17% 至 21% 感到孤独，低收入国家约 24%，是高收入国家约 11% 的两倍。</li><li>报告列出的成因包括健康、收入、教育、独居、社区基础设施与公共政策的不足，以及数字科技。身障者、难民或移民、LGBTQ+、原住民与少数族裔，还可能因为歧视而更难建立连结。作者写道，自己过去只责怪自己「不够自律」，后来才把镜头转向这些结构因素。</li><li>首尔把部分社福中心改成「心灵便利店」：里面可以吃即食面、做孤独自测、和有孤立经验的人聊天，需要时再转介到辅导或福利服务。到 2026 年 8 月已有 19 间；不叫诊所是为了避开求助的污名，免费食物也不是慈善，而是让人愿意坐下来。巴塞罗那 2020 至 2030 年的城市策略与多伦多规划师的想法，则要把可相遇的公共空间重新放回社区。</li><li>作者自己也做了一个匿名交换的网页：可以留一个词、一个 Emoji，甚至什么都不留。她反思，连结需要时间、地点和往来；匿名让开口容易，但一次交换难以延续。最后一句话是：「主动一点」可以是选项，却不该是我们留给孤单的人的全部答案。</li></ul><h2>为什么值得看</h2><p>这篇文章最有力的地方，是把「孤独」从励志书里的情绪管理，移回到公共议题的位置。 当「多出去走走」碰上消费门槛、通勤时间、行动不便与羞耻感，它就可能变成另一句责备。首尔与巴塞罗那做的事并不神秘：让人不必先证明自己值得被帮助，能有地方待着、反复遇见人。匿名网页的限制作者也没有回避。衡量一座城市是否友善，或许可以看它有没有认真为那些不知道「去哪」的人，留下一些免费、可以不用说话的小角落。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://theinitium.com/the-fragment-exchange-forth-note/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>孤独</category>
+<category>城市规划</category>
+<category>公共卫生</category>
+</item>
+<item>
+<title>小语种的「宗门败类」，造了一座收集不可译之词的小巴别塔</title>
+<link>https://baeprial.github.io/post.html?p=c-2026-12-22-lil-babel</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=c-2026-12-22-lil-babel</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>一位阿拉伯语专业毕业后做了近十年产品经理的创作者，把「无法直译的词」做成了名叫 lil babel（小巴别塔）的 App。</description>
+<content:encoded><![CDATA[<p class="article-lead">大模型倾向于把一切压平成可计算的词元，这款小产品却坚持守住词与词之间那点无法换算的差别。</p><h2>这篇在做什么</h2><p>大模型把翻译变成一句话的事，有人却反过来收集那些翻译不了的词。一位自称「小语种的宗门败类」的阿拉伯语毕业生，用一款小 App 给这些词留了座位。</p><h2>关键结论</h2><ul><li>作者学阿拉伯语出身，毕业将近十年，现在做产品。他收的词大多不是生僻字，而是带着场景和情绪的「不可译」之处：阿拉伯语 تقبرني 字面是「请把我埋葬」，实际用来表达爱意；瑞典语 famn 指双臂环抱时围出的那一方空间；德语 Drachenfutter 是争吵后用来哄伴侣的小礼物。</li><li>lil babel 打开就是一张卡片：右滑下一张、左滑上一张、上滑收藏、下拉打开。第二个标签叫「漫游」，是一块坐标板：横轴从「自我」到「世界」，纵轴从「轻盈」到「深沉」。桌面小组件每隔几个小时换一个词，让相遇发生在没有打开 App 的时候。</li><li>新版为现代语言加了发音（古代语言不强求标准读音），从词还能进入语言页，看它的来历、使用地区和同语言的词。作者还做了 iPhone Duo 的内屏版式：横拿时像一本摊开的书，左页画、右页词，翻页有轻微震动；他自己还没有这台设备，是在模拟器里逐页调的。</li><li>这款产品坚持不用注册、不联网、不收集任何数据，词、画、读音都在手机里。全部词条免费可读；收藏、小组件和更多分享卡属于付费功能，一次买断、无订阅，优惠价 48 元到年底。</li></ul><h2>为什么值得看</h2><p>大模型倾向于把一切压平成可计算的词元，这款小产品却坚持守住词与词之间那点无法换算的差别。 它当然是一个带着作者个人处境的纪念品，但打动人的也是产品的克制：不登录、不联网、用滑动代替层层菜单，把内容留在设备里。那些词不提供知识增量，只是让人短暂感到另一个人的世界离自己没有那么远。在 AI 到处宣称能翻译一切的 2026 年，这种「小」反而是一种清楚的态度。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://sspai.com/post/120416" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>中文热点</category>
+<category>语言文字</category>
+<category>应用</category>
+<category>少数派</category>
+</item>
+<item>
+<title>CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-34071</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-34071</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation</description>
+<content:encoded><![CDATA[<p class="article-lead">Real-world trial and error is costly, limiting opportunities for robots to acquire experience.</p><h2>这篇在做什么</h2><p>Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.34071" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.34071" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/cyw-3d/CoSiT" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://cyw-3d.github.io/projects/CoSiT/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yongwei Chen, Zexin He, Zhi Hou, Xingang Pan<br>发布于 2026-12-21 · 推荐于 2026-12-22 · 32 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>vision-language-agent</category>
+<category>autoregressive-video-diffusion-renderer</category>
+<category>lpips</category>
+</item>
+<item>
+<title>Can Video Generation Models Really Learn to Reason?</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-19990</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-19990</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>Can Video Generation Models Really Learn to Reason?</description>
+<content:encoded><![CDATA[<p class="article-lead">Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-t…</p><h2>这篇在做什么</h2><p>Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.19990" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.19990" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/VideoGym/VideoGym" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://videogym.github.io/VideoGym/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li, Yurong Mou, Yongzhuo Yang, Haowei Zhang, Zile Wang, Zhide Xie, Shenling Qiu, Ke Chen, Xiaomeng Hu<br>发布于 2026-12-12 · 推荐于 2026-12-22 · 62 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>pretrained-video-generation-models</category>
+<category>visual-reasoning</category>
+<category>post-training</category>
+</item>
+<item>
+<title>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-18102</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-18102</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</description>
+<content:encoded><![CDATA[<p class="article-lead">LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is lim…</p><h2>这篇在做什么</h2><p>LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.18102" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.18102" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/cyberplayground-bench/cyberplayground" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://cyberplayground-bench.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang<br>发布于 2026-12-11 · 推荐于 2026-12-22 · 72 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>llm-agents</category>
+<category>agentic-vulnerability-discovery</category>
+<category>pre-training-contamination</category>
+</item>
+<item>
+<title>Self-Managing Agent Teams Achieve Collective Intelligence</title>
+<link>https://baeprial.github.io/post.html?p=paper-2612-34628</link>
+<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-34628</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>Self-Managing Agent Teams Achieve Collective Intelligence</description>
+<content:encoded><![CDATA[<p class="article-lead">Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the…</p><h2>这篇在做什么</h2><p>Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.34628" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.34628" target="_blank" rel="noopener">Hugging Face</a></li></ul><p class="paper-source">作者：Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo, Xueting Han, Jing Bai<br>发布于 2026-12-21 · 推荐于 2026-12-22 · 77 ↑</p>]]></content:encoded>
+<category>戈壁滩周报汇总</category>
+<category>ai生成</category>
+<category>论文</category>
+<category>language-model-agents</category>
+<category>multi-agent-systems</category>
+<category>self-managing-agent-teams</category>
+</item>
 <item>
 <title>Delta3R: Delta Memory for Streaming 3D Reconstruction</title>
 <link>https://baeprial.github.io/post.html?p=paper-2612-31363</link>
@@ -219,158 +387,6 @@
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
 <description>Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation</description>
 <content:encoded><![CDATA[<p class="article-lead">Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surface…</p><h2>这篇在做什么</h2><p>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.24800" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.24800" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/InternLM/Sage-Evolve" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://sage-evolve.github.io/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong, Xintian Shen, Hanyu Sun, Yanan Sun, Yinhao Tang, Yue Wu, Yicheng Xu, Lin Yang, Zhuo Zhang<br>发布于 2026-12-15 · 推荐于 2026-12-17 · 37 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-21936</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-21936</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-<description>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</description>
-<content:encoded><![CDATA[<p class="article-lead">As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before r…</p><h2>这篇在做什么</h2><p>As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.21936" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.21936" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://safeai-lab-x.github.io/embodied-safeworld" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu, You Wu, Yuanbo Zhao, Chenxi Li, Litian Zhang, Yiming Hei, Lin Shi, Zhiwei Yu<br>发布于 2026-12-14 · 推荐于 2026-12-17 · 36 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-11568</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-11568</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-<description>What Matters Right Now?</description>
-<content:encoded><![CDATA[<p class="article-lead">AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users t…</p><h2>这篇在做什么</h2><p>AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.11568" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.11568" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/Linxi000/attention-misalignment" target="_blank" rel="noopener">GitHub</a></li></ul><p class="paper-source">作者：Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng<br>发布于 2026-12-07 · 推荐于 2026-12-17 · 84 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>user-attention-prediction</category>
-<category>large-language-models</category>
-<category>llms</category>
-</item>
-<item>
-<title>Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-22951</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-22951</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</description>
-<content:encoded><![CDATA[<p class="article-lead">We aim for a world that is not authored in advance but grows wherever the user goes.</p><h2>这篇在做什么</h2><p>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.22951" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.22951" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/TencentARC/JiT-World" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://volcverse.github.io/JiT-World/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 52 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>agentic-world-model</category>
-<category>coding-agents</category>
-<category>streaming-video-model</category>
-</item>
-<item>
-<title>360°-JEPA: Latent Prediction Is All You Need</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-22573</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-22573</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>360°-JEPA: Latent Prediction Is All You Need</description>
-<content:encoded><![CDATA[<p class="article-lead">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone?</p><h2>这篇在做什么</h2><p>Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.22573" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.22573" target="_blank" rel="noopener">Hugging Face</a></li></ul><p class="paper-source">作者：Yao Zhang, Shijie Lian, Bin Yu, Haishan Liu, Changti Wu, Hang Phung, Zheng Hu, Kai Hu, Yichao Du, Zhirui Zhang, Zhaoyang Zeng, Yu Wu<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 128 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>visual-encoders</category>
-<category>latent-prediction</category>
-<category>360-panoramic-geometry</category>
-</item>
-<item>
-<title>HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-22396</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-22396</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interacti…</description>
-<content:encoded><![CDATA[<p class="article-lead">Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal conseque…</p><h2>这篇在做什么</h2><p>Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.22396" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.22396" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/HiDream-ai/API-World" target="_blank" rel="noopener">GitHub</a></li></ul><p class="paper-source">作者：Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 55 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>Thanks for Failing: Better Test-Time Search from Wrong Attempts</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-21487</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-21487</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>Thanks for Failing: Better Test-Time Search from Wrong Attempts</description>
-<content:encoded><![CDATA[<p class="article-lead">Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines.</p><h2>这篇在做什么</h2><p>Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>代码</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.21487" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.21487" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://github.com/facebookresearch/flex" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://zwcolin.github.io/flex/" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye, Shixing Yu, Yichuan Wang, Qiuyang Mang, Tianyi Jin, Junwei Yu, Jiaxin Ge, Qi Qi, Vishrav Chaudhary<br>发布于 2026-12-14 · 推荐于 2026-12-16 · 52 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-</item>
-<item>
-<title>把数据中心送上太空，先算清这笔能源账</title>
-<link>https://baeprial.github.io/post.html?p=w-2026-12-15-space-data-centers-energy</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-space-data-centers-energy</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>按文章说法，SpaceX 已获 FCC 批准部署百万颗太空数据中心，支持者看中的是轨道上几乎不间断的太阳能。</description>
-<content:encoded><![CDATA[<p class="article-lead">把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。</p><h2>这篇在做什么</h2><p>把数据中心搬到太空，听上去一举解决电力和土地问题：没有夜晚，没有云层，太阳能管够。Wired 的测算却先把镜头从电费拉到发射与维持整个系统所需的总账。文章明确说这是偏乐观的下限估算——若连这笔账都已经如此庞大，那么“太空算力无限便宜”的说法就还缺很多页计算。</p><h2>关键结论</h2><ul><li>文章称 SpaceX 已获 FCC 批准部署 100 万个太空数据中心，并计划用 Starship 送上去。太空的好处是太阳同步轨道上每平方米约可获得 1000 瓦的稳定日照；但真空中没有空气帮你对流散热，热量只能靠红外辐射带走，设备还需要更强的抗辐射设计和几乎无法上门的远程维护。</li><li>作者按尽可能低的门槛算单颗卫星：质量 4000 公斤、位于 500 公里圆轨道。把它从地面送到那里，仅增加的重力势能约 1.9×10^10 焦耳；而获得绕地速度所需的动能约 1.17×10^11 焦耳，是前者的六倍多。以 2040 年部署 100 万颗、分摊在 15 年为例，仅这些能量下限合计就约 1.36×10^17 焦耳，平摊到 15 年相当于持续约 287 兆瓦——这还没算火箭自身质量、空气阻力和制造配套所需的能源。</li><li>如果 Starship 每次能送 20 万公斤有效载荷，大约 50 颗卫星一趟，100 万颗就需约 2 万次发射，平均超过每天三次。按每趟约 75 万公斤甲烷估算，两万次就是约 1500 万吨甲烷；它本身是强温室气体，而火箭排放发生在高空，对气候的影响不能只拿二氧化碳账本比较。</li><li>发射只是开始。百万颗卫星在近地轨道退役、失效或被撞碎，可能形成越来越密的碎片链，也就是凯斯勒综合征的风险；大量物体再入大气燃烧，释放的氧化铝颗粒还可能损耗臭氧层。文章没有算这些外部成本，而是用最乐观的下限提醒：太空数据中心不是免费使用宇宙的阳光。</li></ul><h2>为什么值得看</h2><p>把散热、补发和火箭尾气都留在账外，太空数据中心才会显得便宜。这篇文章的价值在于给出可以自己复核的数量级：不是一句“发射太贵”带过，而是从势能、动能一路算到甲烷和再入化学；它也没有假装 287 兆瓦就是真实总耗，明确标注了省略了哪些东西。对 AI 用电的讨论同理——真正需要问的不是某一次训练用了多少电，而是存储、冷却、更新硬件和把算力送上任何地方的全生命周期成本。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.wired.com/story/elon-musk-space-data-center-energy-math/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>太空</category>
-<category>能源</category>
-</item>
-<item>
-<title>AI 教会了机器人思考，接下来得学会动起来</title>
-<link>https://baeprial.github.io/post.html?p=w-2026-12-15-robots-learn-to-move</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-robots-learn-to-move</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>MIT 副教授 Pulkit Agrawal 认为，前沿模型擅长慢规划，却还不能让机器人可靠地完成快速、依赖接触的身体控制。</description>
-<content:encoded><![CDATA[<p class="article-lead">会写计划书的脑袋，不一定端得稳一杯水。</p><h2>这篇在做什么</h2><p>越来越多的机器人演示能听懂指令、规划步骤，却在实际拿起东西、拧开瓶盖时露怯。MIT 副教授 Pulkit Agrawal 把这个缺口概括为两种系统的分工：慢思考可以由大模型负责，快速反应和接触控制却必须在机器人自己的身体上练出来。从人类视频里模仿动作远远不够，因为每个机械手、每次接触的力学细节都不同。</p><h2>关键结论</h2><ul><li>Agrawal 将前沿模型的规划能力比作需要停顿推理的“系统 2”，而稳定行走、抓握、在滑移瞬间调整力道属于快速反应的“系统 1”。后者在人类或动物身上经过长期身体经验打磨，语言模型和看人类动作学来的策略并不能自动获得同样的控制能力；他的实验室和初创公司 Eka Robotics 正在尝试补上这一层。</li><li>人的视频、遥操作和传感手套能提供数据，但人的手和机械手在尺寸、刚度、重量、自由度与响应速度上不同。同一个接触动作，速度一变，所需力矩也会变；因此即使遥操作员很会做任务，也不能假设机械手照抄轨迹就能掌握其中的力反馈。</li><li>仿真强化学习让机器人可以在短时间内经历大量试错：Agrawal 说实验室里约 3 小时的仿真训练，能抵得上约 100 天的实机经验。团队在模拟器中随机化摩擦、刚度和重量，让策略学会感知接触并自我纠错。他的实验显示，只用完美示范做模仿学习，训练到十万次也会在约 80% 成功率附近停住；允许机器人主动试错、修正后可达约 90%，而强化学习控制器练习接触任务时，成功率从仅给 50 个示范提高到 98%。</li><li>大模型并非被排除在外，而是各自补位。谷歌声称 Gemini 4 Argon 能凭一张照片生成物理合理的台面仿真场景，用超过 4500 个训练回合改进机器人策略，把一项真实任务的成功率从 56% 提升到 75%——这是公司给出的结果，还需要更多独立复现。Agrawal 看好的终局是：前沿模型负责缓慢而灵活的规划，经过身体训练的快速控制器负责把握每次接触。</li></ul><h2>为什么值得看</h2><p>会写计划书的脑袋，不一定端得稳一杯水。这篇观点文最有用的地方，是把“给机器人上大模型”拆成了规划与身体控制两道题：语言和视觉的进步不会自动生成摩擦力与平衡感。值得保留的还有那些实验对照——纯模仿卡在约 80%，允许自我纠错能走到约 90%，说明示范给出的是起点，不是可以把物理交互直接外包给数据的理由。读数字时也该记住，作者同时在实验室和创业公司推进这条路线，而谷歌的 56%→75% 目前仍是公司自报。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>机器人</category>
-<category>AI</category>
-</item>
-<item>
-<title>古根海姆的阿布扎比豪赌：纽约旗舰馆为何在收缩</title>
-<link>https://baeprial.github.io/post.html?p=w-2026-12-15-guggenheim-abu-dhabi</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-guggenheim-abu-dhabi</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>古根海姆阿布扎比分馆历经二十余年建设后揭幕，耗资超过 10 亿美元，体量接近纽约主馆的十倍。</description>
-<content:encoded><![CDATA[<p class="article-lead">一座新馆的开幕照，也把老牌美术馆的账本照进了光里。</p><h2>这篇在做什么</h2><p>新馆在沙漠城市开幕的灯光，与纽约旗舰馆的紧缩同时发生。阿布扎比分馆是古根海姆全球扩张最昂贵的一步，但它的资金和协议如何反过来塑造母馆，是这笔交易更容易被忽略的一面。文章没有把它简单归为“艺术全球化”，而是追问当品牌被授权到远方，国内馆藏、员工与游客又在承担什么。</p><h2>关键结论</h2><ul><li>阿布扎比分馆由 Frank Gehry 设计，经过二十多年终于揭幕，耗资超过 10 亿美元，规模接近纽约古根海姆的十倍。报道称，为支持这座海外馆，资源持续从纽约主馆抽走：纽约馆体量本就有限，如今在展览与运营上进一步收缩。</li><li>紧缩体现在具体开支上：纽约馆今年提前终止下曼哈顿长期办公室的租约，支付约 440 万美元解约费；新冠疫情后削减了员工，年度参观人数从 2019 年的约 130 万降至去年的约 80 万。与此同时，阿布扎比分馆的庞大体量和维护需求，仍让人担心资源天平会继续倾斜。</li><li>财务上，古根海姆自 2018 年起从阿布扎比协议获得相当于纽约馆运营成本约 12% 的资金。纽约馆 2025 年末的捐赠基金为约 1.27 亿美元，此前四年已从基金提取约 4000 万美元；《纽约时报》拿惠特尼美术馆和费城美术馆作比较，它们的基金规模约为古根海姆的四倍。</li><li>这段合作跨越三任负责人：2006 年 Thomas Krens 签下最初协议，2015 年继任的 Richard Armstrong 重谈规模和成本；2024 年上任的馆长兼 CEO Mariët Westermann 表示将启动 1937 年建馆以来首次认真的大规模募资。阿布扎比方面还暗示，2037 年协议到期后可能把馆名改成阿布扎比当代艺术博物馆，而古根海姆称并未收到通知。</li></ul><h2>为什么值得看</h2><p>一座新馆的开幕照，也把老牌美术馆的账本照进了光里。阿布扎比付钱买下的是古根海姆的策展能力、馆藏信用和全球品牌，纽约得到的则是能在经费紧绷时续命的收入；但当一个品牌在海外扩张得比在本土更豪华，就难免出现“用分馆养主馆，主馆却越来越装不下自己”的张力。比揭幕更值得继续看的是，新馆长能否补上捐赠基金，以及 2037 年之后这个名字还属不属于古根海姆。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>文化</category>
-<category>美术馆</category>
-</item>
-<item>
-<title>时薪 500 美元：医生开始训练自己的 AI 克隆体</title>
-<link>https://baeprial.github.io/post.html?p=w-2026-12-15-ai-doctor-clones</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=w-2026-12-15-ai-doctor-clones</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>药企每年投入数十亿美元做市场调研，一批初创公司因此请医生训练自己的 AI 数字替身。</description>
-<content:encoded><![CDATA[<p class="article-lead">医生最值钱的经验，正在被做成可以反复出租的数字替身。</p><h2>这篇在做什么</h2><p>药企每年花数十亿美元了解医生如何开药，一批初创公司于是请医生把自己的处方思路教给 AI。医生说，训练一个替身并不轻松：要接受访谈或通过电话回答问题，再反复纠正克隆体的错误；收费则因科室和参与深度而异。但公司给出的准确率宣传，与独立研究更谨慎的结论并不一致。</p><h2>关键结论</h2><ul><li>市场调研是这门生意的起点：药企每年为此投入数十亿美元，希望更具体地了解医生如何做处方选择。Brox 等公司把医生的回答做成可以反复提问的数字替身，称已有超过 1000 名医生参与；肿瘤科克隆体的报价约为 3000 美元，皮肤科略低，顶级药企的年度订阅费可达 200 万美元。</li><li>肾科医生 Brian Michel 起初接受了一小时访谈，后来改为多次打电话训练 AI；他估计首次访谈拿到约 400 美元，累计约 700 美元。Brox 首席执行官 Hamish Brocklebank 把这套流程比作给医生建一个能回答问题的数字分身，公司还声称其克隆体的回答准确率可达 87%，而只拿到基本人口信息的通用模型只有 48%。</li><li>哥伦比亚大学教授 Olivier Toubia 做了 2000 个数字分身来测试类似说法，发现克隆体确实更准，但提升并没有那么大——给通用模型配上基本人口信息后，表现就接近了。Brox 给每个回答标了“有依据”的等级，然而报道记录的演示中，克隆体生成的报告仍写出了真实医生从未说过的话。</li><li>这些替身已经开始反过来影响医生本人：有人和自己的克隆体对话，检查它是否曲解了自己的观点；还有人把它带进求职面试。对药企来说，这意味着可以看到医生在具体情境中的偏好；对医生来说，一旦一个会替自己说话的模型被租出去，准确性和责任归属就不再只是技术细节。</li></ul><h2>为什么值得看</h2><p>医生最值钱的经验，正在被做成可以反复出租的数字替身。文章最值得读的并不是报价，而是它对照了公司的准确率宣传和独立研究：给通用模型补上基本信息，就能抹掉相当一部分所谓“克隆优势”。这不代表数字替身没有价值，而是提醒我们，把一个职业判断拆成可计费的问答之前，必须先有办法验证它有没有替医生说过没说过的话。</p><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" target="_blank" rel="noopener">原文</a></li></ul>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>外网热点</category>
-<category>AI</category>
-<category>医疗</category>
-</item>
-<item>
-<title>AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-21728</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-21728</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</description>
-<content:encoded><![CDATA[<p class="article-lead">World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.</p><h2>这篇在做什么</h2><p>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.21728" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.21728" target="_blank" rel="noopener">Hugging Face</a></li></ul><p class="paper-source">作者：ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo<br>发布于 2026-12-14 · 推荐于 2026-12-15 · 39 ↑</p>]]></content:encoded>
-<category>戈壁滩周报汇总</category>
-<category>ai生成</category>
-<category>论文</category>
-<category>world-action-models-wams</category>
-<category>robotic-manipulation</category>
-<category>joint-visual-prediction-and-action-generation</category>
-</item>
-<item>
-<title>NexTron: Next-Generation Training Engine for Frontier Models</title>
-<link>https://baeprial.github.io/post.html?p=paper-2612-20313</link>
-<guid isPermaLink="true">https://baeprial.github.io/post.html?p=paper-2612-20313</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>NexTron: Next-Generation Training Engine for Frontier Models</description>
-<content:encoded><![CDATA[<p class="article-lead">The cost of advancing frontier intelligence depends as much on software as on hardware.</p><h2>这篇在做什么</h2><p>The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.</p><h2>关键结论</h2><ul><li>arXiv</li><li>PDF</li><li>HuggingFace Papers</li><li>项目页</li></ul><h2>原文与资源</h2><ul class="paper-links"><li><a href="https://arxiv.org/abs/2612.20313" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://huggingface.co/papers/2612.20313" target="_blank" rel="noopener">Hugging Face</a></li><li><a href="https://physionlabs.ai/nexcloud" target="_blank" rel="noopener">项目页</a></li></ul><p class="paper-source">作者：Zhengqing Yuan, Jiahao Li, Qin Zhang<br>发布于 2026-12-12 · 推荐于 2026-12-15 · 30 ↑</p>]]></content:encoded>
 <category>戈壁滩周报汇总</category>
 <category>ai生成</category>
 <category>论文</category>
